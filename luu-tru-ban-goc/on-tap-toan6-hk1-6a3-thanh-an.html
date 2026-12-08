@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<meta name="description" content="Ôn tập Cuối HK1 Toán 6 (2026-2027) lớp 6A3 THCS Thành An, Ninh Bình - KNTT. 30 đề thi thử, ôn 5 chương và trạm săn bẫy phi trọng lực.">
+<title>Ôn Tập Cuối HK1 Toán 6 · 6A3 THCS Thành An (2026–2027)</title>
+<style>
+:root{--bg:#f6f5f0;--sf:#fff;--s2:#eff3f8;--in:#14213d;--mu:#4a5a75;--bd:#d8e0ea;--p:#0f766e;--pd:#0b5d57;--pl:#e6f6f4;--ac:#d97706;--al:#fef3c7;--dg:#c81e1e;--dl:#fde8e8;--ok:#15803d;--ol:#dcfce7;--nv:#162a4a;--sh:0 2px 10px rgba(20,33,61,.07);--fs:16px}
+html.dark{--bg:#0f1724;--sf:#182234;--s2:#212e45;--in:#edf2f7;--mu:#9fb0c8;--bd:#2e3f5b;--p:#2dd4bf;--pd:#14b8a6;--pl:#12343b;--ac:#f59e0b;--al:#3b2d12;--dg:#f87171;--dl:#3c1d22;--ok:#4ade80;--ol:#133524;--nv:#0b1220;--sh:0 3px 14px rgba(0,0,0,.35)}
+html.tv{--fs:20px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--in);font:400 var(--fs)/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+.wrap{max-width:1280px;margin:0 auto;padding:0 14px}
+.topbar{position:sticky;top:0;z-index:40;background:var(--nv);color:#fff;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.topbar-in{max-width:1280px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;margin-right:auto}
+.bmark{width:36px;height:36px;border-radius:9px;background:var(--p);color:#fff;display:grid;place-items:center;font-weight:800;flex-shrink:0}
+.brand h1{margin:0;font-size:1em;line-height:1.2}.brand small{display:block;font-size:.72em;color:#bfd1ea}
+.nav{display:flex;gap:5px;flex-wrap:wrap}
+.nb{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#e5eefb;padding:7px 13px;border-radius:8px;font-weight:600;font-size:.88em}
+.nb:hover{background:rgba(255,255,255,.16)}.nb.on{background:var(--p);border-color:var(--p);color:#fff}
+html.dark .nb.on,html.dark .bp,html.dark .ex.cur,html.dark .tc-b.on,html.dark .st-b.on{color:#09141d}
+.tools{display:flex;align-items:center;gap:5px}
+.ib{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;padding:6px 9px;border-radius:8px;font-size:.82em;font-weight:600}
+.ib.on{background:var(--ac);border-color:var(--ac);color:#111}
+.pp{background:rgba(255,255,255,.12);padding:5px 9px;border-radius:99px;font-size:.79em;font-weight:600;color:#d6f5f0;white-space:nowrap}
+.view{display:none;padding:16px 0 36px}.view.on{display:block}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:12px;box-shadow:var(--sh);padding:16px}.card+.card{margin-top:12px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.btw{justify-content:space-between}
+.btn{border:1px solid var(--bd);background:var(--sf);color:var(--in);padding:7px 13px;border-radius:8px;font-weight:600;font-size:.88em}
+.btn:hover{background:var(--s2)}.bp{background:var(--p);border-color:var(--p);color:#fff}.bp:hover{background:var(--pd)}
+.ba{background:var(--ac);border-color:var(--ac);color:#fff}.bdg{background:var(--dg);border-color:var(--dg);color:#fff}
+.bs{padding:5px 9px;font-size:.82em;border-radius:7px}
+.bg{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:99px;font-size:.77em;font-weight:700;background:var(--s2);color:var(--mu)}
+.bg-ok{background:var(--ol);color:var(--ok)}.bg-er{background:var(--dl);color:var(--dg)}.bg-wn{background:var(--al);color:var(--ac)}.bg-p{background:var(--pl);color:var(--p)}
+.mono{font-family:"Cascadia Code",Consolas,monospace}.mu{color:var(--mu)}.hl{background:#fde047;color:#111;padding:0 2px;border-radius:3px}
+.stitle{margin:0 0 9px;font-size:1.08em;font-weight:700}
+.fb{border:1px solid var(--bd);background:var(--sf);padding:6px 11px;border-radius:8px;font-size:.85em;font-weight:600;color:var(--mu)}
+.fb.on{background:var(--pl);border-color:var(--p);color:var(--p)}
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:6px;margin-top:10px}
+.ex{border:1px solid var(--bd);background:var(--sf);border-radius:8px;padding:7px 5px;text-align:center;font-weight:700;font-size:.84em}
+.ex:hover{border-color:var(--p)}.ex.cur{background:var(--p);color:#fff;border-color:var(--p)}
+.ex.done:not(.cur){background:var(--ol);border-color:var(--ok);color:var(--ok)}.ex.drf:not(.cur):not(.done){background:var(--al);border-color:var(--ac)}
+.ex span{display:block;font-size:.75em;font-weight:600;margin-top:2px;opacity:.9}
+.ehead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--bd);margin-bottom:14px}
+.tbox{display:flex;align-items:center;gap:7px;background:var(--s2);padding:6px 11px;border-radius:9px;border:1px solid var(--bd)}
+.tval{font-family:Consolas,monospace;font-weight:800;font-size:1.15em;min-width:58px;text-align:center;color:var(--p)}.tval.low{color:var(--dg)}
+.phdr{margin:16px 0 10px;padding:8px 12px;background:var(--s2);border-left:4px solid var(--p);border-radius:0 8px 8px 0;font-weight:700;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.qc{border:1px solid var(--bd);border-radius:10px;padding:13px;margin-bottom:10px;background:var(--sf)}
+.qc.ok{border-color:var(--ok);background:var(--ol)}.qc.er{border-color:var(--dg);background:var(--dl)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:flex-start;gap:7px;border:1px solid var(--bd);background:var(--sf);border-radius:8px;padding:8px 10px;text-align:left}
+.opt:hover:not(:disabled),.opt.sel{border-color:var(--p);background:var(--pl)}
+.opt.ok{border-color:var(--ok);background:var(--ol)}.opt.er{border-color:var(--dg);background:var(--dl)}
+.ok-k{font-weight:800;min-width:23px;height:23px;border-radius:6px;background:var(--s2);display:grid;place-items:center;font-size:.84em;flex-shrink:0}
+.opt.sel .ok-k{background:var(--p);color:#fff}
+.exp{margin-top:9px;padding:9px 11px;border-radius:8px;background:var(--sf);border:1px dashed var(--bd);font-size:.91em}
+.svgw{margin:8px 0;text-align:center;overflow-x:auto}.svgw svg{max-width:100%;height:auto;border-radius:8px;background:var(--s2);border:1px solid var(--bd)}
+.ax{stroke:var(--dg);stroke-width:1.3;stroke-dasharray:4 3}.st{font-size:12px;font-weight:700;fill:var(--in)}.stm{text-anchor:middle}.shp{fill:rgba(15,118,110,.17);stroke:var(--p);stroke-width:2.2}
+.sol{display:none;margin-top:9px;padding:11px;border-radius:8px;background:var(--s2);border:1px solid var(--bd);font-size:.93em}.sol.on{display:block}
+.step{margin:4px 0;padding-left:9px;border-left:2px solid var(--p)}
+.rub{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px;padding-top:8px;border-top:1px dashed var(--bd);font-size:.87em}
+.rban{padding:14px;border-radius:11px;background:var(--pl);border:1px solid var(--p);margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.scode{font-family:Consolas,monospace;font-weight:800;padding:5px 9px;border-radius:6px;background:var(--sf);border:1px solid var(--bd);user-select:all}
+.rtop{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:12px;padding:9px 12px;background:var(--sf);border:1px solid var(--bd);border-radius:11px}
+.sin{flex:1;min-width:200px;padding:7px 11px;border-radius:8px;border:1px solid var(--bd);background:var(--s2)}
+.rlay{display:grid;grid-template-columns:275px minmax(0,1fr);gap:12px;align-items:start}
+.rlay.col{grid-template-columns:1fr}.rlay.col .tpane{display:none}@media(max-width:860px){.rlay{grid-template-columns:1fr}}
+.tpane{background:var(--sf);border:1px solid var(--bd);border-radius:11px;padding:9px;position:sticky;top:70px}
+.tc{margin-bottom:6px;border:1px solid var(--bd);border-radius:8px;overflow:hidden}
+.tc-b{width:100%;text-align:left;border:0;background:var(--s2);padding:9px 10px;display:flex;justify-content:space-between;gap:5px;font-weight:700;font-size:.88em}
+.tc-b.on{background:var(--p);color:#fff}
+.tls{list-style:none;margin:0;padding:4px 5px 5px;display:none}.tc.open .tls{display:block}
+.tli{padding:5px 7px;border-radius:6px;font-size:.84em;cursor:pointer;color:var(--mu)}.tli:hover,.tli.hit{background:var(--pl);color:var(--in)}
+.ctabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;border-bottom:1px solid var(--bd);padding-bottom:9px}
+.st-b{border:1px solid var(--bd);background:var(--s2);padding:7px 12px;border-radius:8px;font-weight:700;font-size:.86em}.st-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.dlg{background:var(--s2);border-radius:10px;padding:12px;margin-bottom:12px;border:1px solid var(--bd)}
+.dl{display:flex;gap:9px;margin-bottom:7px;align-items:flex-start}.dl:last-child{margin-bottom:0}
+.av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.78em;flex-shrink:0;color:#fff}
+.avt{background:var(--p)}.avb{background:var(--ac)}
+.trap{background:var(--dl);border:1px solid var(--dg);border-radius:10px;padding:11px 13px;margin:10px 0}
+.lab{background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:12px;margin-top:12px}
+.lctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}.lctrl label{display:flex;align-items:center;gap:7px;font-size:.88em;font-weight:600}.lctrl input[type=range]{accent-color:var(--p);width:130px}
+.farena{max-width:540px;margin:8px auto;text-align:center}.fsc{perspective:900px;margin:12px 0}
+.fcard{position:relative;min-height:195px;transform-style:preserve-3d;transition:transform .42s;cursor:pointer}.fcard.fl{transform:rotateY(180deg)}
+.fface{position:absolute;inset:0;backface-visibility:hidden;border-radius:13px;padding:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;border:2px solid var(--bd);background:var(--sf);box-shadow:var(--sh)}
+.fback{transform:rotateY(180deg);background:var(--s2)}
+.zch{position:relative;height:510px;min-height:400px;border-radius:13px;overflow:hidden;background:radial-gradient(circle at 25% 20%,#1b2c4a,#0d172a 65%,#09101d);border:2px solid #2b3f63;touch-action:none;user-select:none}
+@media(max-width:640px){.zch{height:455px}}
+.zps{position:absolute;left:10px;right:10px;bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px;z-index:2;pointer-events:none}
+.zp{height:80px;border-radius:11px;border:2px dashed rgba(255,255,255,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:800;text-align:center;padding:5px;transition:transform .14s}
+.zp small{font-weight:500;font-size:.73em;opacity:.85}.zpo{background:rgba(21,128,61,.25);border-color:#4ade80}.zpt{background:rgba(200,30,30,.25);border-color:#f87171}
+.zp.hot{transform:scale(1.03);border-style:solid;filter:brightness(1.25)}
+.zc{position:absolute;top:0;left:0;width:200px;padding:10px 11px;border-radius:10px;background:rgba(255,255,255,.95);color:#14213d;font-weight:700;font-size:.86em;line-height:1.3;box-shadow:0 6px 16px rgba(0,0,0,.32);border:2px solid #cbd5e1;cursor:grab;touch-action:none;will-change:transform;z-index:5}
+.zc.drag{cursor:grabbing;z-index:20;border-color:#f59e0b}.zc.sel{border-color:#2dd4bf;box-shadow:0 0 0 3px rgba(45,212,191,.45)}
+@media(max-width:640px){.zc{width:162px;font-size:.8em;padding:8px 9px}}
+.zfb{margin-top:9px;padding:10px 13px;border-radius:9px;border:1px solid var(--bd);background:var(--sf);min-height:44px;font-size:.9em}
+.zfb.ok{background:var(--ol);border-color:var(--ok);color:var(--ok)}.zfb.er{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+.mbg{position:fixed;inset:0;background:rgba(10,18,32,.6);z-index:80;display:none;align-items:center;justify-content:center;padding:14px}.mbg.on{display:flex}
+.mod{background:var(--sf);border:1px solid var(--bd);border-radius:13px;max-width:660px;width:100%;max-height:88vh;overflow-y:auto;padding:16px;box-shadow:0 16px 38px rgba(0,0,0,.35)}
+.toast{position:fixed;bottom:16px;right:16px;z-index:95;background:var(--nv);color:#fff;padding:9px 14px;border-radius:9px;font-weight:600;font-size:.88em;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}.toast.on{opacity:1;transform:translateY(0)}
+footer{text-align:center;padding:16px 12px 24px;font-size:.81em;color:var(--mu);border-top:1px solid var(--bd);margin-top:16px}
+@media print{.topbar,.no-p{display:none!important}.card{box-shadow:none;border:0;padding:0}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <div class="brand"><div class="bmark" aria-hidden="true">6A3</div><div><h1>Ôn Tập Cuối HK1 Toán 6 · 6A3 THCS Thành An</h1><small>P. Trường Thi, Ninh Bình · KNTT 2026–2027 · Offline 100%</small></div></div>
+  <nav class="nav" aria-label="Phân hệ">
+    <button class="nb on" data-v="exams">📝 30 Đề Thi Thử</button>
+    <button class="nb" data-v="review">📚 Ôn 5 Chương SGK</button>
+    <button class="nb" data-v="zerog">🚀 Săn Bẫy Zero-G</button>
+  </nav>
+  <div class="tools">
+    <span class="pp" id="hprog">Đã nộp: 0/30</span>
+    <button class="ib" id="btv" title="Chế độ chữ lớn Smart Tivi">📺 Tivi</button>
+    <button class="ib" id="bdk" title="Đổi giao diện Sáng/Tối">🌙</button>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="view on" id="v-exams">
+    <div class="card no-p">
+      <div class="row btw">
+        <div class="row"><button class="fb on" data-f="all">Tất cả 30 đề</button><button class="fb" data-f="todo">Chưa làm</button><button class="fb" data-f="done">Đã nộp bài</button></div>
+        <div class="row"><button class="btn bs" id="bimp">📥 Tra cứu mã báo cáo</button><button class="btn bs" id="bprt">🖨️ In đề</button></div>
+      </div>
+      <div class="egrid" id="egrid"></div>
+    </div>
+    <div class="card" id="ehost"></div>
+  </section>
+
+  <section class="view" id="v-review">
+    <div class="rtop">
+      <button class="btn bs" id="btgl">📂 Thu gọn mục lục</button>
+      <input class="sin" id="rsrch" type="search" placeholder="🔍 Tìm nhanh: La Mã, lũy thừa, SNT, ƯCLN, dấu ngoặc, hình thoi, tâm đối xứng...">
+      <span class="bg bg-p" id="rinfo">5 Chương · 63 tiết · 10,0đ</span>
+    </div>
+    <div class="rlay" id="rlay"><aside class="tpane" id="tpane"></aside><div class="card" id="rcont"></div></div>
+  </section>
+
+  <section class="view" id="v-zerog">
+    <div class="card">
+      <div class="row btw" style="margin-bottom:10px">
+        <div><h2 class="stitle" style="margin:0">🚀 Trạm Săn Bẫy Phi Trọng Lực (Zero-G · g = 0)</h2><small class="mu">Kéo thả thẻ vào đúng cổng — hoặc chạm chọn thẻ rồi bấm nút Cổng bên dưới.</small></div>
+        <div class="row"><span class="bg bg-p" id="zsc">Điểm: 0</span><span class="bg bg-wn" id="zcb">Combo: x1</span><span class="bg bg-ok" id="zlf">Còn: 10/10</span><button class="btn bs" id="zpau">⏸ Tạm dừng</button><button class="btn bs bp" id="zrst">↻ Chơi lại</button></div>
+      </div>
+      <div class="row" id="zthm" style="margin-bottom:10px"></div>
+      <div class="zch" id="zch">
+        <div class="zps">
+          <div class="zp zpo" id="pt"><span>✅ CỔNG CHUẨN XÁC (ĐÚNG)</span><small>Thả mệnh đề Toán học ĐÚNG</small></div>
+          <div class="zp zpt" id="pf"><span>⚠️ CỔNG CẢM BẪY (SAI)</span><small>Thả lỗi sai &amp; bẫy lừa</small></div>
+        </div>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:9px">
+        <button class="btn bs" id="zst">✅ Đưa thẻ chọn vào CỔNG ĐÚNG</button>
+        <button class="btn bs" id="zsf">⚠️ Đưa thẻ chọn vào CỔNG BẪY (SAI)</button>
+      </div>
+      <div class="zfb" id="zfb">Kéo bất kì thẻ nào trong khoang Zero-G vào đúng cổng!</div>
+    </div>
+  </section>
+</main>
+
+<div class="mbg" id="mbg" role="dialog" aria-modal="true"><div class="mod"><div class="row btw" style="margin-bottom:10px"><h3 id="mtit" style="margin:0">Chi tiết</h3><button class="btn bs" id="mcls">✕ Đóng</button></div><div id="mbod"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<footer><strong>Lớp 6A3 – Trường THCS Thành An</strong> (Phường Trường Thi, Ninh Bình) · Năm học 2026–2027 · SGK Kết nối tri thức với cuộc sống &amp; Ma trận Sở GDĐT Ninh Bình.</footer>
+
+<script>
+(()=>{"use strict";
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const SK="toan6_6a3_thanhan_2026_v1";
+const S=(()=>{try{return JSON.parse(localStorage.getItem(SK))||{e:{},p:{}}}catch{return{e:{},p:{}}}})();
+if(!S.e)S.e={};if(!S.p)S.p={};
+const save=()=>{try{localStorage.setItem(SK,JSON.stringify(S))}catch{}};
+let tT=0;
+const toast=m=>{const el=$("#toast");el.textContent=m;el.classList.add("on");clearTimeout(tT);tT=setTimeout(()=>el.classList.remove("on"),2500);};
+const modal=(t,h)=>{$("#mtit").textContent=t;$("#mbod").innerHTML=h;$("#mbg").classList.add("on");};
+const closeM=()=>$("#mbg").classList.remove("on");
+$("#mcls").onclick=closeM;$("#mbg").onclick=e=>{if(e.target.id==="mbg")closeM();};
+
+const rng32=s=>{let a=s>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};};
+const ri=(r,a,b)=>a+Math.floor(r()*(b-a+1));
+const pk=(r,a)=>a[Math.floor(r()*a.length)];
+const shf=(r,a)=>{const x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b)[a,b]=[b,a%b];return a;};
+const gcd3=(a,b,c)=>gcd(gcd(a,b),c),lcm=(a,b)=>Math.abs(a*b)/gcd(a,b),lcm3=(a,b,c)=>lcm(lcm(a,b),c);
+const sup=n=>String(n).replace(/[0-9-]/g,c=>"⁰¹²³⁴⁵⁶⁷⁸⁹⁻"["0123456789-".indexOf(c)]);
+const pf=n=>{let x=n,f=[];for(let p=2;p*p<=x;p++)if(x%p===0){let e=0;while(x%p===0){x/=p;e++;}f.push([p,e]);}if(x>1)f.push([x,1]);return f;};
+const fPF=f=>f.map(([p,e])=>e>1?p+sup(e):p).join(" · ");
+const pDiv=n=>{const d=[];for(let i=1;i<=n;i++)if(n%i===0)d.push(i);return d;};
+const iDiv=n=>{const p=pDiv(n);return p.slice().reverse().map(x=>-x).concat(p);};
+const p2=n=>String(n).padStart(2,"0");
+const vnd=v=>v.toLocaleString("vi-VN")+" đồng";
+const ln=(a,b,c,d,cl="ax")=>`<line class="${cl}" x1="${a}" y1="${b}" x2="${c}" y2="${d}"/>`;
+const tx=(x,y,t,cl="st")=>`<text class="${cl}" x="${x}" y="${y}">${t}</text>`;
+
+const ROM=[["XIV",14,"XVI",16],["XIX",19,"XXI",21],["XXIV",24,"XXVI",26],["XXIX",29,"XXXI",31]];
+function mkMC(r,id,lvl,ch,stem,cor,wr,exp,svg=""){
+  const u=[cor];
+  for(const w of wr){if(w!==cor&&!u.includes(w))u.push(w);if(u.length===4)break;}
+  const opts=shf(r,u);
+  return{id,lvl,ch,stem,opts,ans:opts.indexOf(cor),exp,svg};
+}
+
+function svgB5(L,W,b,k){
+  const sc=Math.min(255/L,130/W),rw=Math.round(L*sc),rh=Math.round(W*sc),bw=Math.max(26,Math.round(b*sc));
+  const x0=Math.round((380-rw)/2),y0=28,sh=Math.min(Math.round(rh*.36),Math.max(18,Math.round((rw-bw)*.32)));
+  const ex=x0+Math.round((rw-bw-sh)/2)+sh,fx=ex+bw,hx=ex-sh,gx=fx-sh;
+  const lb=k===0?"Bồn hoa HBH":"Lối đi lát gạch",fl=k===0?"rgba(15,118,110,.26)":"rgba(217,119,6,.26)",st=k===0?"#0f766e":"#d97706";
+  return`<svg viewBox="0 0 380 212" width="380" height="212"><rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" fill="rgba(22,163,74,.11)" stroke="var(--in)" stroke-width="2"/><polygon points="${ex},${y0} ${fx},${y0} ${gx},${y0+rh} ${hx},${y0+rh}" fill="${fl}" stroke="${st}" stroke-width="2"/><line x1="${ex}" y1="${y0}" x2="${ex}" y2="${y0+rh}" stroke="${st}" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="${ex}" y="${y0+rh-9}" width="9" height="9" fill="none" stroke="${st}" stroke-width="1.2"/>${tx(x0-12,y0+4,"A")}${tx(x0+rw+5,y0+4,"B")}${tx(x0+rw+5,y0+rh+6,"C")}${tx(x0-12,y0+rh+6,"D")}<g fill="${st}" font-size="12" font-weight="700"><text x="${ex-4}" y="${y0-6}">E</text><text x="${fx-2}" y="${y0-6}">F</text><text x="${gx-2}" y="${y0+rh+15}">G</text><text x="${hx-5}" y="${y0+rh+15}">H</text><text x="${(ex+fx)/2}" y="${y0-10}" text-anchor="middle">${b} m</text></g><text x="${x0+rw/2}" y="${y0+rh+28}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Chiều dài AB = ${L} m</text><text x="${x0-8}" y="${y0+rh/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--p)">${W} m</text><text x="190" y="203" text-anchor="middle" font-size="11.5" fill="var(--mu)">${lb} EFGH (EF = ${b} m, cao = ${W} m)</text></svg>`;
+}
+
+function svgB6(m,show){
+  const cx=150,cy=95;let sh="",ax="",ct="";
+  const dot=`<circle cx="${cx}" cy="${cy}" r="4.5" fill="var(--dg)"/><text x="${cx+8}" y="${cy-6}" font-size="12" font-weight="700" fill="var(--dg)">O</text>`;
+  if(m===0){
+    const pts=Array.from({length:6},(_,i)=>{const a=Math.PI/3*i-Math.PI/6;return`${(cx+62*Math.cos(a)).toFixed(1)},${(cy+62*Math.sin(a)).toFixed(1)}`;}).join(" ");
+    sh=`<polygon class="shp" points="${pts}"/>`+Array.from({length:6},(_,i)=>{const a=Math.PI/3*i,x=(cx+26*Math.cos(a)).toFixed(1),y=(cy+26*Math.sin(a)).toFixed(1);return`<ellipse cx="${x}" cy="${y}" rx="18" ry="8" transform="rotate(${i*60} ${x} ${y})" fill="rgba(217,119,6,.25)" stroke="#d97706" stroke-width="1.3"/>`;}).join("");
+    ax=Array.from({length:6},(_,i)=>{const a=Math.PI/6*i;return ln((cx-76*Math.cos(a)).toFixed(1),(cy-76*Math.sin(a)).toFixed(1),(cx+76*Math.cos(a)).toFixed(1),(cy+76*Math.sin(a)).toFixed(1));}).join("");
+    ct=dot;
+  }else if(m===1){
+    sh=`<rect class="shp" x="92" y="37" width="116" height="116"/><polygon points="150,45 200,95 150,145 100,95" fill="rgba(217,119,6,.22)" stroke="#d97706" stroke-width="1.6"/><circle class="shp" cx="150" cy="95" r="18"/>`;
+    ax=ln(150,22,150,168)+ln(76,95,224,95)+ln(84,29,216,161)+ln(216,29,84,161);ct=dot;
+  }else if(m===2){
+    sh=`<polygon points="150,28 214,142 86,142" fill="rgba(217,119,6,.18)" stroke="#d97706" stroke-width="2.3"/><polygon points="150,52 192,128 108,128" fill="none" stroke="var(--p)" stroke-width="1.5"/>`;
+    ax=ln(150,16,150,156)+ln(74,149,193,79)+ln(226,149,107,79);
+  }else if(m===3){
+    sh=`<polygon class="shp" points="105,50 225,50 195,140 75,140"/><line x1="105" y1="50" x2="195" y2="140" stroke="var(--mu)" stroke-dasharray="3 3"/><line x1="225" y1="50" x2="75" y2="140" stroke="var(--mu)" stroke-dasharray="3 3"/>`;
+    ct=`<circle cx="150" cy="95" r="5" fill="var(--dg)"/><text x="159" y="90" font-size="12" font-weight="700" fill="var(--dg)">O (Tâm ĐX)</text>`;
+  }else if(m===4){
+    sh=`<path class="shp" d="M150,55 C115,20 65,45 85,92 C70,122 105,152 150,125 C195,152 230,122 215,92 C235,45 185,20 150,55 Z"/><line x1="150" y1="45" x2="150" y2="140" stroke="var(--in)" stroke-width="3" stroke-linecap="round"/>`;
+    ax=ln(150,18,150,168);
+  }else{
+    sh=`<polygon class="shp" points="150,30 226,95 150,160 74,95"/><polygon points="150,56 196,95 150,134 104,95" fill="rgba(217,119,6,.2)" stroke="#d97706" stroke-width="1.4"/>`;
+    ax=ln(150,18,150,172)+ln(58,95,242,95);ct=dot;
+  }
+  return`<svg viewBox="0 0 300 185" width="300" height="185">${sh}${show?ax+ct:""}</svg>`;
+}
+
+function gQ1(r,v){
+  if(v===0){
+    const a=ri(r,2,6),b=a+ri(r,3,5),sn=r()<.4?"ℕ*":"ℕ",el=Array.from({length:b-a+1},(_,i)=>a+i);
+    if(r()<.5)return mkMC(r,1,"NB","Chương I",`Cho A = {x ∈ ${sn} | ${a} ≤ x ≤ ${b}}. Số phần tử của A là:`,`${el.length} phần tử`,[`${el.length-1} phần tử`,`${el.length-2} phần tử`,`${el.length+1} phần tử`],`Do có dấu ≤ ở cả hai đầu: A = {${el.join("; ")}} ⇒ ${b} − ${a} + 1 = ${el.length} phần tử.`);
+    return mkMC(r,1,"NB","Chương I",`Viết tập A = {x ∈ ${sn} | ${a} ≤ x ≤ ${b}} bằng cách liệt kê:`,`A = {${el.join("; ")}}`,[`A = {${el.slice(1).join("; ")}}`,`A = {${el.slice(0,-1).join("; ")}}`,`A = {${el.slice(1,-1).join("; ")}}`],`Kí hiệu ≤ lấy cả hai đầu mút ${a} và ${b}.`);
+  }
+  if(v===1){
+    const[rm,vl,tr,tv]=pk(r,ROM);
+    if(r()<.5)return mkMC(r,1,"NB","Chương I",`Trong hệ La Mã, số ${rm} có giá trị bằng:`,`${vl}`,[`${tv}`,`${vl-2}`,`${vl+5}`],`${rm} = ${vl} (chú ý IV = 4, IX = 9; tránh nhầm với ${tr} = ${tv}).`);
+    return mkMC(r,1,"NB","Chương I",`Số tự nhiên ${vl} viết bằng chữ số La Mã là:`,rm,[tr,rm.replace("I","II"),vl<20?"XXII":"XXVII"],`${vl} = ${Math.floor(vl/10)*10} + ${vl%10} → ${rm}.`);
+  }
+  const k=ri(r,3,8),m=k+ri(r,3,6);
+  return mkMC(r,1,"NB","Chương I",`Cho M = {x ∈ ℕ | x ≥ ${k} và x ≤ ${m}}. Khẳng định nào ĐÚNG?`,`${k} ∈ M`,[`${k} ∉ M`,`${k-1} ∈ M`,`${m+1} ∈ M`],`Vì x ≥ ${k} và x ≤ ${m} nên M chứa cả ${k} và ${m} ⇒ ${k} ∈ M.`);
+}
+function gQ2(r,v){
+  if(v===0){
+    const n=pk(r,[36,45,48,54,60,72,75,84,90,96,108,120,140,150,180,200]),f=pf(n),ans=fPF(f);
+    const d1=n%4===0?`4 · ${n/4}`:`9 · ${n/9}`;
+    return mkMC(r,2,"NB","Chương II",`Phân tích ${n} ra thừa số nguyên tố (dạng lũy thừa chuẩn) được:`,ans,[d1,fPF(f.map(([p,e],i)=>i===0?[p,e+1]:[p,e])),fPF(f.map(([p,e],i)=>i===f.length-1?[p,e+1]:[p,e]))],`${n} = ${ans} (mọi cơ số đều là số nguyên tố).`);
+  }
+  if(v===1){
+    const pr=[2,3,5,7,11,13,17,19,23,29,31],cp=[9,15,21,27,33,39,49,51,57,63,91];
+    if(r()<.5){const p=pk(r,pr),c1=pk(r,cp),c2=pk(r,cp.filter(x=>x!==c1));return mkMC(r,2,"NB","Chương II","Trong các số sau, số nào là số nguyên tố?",`${p}`,["1",`${c1}`,`${c2}`],`${p} chỉ có 2 ước là 1 và ${p}. Số 1 không phải SNT; ${c1}, ${c2} là hợp số.`);}
+    const c=pk(r,cp),p1=pk(r,pr),p2=pk(r,pr.filter(x=>x!==p1));return mkMC(r,2,"NB","Chương II","Trong các số sau, số nào là hợp số?",`${c}`,["0",`${p1}`,`${p2}`],`${c} = ${fPF(pf(c))} là hợp số; 0 không phải SNT cũng không phải hợp số.`);
+  }
+  const n=pk(r,[12,15,16,18,20,24,28,30]),d=pDiv(n),ans=`{${d.join("; ")}}`;
+  return mkMC(r,2,"NB","Chương II",`Tập hợp các ước tự nhiên Ư(${n}) là:`,ans,[`{${d.slice(1).join("; ")}}`,`{0; ${d.join("; ")}}`,`{${d.slice(0,-1).join("; ")}}`],`Ư(${n}) không chứa 0, luôn gồm 1 và ${n}: ${ans}.`);
+}
+function gQ3(r,v){
+  if(v===0){
+    const a=ri(r,2,4),b=ri(r,1,3),el=Array.from({length:a+b+1},(_,i)=>i-a);
+    return mkMC(r,3,"NB","Chương III",`Cho B = {x ∈ ℤ | −${a} ≤ x ≤ ${b}}. Số phần tử của B là:`,`${el.length}`,[`${el.length-1}`,`${el.length-2}`,`${el.length+1}`],`Gồm cả 0 và hai đầu mút: B = {${el.join("; ")}} ⇒ ${el.length} phần tử.`);
+  }
+  if(v===1){
+    const k=ri(r,7,35),x=r()<.65?-k:k,op=-x;
+    return mkMC(r,3,"NB","Chương III",`Số đối của số nguyên ${x} là:`,`${op}`,[`${x}`,"0",`${op>0?op+1:op-1}`],`Vì (${x}) + (${op}) = 0 nên số đối của ${x} là ${op}.`);
+  }
+  const sc=pk(r,[
+    ["Nhiệt độ 3°C dưới 0°C được biểu diễn bằng số nguyên nào?","−3","3","−30","0","Dưới 0°C dùng số nguyên âm: −3."],
+    ["Tàu ngầm ở độ sâu 45 m dưới mực nước biển. Độ cao biểu diễn là:","−45 m","45 m","0 m","−54 m","Dưới mực nước biển biểu diễn là −45 m."],
+    ["Gửi 500 000đ (+500 000), rút ra 200 000đ. Khoản rút ra biểu diễn là:","−200 000đ","200 000đ","−300 000đ","300 000đ","Khoản rút/chi biểu diễn bằng số âm: −200 000đ."],
+    ["Archimedes sinh năm 287 trước Công nguyên, viết bằng số nguyên là:","−287","287","−278","0","Năm trước Công nguyên viết là −287."]
+  ]);
+  return mkMC(r,3,"NB","Chương III",sc[0],sc[1],[sc[2],sc[3],sc[4]],sc[5]);
+}
+function gQ4(r,v){
+  if(v===0){const a=ri(r,8,18),b=ri(r,2,a-2);return mkMC(r,4,"NB","Chương III","Khẳng định nào ĐÚNG khi so sánh số nguyên?",`−${a} ≤ −${b}`,[`−${a} > −${b}`,`−${b} ≤ −${a}`,`−${b} ≥ 0`],`Trên trục số, −${a} nằm bên trái −${b} nên −${a} < −${b} ⇒ −${a} ≤ −${b}.`);}
+  if(v===1){const a=ri(r,12,28),b=ri(r,5,a-3);return mkMC(r,4,"NB","Chương III",`Kết quả phép tính (−${a}) − (−${b}) là:`,`${-a+b}`,[`${-a-b}`,`${a-b}`,`${a+b}`],`(−${a}) − (−${b}) = (−${a}) + ${b} = ${-a+b}.`);}
+  const a=ri(r,4,9),b=ri(r,3,8);
+  if(r()<.5)return mkMC(r,4,"NB","Chương III",`Kết quả phép nhân (−${a}) · (−${b}) là:`,`${a*b}`,[`−${a*b}`,`−${a+b}`,`${a+b}`],`Nhân hai số nguyên cùng âm ra dương: ${a*b}.`);
+  return mkMC(r,4,"NB","Chương III",`Kết quả phép nhân (−${a}) · ${b} là:`,`−${a*b}`,[`${a*b}`,`−${a+b}`,`${b-a}`],`Nhân hai số nguyên khác dấu ra âm: −${a*b}.`);
+}
+function gQ5(r,v){
+  const bk=[
+    ["Mỗi góc trong của hình lục giác đều có số đo bằng:","120°","60°","90°","108°","Lục giác đều ghép từ 6 tam giác đều: 60° + 60° = 120°."],
+    ["Trong hình thoi, hai đường chéo có tính chất:","Vuông góc và cắt nhau tại trung điểm mỗi đường","Luôn bằng nhau và song song","Bằng độ dài cạnh hình thoi","Chỉ cắt nhau, không vuông góc","Hai đường chéo hình thoi vuông góc tại trung điểm mỗi đường."],
+    ["Khẳng định nào SAI về hình bình hành (tổng quát)?","Hai đường chéo vuông góc với nhau","Các cạnh đối song song và bằng nhau","Các góc đối bằng nhau","Hai đường chéo cắt nhau tại trung điểm mỗi đường","HBH tổng quát có hai đường chéo cắt nhau tại trung điểm, KHÔNG nhất thiết vuông góc."],
+    ["Trong hình thang cân, khẳng định nào ĐÚNG?","Hai đường chéo bằng nhau","Bốn cạnh đều bằng nhau","Hai đường chéo vuông góc nhau","Các góc đối luôn bằng nhau","Hình thang cân có hai cạnh bên và hai đường chéo bằng nhau."],
+    ["Trong hình chữ nhật, hai đường chéo có tính chất:","Bằng nhau và cắt nhau tại trung điểm mỗi đường","Vuông góc và không bằng nhau","Song song với nhau","Bằng chiều dài HCN","Hai đường chéo HCN bằng nhau và cắt nhau tại trung điểm mỗi đường."],
+    ["Số đo mỗi góc của tam giác đều là:","60°","90°","120°","45°","Tam giác đều có 3 góc bằng nhau, mỗi góc 60°."]
+  ],it=bk[v%bk.length];
+  return mkMC(r,5,"TH","Chương IV",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+}
+function gQ6(r,v){
+  if(v===0){const d1=2*ri(r,3,8),d2=ri(r,5,13),s=d1*d2/2;return mkMC(r,6,"TH","Chương IV",`Hình thoi có hai đường chéo ${d1} cm và ${d2} cm. Diện tích hình thoi là:`,`${s} cm²`,[`${d1*d2} cm²`,`${2*(d1+d2)} cm²`,`${d1+d2} cm²`,`${s+d1} cm²`,`${s+d2} cm²`],`S = (${d1} · ${d2}) : 2 = ${s} cm² (nhớ chia 2!).`);}
+  if(v===1){const a=ri(r,5,10),b=a+2*ri(r,2,4),h=ri(r,4,9),s=(a+b)*h/2;return mkMC(r,6,"TH","Chương IV",`Hình thang cân có hai đáy ${a} cm, ${b} cm và chiều cao ${h} cm. Diện tích là:`,`${s} cm²`,[`${(a+b)*h} cm²`,`${a*h} cm²`,`${b*h} cm²`,`${s+h} cm²`,`${a+b+h} cm²`],`S = ((${a} + ${b}) · ${h}) : 2 = ${s} cm².`);}
+  const a=ri(r,7,14),b=ri(r,5,9),h=ri(r,3,b-1);
+  if(r()<.5){const s=a*h;return mkMC(r,6,"TH","Chương IV",`Hình bình hành có đáy ${a} cm, cạnh bên ${b} cm và chiều cao ${h} cm. Diện tích là:`,`${s} cm²`,[`${a*b} cm²`,`${2*(a+b)} cm²`,`${b*h} cm²`,`${s+a} cm²`,`${s+b} cm²`],`S = đáy · cao = ${a} · ${h} = ${s} cm².`);}
+  const c=2*(a+b);return mkMC(r,6,"TH","Chương IV",`Hình bình hành có hai cạnh kề ${a} cm và ${b} cm. Chu vi là:`,`${c} cm`,[`${a+b} cm`,`${a*b} cm`,`${4*a} cm`,`${4*b} cm`,`${c+2} cm`],`C = 2 · (${a} + ${b}) = ${c} cm.`);
+}
+function gQ7(r,v){
+  const bk=[
+    ["Trong các chữ cái A, M, N, T — chữ nào có tâm ĐX nhưng KHÔNG có trục ĐX?","Chữ N","Chữ A","Chữ M","Chữ T","Xoay 180° chữ N trùng chính nó, nhưng không có trục gấp đôi.",-1],
+    ["Trong các chữ cái H, A, N, E — chữ nào có CẢ trục ĐX và tâm ĐX?","Chữ H","Chữ A","Chữ N","Chữ E","Chữ H có 2 trục ĐX và 1 tâm ĐX.",-1],
+    ["Hình phẳng nào có tâm ĐX nhưng KHÔNG có trục ĐX?","Hình bình hành (tổng quát)","Tam giác đều","Hình thang cân","Hình thoi","HBH có tâm ĐX (giao 2 đường chéo) nhưng 0 trục ĐX.",3],
+    ["Hình nào có trục ĐX nhưng KHÔNG có tâm ĐX?","Tam giác đều","Hình bình hành","Hình chữ nhật","Lục giác đều","Tam giác đều có 3 trục ĐX; xoay 180° bị lộn ngược nên không có tâm ĐX.",2],
+    ["Trong các chữ O, S, X, Z — chữ nào có trục đối xứng?","Chữ O và chữ X","Chỉ chữ S","Chỉ chữ Z","Cả 4 đều không có","S, Z chỉ có tâm ĐX; O và X có cả trục và tâm ĐX.",-1],
+    ["Quan sát hình dưới đây. Nhận xét đúng về tính đối xứng là:","Có 1 trục ĐX, không có tâm ĐX","Có 2 trục ĐX và 1 tâm ĐX","Không trục ĐX, có tâm ĐX","Có 4 trục ĐX","Hình bướm chỉ có 1 trục ĐX dọc ở giữa.",4]
+  ],it=bk[v%bk.length];
+  return mkMC(r,7,"NB","Chương V",it[0],it[1],[it[2],it[3],it[4]],it[5],it[6]>=0?`<div class="svgw">${svgB6(it[6],false)}</div>`:"");
+}
+function gQ8(r,v){
+  const bk=[
+    ["Hình lục giác đều có bao nhiêu trục đối xứng?","6 trục","3 trục","4 trục","2 trục","Lục giác đều có 6 trục đối xứng."],
+    ["Hình vuông có bao nhiêu trục đối xứng?","4 trục","2 trục","1 trục","8 trục","Hình vuông có 4 trục ĐX (2 đường chéo & 2 trục qua trung điểm cạnh đối)."],
+    ["Hình chữ nhật (dài ≠ rộng) có bao nhiêu trục đối xứng?","2 trục","4 trục","1 trục","0 trục","HCN (≠ vuông) chỉ có 2 trục ĐX (đường chéo KHÔNG phải trục ĐX)."],
+    ["Tam giác đều có bao nhiêu trục đối xứng?","3 trục","1 trục","6 trục","0 trục","Tam giác đều có 3 trục đối xứng."],
+    ["Hình thoi (không phải hình vuông) có bao nhiêu trục đối xứng?","2 trục","4 trục","1 trục","0 trục","Hình thoi có 2 trục ĐX là hai đường chéo."],
+    ["Hình thang cân (không phải HCN) có bao nhiêu trục đối xứng?","1 trục","2 trục","0 trục","4 trục","Hình thang cân có 1 trục ĐX qua trung điểm hai đáy."]
+  ],it=bk[v%bk.length];
+  return mkMC(r,8,"TH","Chương V",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+}
+
+function genExam(id){
+  const r=rng32(20260603+id*7919);
+  const mc=[gQ1(r,(id-1)%3),gQ2(r,(id-1)%3),gQ3(r,(id-1)%3),gQ4(r,(id-1)%3),gQ5(r,id-1),gQ6(r,(id-1)%3),gQ7(r,id-1),gQ8(r,id-1)];
+  // B1
+  const b1b=pk(r,[2,3,4,5]),b1p=b1b*b1b,b1a=ri(r,3,9),b1in=b1p+b1a,b1m=ri(r,2,4),b1o=b1m*b1in+ri(r,10,30);
+  const b1aQ=`${b1o} − ${b1m} · (${b1b}${sup(2)} + ${b1a})`,b1aS=[`= ${b1o} − ${b1m} · (${b1p} + ${b1a})`,`= ${b1o} − ${b1m} · ${b1in}`,`= ${b1o} − ${b1m*b1in} = ${b1o-b1m*b1in}`];
+  let b1bQ,b1bS,b1bT;
+  if(id%2===0){
+    b1bT="Phân phối với lũy thừa";const bs=pk(r,[2,3,4,5]),ep=bs===2?3:2,vl=Math.pow(bs,ep),x1=ri(r,28,65),x2=ri(r,45,88),x3=x1+x2-100>5?x1+x2-100:x1+x2-50,tot=x1+x2-x3;
+    b1bQ=`${bs}${sup(ep)} · ${x1} + ${bs}${sup(ep)} · ${x2} − ${bs}${sup(ep)} · ${x3}`;
+    b1bS=[`= ${bs}${sup(ep)} · (${x1} + ${x2} − ${x3})`,`= ${vl} · ${tot} = ${vl*tot}`];
+  }else{
+    b1bT="Chia lũy thừa cùng cơ số & a⁰ = 1";const bs=pk(r,[2,3,5]),m=ri(r,4,7),df=bs===2?3:2,n=m-df,p1=Math.pow(bs,df),c=pk(r,[2,3,4]),d=ri(r,3,7);
+    b1bQ=`${bs}${sup(m)} : ${bs}${sup(n)} + ${c}${sup(2)} · ${d} − 2026${sup(0)}`;
+    b1bS=[`= ${bs}<sup>${m}−${n}</sup> + ${c*c} · ${d} − 1`,`= ${p1} + ${c*c*d} − 1 = ${p1+c*c*d-1}`];
+  }
+  // B2
+  const z1=ri(r,21,69),z2=100-z1,z3=ri(r,35,89),z4=ri(r,15,45);
+  const b2aQ=`(−${z1}) + ${z3+z4} + (−${z2}) + (−${z4})`,b2aS=[`= [(−${z1}) + (−${z2})] + [${z3+z4} + (−${z4})]`,`= (−100) + ${z3} = ${z3-100}`];
+  let b2bQ,b2bS,b2bT;
+  if(id%2===0){
+    b2bT="Quy tắc dấu ngoặc";const a=ri(r,120,260),b=ri(r,25,65),c=ri(r,30,85),d=ri(r,15,55),rs=-b+d;
+    b2bQ=`(${a} − ${b} + ${c}) − (${a} + ${c} − ${d})`;
+    b2bS=[`= ${a} − ${b} + ${c} − ${a} − ${c} + ${d}`,`= (${a} − ${a}) + (${c} − ${c}) + (−${b} + ${d}) = ${rs}`];
+  }else{
+    b2bT="Đặt thừa số chung số nguyên âm";const k=ri(r,12,29),m=ri(r,32,68),n=100-m;
+    b2bQ=`(−${k}) · ${m} + (−${k}) · ${n}`;b2bS=[`= (−${k}) · (${m} + ${n}) = (−${k}) · 100 = −${k*100}`];
+  }
+  // B3
+  const x3=-ri(r,3,12),a3=ri(r,2,5),b3=ri(r,11,29),c3=a3*x3+b3;
+  const b3aQ=`${a3}x + ${b3} = ${c3}`,b3aS=[`${a3}x = ${c3} − ${b3} = ${c3-b3}`,`x = (${c3-b3}) : ${a3} = ${x3}`];
+  const bs3=pk(r,[2,3]),ep3=bs3===2?ri(r,3,5):ri(r,2,4),k3=ri(r,1,4),v3=Math.pow(bs3,ep3),ad3=ri(r,5,19),rh3=v3+ad3;
+  const b3bQ=`${bs3}<sup>x − ${k3}</sup> + ${ad3} = ${rh3} (x ∈ ℕ)`,b3bS=[`${bs3}<sup>x − ${k3}</sup> = ${rh3} − ${ad3} = ${v3} = ${bs3}${sup(ep3)}`,`x − ${k3} = ${ep3} ⇒ x = ${ep3+k3} (thỏa mãn).`];
+  const a3c=pk(r,[4,5,6,7,8,9,10,12]),k3c=ri(r,1,5),dv3=iDiv(a3c);
+  const b3cQ=`Tìm x ∈ ℤ sao cho ${a3c} ⋮ (x + ${k3c})`,b3cS=[`x + ${k3c} ∈ Ư(${a3c}) = {${dv3.join("; ")}} (đủ ước âm & dương).`,`⇒ x ∈ {${dv3.map(d=>d-k3c).join("; ")}}.`];
+  // B4
+  const d4=pk(r,[3,5,6,7,9]),m1=d4*ri(r,4,15),m2=d4*ri(r,3,12),isD=r()<.65,m3=isD?d4*ri(r,2,10):d4*ri(r,2,10)+ri(r,1,d4-1);
+  const b4aQ=`Không tính tổng, xét xem A = ${m1} + ${m2} + ${m3} có chia hết cho ${d4} không? Vì sao?`;
+  const b4aS=isD?[`${m1} ⋮ ${d4}; ${m2} ⋮ ${d4}; ${m3} ⋮ ${d4} ⇒ A ⋮ ${d4}.`]:[`${m1} ⋮ ${d4}; ${m2} ⋮ ${d4} nhưng ${m3} không chia hết cho ${d4} (dư ${m3%d4}) ⇒ A không chia hết cho ${d4}.`];
+  const sc4=(id-1)%4;let b4bQ,b4bS,b4bT;
+  if(sc4===0){
+    b4bT="ƯCLN — Xếp hàng đồng diễn";const g=pk(r,[4,6,8,9,12]),c1=ri(r,4,6),n1=g*c1,n2=g*(c1+1),n3=g*(c1+2),rg=gcd3(n1,n2,n3);
+    b4bQ=`Ba lớp 6A1, 6A2, 6A3 Trường THCS Thành An có ${n1}, ${n2} và ${n3} học sinh xếp thành các hàng dọc đều nhau không lẻ hàng. Xếp được nhiều nhất bao nhiêu hàng dọc? Mỗi hàng từng lớp có mấy học sinh?`;
+    b4bS=[`Số hàng dọc nhiều nhất x = ƯCLN(${n1}, ${n2}, ${n3}).`,`${n1} = ${fPF(pf(n1))}; ${n2} = ${fPF(pf(n2))}; ${n3} = ${fPF(pf(n3))} ⇒ x = ${rg} hàng.`,`Số HS mỗi hàng: 6A1: ${n1/rg}; 6A2: ${n2/rg}; 6A3: ${n3/rg} HS.`];
+  }else if(sc4===1){
+    b4bT="ƯCLN — Chia phần quà";const g=pk(r,[6,8,10,12,15,16,18]),k1=pk(r,[3,5,7]),n1=g*k1,n2=g*(k1+1),n3=g*(k1+2),rg=gcd3(n1,n2,n3);
+    b4bQ=`Chi đội 6A3 có ${n1} quyển vở, ${n2} bút bi và ${n3} thước kẻ chia đều thành các phần quà tặng bạn vượt khó. Chia được nhiều nhất bao nhiêu phần quà? Mỗi phần gồm những gì?`;
+    b4bS=[`Số phần quà nhiều nhất x = ƯCLN(${n1}, ${n2}, ${n3}).`,`${n1} = ${fPF(pf(n1))}; ${n2} = ${fPF(pf(n2))}; ${n3} = ${fPF(pf(n3))} ⇒ x = ${rg} phần quà.`,`Mỗi phần có: ${n1/rg} vở, ${n2/rg} bút bi, ${n3/rg} thước kẻ.`];
+  }else if(sc4===2){
+    b4bT="BCNN — Lịch trực thư viện";const[q1,q2,q3]=pk(r,[[6,8,12],[8,10,12],[6,9,12],[9,12,15],[8,12,18],[6,10,15],[10,12,15]]),L=lcm3(q1,q2,q3);
+    b4bQ=`Ba bạn An, Bình, Chi lớp 6A3 cùng trực thư viện hôm nay. Cứ ${q1} ngày An trực 1 lần, ${q2} ngày Bình trực 1 lần, ${q3} ngày Chi trực 1 lần. Sau ít nhất bao nhiêu ngày cả ba lại cùng trực?`;
+    b4bS=[`Số ngày ít nhất x = BCNN(${q1}, ${q2}, ${q3}).`,`${q1} = ${fPF(pf(q1))}; ${q2} = ${fPF(pf(q2))}; ${q3} = ${fPF(pf(q3))} ⇒ x = ${L} ngày.`];
+  }else{
+    b4bT="BCNN — Giờ xe buýt khởi hành";const[t1,t2]=pk(r,[[12,18],[15,20],[12,15],[18,24],[15,25],[20,30],[16,24],[10,15]]),L=lcm(t1,t2),hh=6+Math.floor(L/60),mm=L%60;
+    b4bQ=`Tại bến xe Ninh Bình, hai tuyến xe buýt cùng khởi hành lúc 6 giờ 00 phút. Tuyến 1 cứ ${t1} phút/chuyến, tuyến 2 cứ ${t2} phút/chuyến. Sau ít nhất bao nhiêu phút hai tuyến lại cùng khởi hành? Lúc đó là mấy giờ?`;
+    b4bS=[`x = BCNN(${t1}, ${t2}) = ${L} phút (${t1} = ${fPF(pf(t1))}; ${t2} = ${fPF(pf(t2))}).`,`Đổi ${L} phút = ${Math.floor(L/60)} giờ ${mm} phút ⇒ lúc ${hh} giờ ${p2(mm)} phút.`];
+  }
+  // B5
+  const d5=[
+    [`Vẽ hình chữ nhật ABCD có AB = ${ri(r,5,7)} cm, BC = ${ri(r,3,4)} cm.`,`Vẽ AB bằng thước → dùng êke kẻ 2 tia vuông góc tại A, B lấy AD = BC → nối CD.`],
+    [`Vẽ hình bình hành MNPQ có MN = ${ri(r,5,6)} cm, MQ = ${ri(r,3,4)} cm.`,`Vẽ MN và tia Mx lấy MQ → dùng compa vẽ cung (Q; MN) cắt cung (N; MQ) tại P → nối PQ, PN.`],
+    [`Vẽ hình thoi EFGH có cạnh bằng ${ri(r,3,5)} cm.`,`Vẽ EF = a, tia Ex lấy EH = a → compa mở a vẽ 2 cung tâm H, F cắt nhau tại G → nối HG, FG.`]
+  ][(id-1)%3];
+  const L=ri(r,14,24),W=ri(r,8,12),b=ri(r,3,6),sR=L*W,sH=b*W,sRm=sR-sH,k5=id%2;
+  let b5bQ,b5bS;
+  if(k5===0){
+    b5bQ=`Mảnh vườn HCN ABCD dài AB = ${L} m, rộng AD = ${W} m có bồn hoa hình bình hành EFGH đáy EF = ${b} m (như hình). Tính: (1) Chu vi mảnh vườn; (2) Diện tích bồn hoa và diện tích phần đất còn lại.`;
+    b5bS=[`Chu vi vườn: C = 2·(${L} + ${W}) = ${2*(L+W)} m.`,`Diện tích vườn S₁ = ${L}·${W} = ${sR} m²; Diện tích bồn hoa S₂ = ${b}·${W} = ${sH} m².`,`Diện tích phần đất còn lại: S = ${sR} − ${sH} = ${sRm} m².`];
+  }else{
+    const pr=pk(r,[120000,140000,150000,180000,200000]);
+    b5bQ=`Khu vườn HCN ABCD dài ${L} m, rộng ${W} m có lối đi hình bình hành EFGH rộng EF = ${b} m (như hình). (1) Tính diện tích lối đi và phần đất còn lại; (2) Tính chi phí lát gạch lối đi biết giá ${vnd(pr)}/m².`;
+    b5bS=[`Diện tích lối đi: S₁ = ${b}·${W} = ${sH} m². Phần còn lại: ${sR} − ${sH} = ${sRm} m².`,`Chi phí lát gạch: ${sH} · ${pr.toLocaleString("vi-VN")} = ${vnd(sH*pr)}.`];
+  }
+  // B6
+  const m6=(id-1)%6,d6=[
+    ["hoa 6 cánh trong lục giác đều","6 trục đối xứng","Có tâm ĐX là tâm O lục giác đều","bông tuyết, tổ ong"],
+    ["gạch bông hình vuông","4 trục đối xứng (2 đường chéo & 2 trục trung điểm cạnh)","Có tâm ĐX là giao điểm O hai đường chéo","viên gạch vuông, khăn vuông"],
+    ["biển báo tam giác đều","3 trục đối xứng","KHÔNG có tâm đối xứng (xoay 180° bị lộn ngược)","biển báo tam giác đều"],
+    ["khung hình bình hành (≠ HCN/thoi)","0 trục đối xứng","Có tâm ĐX là giao điểm O hai đường chéo","chong chóng 2 cánh, chữ N/S/Z"],
+    ["hình cánh bướm","1 trục đối xứng dọc qua thân","KHÔNG có tâm đối xứng","chiếc lá cân đối, chữ A"],
+    ["họa tiết hình thoi (≠ vuông)","2 trục đối xứng (chính là 2 đường chéo)","Có tâm ĐX là giao điểm O hai đường chéo","cửa hoa sắt hình thoi"]
+  ][m6];
+
+  return{id,code:`6A3-DE${p2(id)}`,mc,essay:[
+    {n:1,pts:1.25,t:"Bài 1 (1,25đ) — Phép tính trên ℕ",ps:[{k:"a",p:.5,q:`Tính: ${b1aQ}`,s:b1aS},{k:"b",p:.75,q:`Tính hợp lí (${b1bT}): ${b1bQ}`,s:b1bS}]},
+    {n:2,pts:1,t:"Bài 2 (1,0đ) — Phép tính trên ℤ",ps:[{k:"a",p:.5,q:`Tính nhanh: ${b2aQ}`,s:b2aS},{k:"b",p:.5,q:`Tính hợp lí (${b2bT}): ${b2bQ}`,s:b2bS}]},
+    {n:3,pts:1.5,t:"Bài 3 (1,5đ) — Tìm số nguyên x",ps:[{k:"a",p:.5,q:`Tìm x ∈ ℤ: ${b3aQ}`,s:b3aS},{k:"b",p:.5,q:`Tìm x ∈ ℕ: ${b3bQ}`,s:b3bS},{k:"c",p:.5,q:b3cQ,s:b3cS}]},
+    {n:4,pts:2,t:`Bài 4 (2,0đ) — Chia hết & Toán thực tế (${b4bT})`,ps:[{k:"a",p:.5,q:b4aQ,s:b4aS},{k:"b",p:1.5,q:b4bQ,s:b4bS}]},
+    {n:5,pts:1.5,t:"Bài 5 (1,5đ) — Hình học phẳng & Thực tiễn",svg:svgB5(L,W,b,k5),ps:[{k:"a",p:.5,q:d5[0],s:[d5[1]]},{k:"b",p:1,q:b5bQ,s:b5bS}]},
+    {n:6,pts:.75,t:"Bài 6 (0,75đ) — Tính đối xứng trong tự nhiên & hình phẳng",m6,ps:[{k:"a",p:.75,q:`Quan sát hình (${d6[0]}): (1) Hình có mấy trục đối xứng? (2) Có tâm đối xứng không, ở vị trí nào? (3) Nêu 1 ví dụ thực tế tương tự.`,s:[`1) ${d6[1]}.`,`2) ${d6[2]}.`,`3) VD: ${d6[3]}.`]}]}
+  ]};
+}
+
+/* ===== MODULE 1 UI ===== */
+let curId=S.p.le||1,curF="all",curEx=null,tInt=null,tRun=false;
+const getSt=id=>(S.e[id]||(S.e[id]={a:{},t:5400,sub:false,sc:null,es:{}}));
+const fClk=s=>`${p2(Math.floor(Math.max(0,s)/60))}:${p2(Math.max(0,s)%60)}`;
+const updProg=()=>{let d=0;for(let i=1;i<=30;i++)if(S.e[i]&&S.e[i].sub)d++;$("#hprog").textContent=`Đã nộp: ${d}/30`;};
+
+function drawGrid(){
+  let h="";
+  for(let i=1;i<=30;i++){
+    const st=S.e[i],dn=!!(st&&st.sub),dr=!!(st&&!dn&&(Object.keys(st.a||{}).length||st.t<5400));
+    if(curF==="todo"&&dn||curF==="done"&&!dn)continue;
+    const tl=st&&st.es?Object.values(st.es).reduce((x,y)=>x+ +y,0):0;
+    const lb=dn?`${st.sc.toFixed(2)}đ${tl>0?"+"+tl.toFixed(1):""}`:(dr?"Nháp":"90'");
+    h+=`<button class="ex${i===curId?" cur":""}${dn?" done":""}${dr?" drf":""}" data-ex="${i}">Đề ${p2(i)}<span>${lb}</span></button>`;
+  }
+  const g=$("#egrid");g.innerHTML=h||`<p class="mu" style="grid-column:1/-1;margin:4px 0">Không có đề nào trong mục lọc này.</p>`;
+  $$(".ex",g).forEach(b=>b.onclick=()=>selEx(+b.dataset.ex));updProg();
+}
+function stopT(){clearInterval(tInt);tInt=null;tRun=false;const b=$("#btim");if(b)b.textContent="▶ Bắt đầu";}
+function togT(){
+  if(tRun){stopT();save();return;}
+  const st=getSt(curId);if(st.t<=0)st.t=5400;tRun=true;
+  const b=$("#btim");if(b)b.textContent="⏸ Tạm dừng";
+  let tk=0;
+  tInt=setInterval(()=>{
+    st.t=Math.max(0,st.t-1);tk++;
+    const tv=$("#tval");if(tv){tv.textContent=fClk(st.t);tv.classList.toggle("low",st.t<=300);}
+    if(tk%5===0)save();
+    if(st.t===0){stopT();save();toast("⏰ Hết 90 phút! Hãy nộp bài để chấm điểm.");}
+  },1000);
+}
+function mkSync(id){
+  const st=getSt(id),ex=curEx&&curEx.id===id?curEx:genExam(id),wr=[];
+  ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push("C"+(i+1));});
+  const sc=st.sc!=null?st.sc.toFixed(2):"0.00",tl=Object.values(st.es||{}).reduce((x,y)=>x+ +y,0);
+  return`6A3-DE${p2(id)}-${sc}D${tl>0?"-TL"+tl.toFixed(2):""}${wr.length?"-SAI:"+wr.join(","):"-FULL"}`;
+}
+function selEx(id){stopT();curId=id;S.p.le=id;save();curEx=genExam(id);drawGrid();drawEx();}
+
+function drawEx(){
+  const ex=curEx,st=getSt(ex.id),host=$("#ehost"),L=["A","B","C","D"];
+  const wr=[];if(st.sub)ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push(i);});
+  const tl=Object.values(st.es||{}).reduce((x,y)=>x+ +y,0);
+  let h=`<div class="ehead"><div><div class="row"><span class="bg bg-p">${ex.code}</span><span class="bg">90' · 30% NB · 30% TH · 40% VD</span><span class="bg bg-ok">💾 Tự lưu nháp</span></div><h2 style="margin:5px 0 2px;font-size:1.18em">ĐỀ KIỂM TRA CUỐI HỌC KÌ I — ĐỀ SỐ ${p2(ex.id)}</h2><small class="mu">Toán 6 · Lớp 6A3 THCS Thành An · Chuẩn Sở GDĐT Ninh Bình</small></div><div class="tbox no-p"><span>⏱</span><span class="tval${st.t<=300?" low":""}" id="tval">${fClk(st.t)}</span><button class="btn bs bp" id="btim">▶ Bắt đầu</button><button class="btn bs" id="brst" title="Làm lại đề này">↻</button></div></div>`;
+  if(st.sub){
+    const sc=mkSync(ex.id);
+    h+=`<div class="rban no-p"><div><strong>Kết quả Đề ${p2(ex.id)}:</strong> TN <strong>${st.sc.toFixed(2)}/2,00đ</strong> (${8-wr.length}/8 đúng)${tl>0?` · TL tự chấm: <strong>${tl.toFixed(2)}/8,00đ</strong> · <strong>Tổng: ${(st.sc+tl).toFixed(2)}/10đ</strong>`:""}<div class="row" style="margin-top:5px"><span class="mu" style="font-size:.85em">Mã báo cáo:</span><span class="scode" id="scv">${sc}</span><button class="btn bs" id="bcp">📋 Sao chép</button></div></div><div>${wr.length?`<button class="btn ba" id="bdrl">🎯 Luyện lại ${wr.length} câu sai</button>`:`<span class="bg bg-ok" style="padding:6px 11px">🏆 8/8 Trắc nghiệm!</span>`}</div></div>`;
+  }
+  h+=`<div class="phdr"><span>PHẦN I. TRẮC NGHIỆM (2,0 điểm)</span><span>8 câu · 0,25đ/câu</span></div>`;
+  ex.mc.forEach((q,i)=>{
+    const ch=st.a[i];
+    h+=`<article class="qc${st.sub?(ch===q.ans?" ok":" er"):""}" id="q-${i}"><div class="row" style="margin-bottom:5px"><span class="bg bg-p">Câu ${q.id}</span><span class="bg">${q.lvl}</span><span class="bg">${q.ch}</span></div><p style="margin:0 0 9px;font-weight:500">${q.stem}</p>${q.svg}<div class="opts">${q.opts.map((o,oi)=>`<button class="opt${ch===oi?" sel":""}${st.sub?(oi===q.ans?" ok":(ch===oi?" er":"")):""}" data-q="${i}" data-o="${oi}" ${st.sub?"disabled":""}><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div>${st.sub?`<div class="exp"><strong>${ch===q.ans?"✅ Chính xác!":"❌ Chưa đúng — Đáp án "+L[q.ans]+"."}</strong> ${q.exp}</div>`:""}</article>`;
+  });
+  if(!st.sub)h+=`<div class="row btw no-p" style="margin:12px 0 18px"><span class="mu">Đã chọn: <strong id="mcnt">${Object.keys(st.a).length}</strong>/8 câu</span><button class="btn bp" id="bsub">✔ Nộp bài &amp; Chấm Trắc nghiệm</button></div>`;
+  h+=`<div class="phdr"><span>PHẦN II. TỰ LUẬN (8,0 điểm)</span><span>6 bài · Kèm hướng dẫn chấm &amp; tự chấm</span></div>`;
+  ex.essay.forEach((b,bi)=>{
+    const cv=st.es&&st.es[bi]!=null?st.es[bi]:0;
+    h+=`<article class="qc"><div class="row btw" style="margin-bottom:7px"><strong>${b.t}</strong><button class="btn bs no-p" data-sol="${bi}">👁 Xem đáp án</button></div>${b.svg?`<div class="svgw">${b.svg}</div>`:""}${b.m6!==undefined?`<div class="svgw" id="b6w">${svgB6(b.m6,false)}</div>`:""}${b.ps.map(p=>`<p style="margin:5px 0"><strong>${b.ps.length>1?p.k+") ":""}</strong><em>(${p.p.toFixed(2).replace(".",",")}đ)</em> ${p.q}</p>`).join("")}<div class="sol" id="sol-${bi}">${b.m6!==undefined?`<div style="margin-bottom:7px"><button class="btn bs bp" id="bsym6">✨ Hiện trục &amp; tâm đối xứng</button></div>`:""}${b.ps.map(p=>`<div style="margin-bottom:7px"><strong>Hướng dẫn ${b.ps.length>1?p.k+")":""} (${p.p.toFixed(2).replace(".",",")}đ):</strong>${p.s.map(s=>`<div class="step">${s}</div>`).join("")}</div>`).join("")}<div class="rub no-p"><label>Tự chấm Bài ${b.n}: <input type="range" min="0" max="${b.pts}" step="0.25" value="${cv}" data-rb="${bi}"><strong id="rv-${bi}">${(+cv).toFixed(2)}</strong> / ${b.pts.toFixed(2)}đ</label></div></div></article>`;
+  });
+  host.innerHTML=h;
+  $("#btim").onclick=togT;
+  $("#brst").onclick=()=>{if(!confirm(`Làm lại Đề ${p2(ex.id)} từ đầu?`))return;stopT();S.e[ex.id]={a:{},t:5400,sub:false,sc:null,es:{}};save();drawGrid();drawEx();toast("Đã đặt lại Đề "+p2(ex.id));};
+  $$(".opt",host).forEach(b=>b.onclick=()=>{
+    const qi=+b.dataset.q,oi=+b.dataset.o;st.a[qi]=oi;save();
+    $$(".opt",$(`#q-${qi}`,host)).forEach(x=>x.classList.toggle("sel",+x.dataset.o===oi));
+    const c=$("#mcnt");if(c)c.textContent=Object.keys(st.a).length;drawGrid();
+  });
+  const sb=$("#bsub");if(sb)sb.onclick=()=>{stopT();let ok=0;ex.mc.forEach((q,i)=>{if(st.a[i]===q.ans)ok++;});st.sub=true;st.sc=ok*.25;save();drawGrid();drawEx();toast(`Đề ${p2(ex.id)}: ${ok}/8 đúng (${st.sc.toFixed(2)}đ)`);};
+  $$("[data-sol]",host).forEach(b=>b.onclick=()=>{const p=$(`#sol-${b.dataset.sol}`,host),o=p.classList.toggle("on");b.textContent=o?"🙈 Ẩn đáp án":"👁 Xem đáp án";});
+  let s6=false;const bs6=$("#bsym6",host);if(bs6)bs6.onclick=()=>{s6=!s6;$("#b6w",host).innerHTML=svgB6(ex.essay[5].m6,s6);bs6.textContent=s6?"🙈 Ẩn trục & tâm ĐX":"✨ Hiện trục & tâm đối xứng";};
+  $$("[data-rb]",host).forEach(inp=>inp.oninput=()=>{const bi=+inp.dataset.rb;st.es[bi]=+inp.value;$(`#rv-${bi}`,host).textContent=(+inp.value).toFixed(2);save();drawGrid();const sc=$("#scv");if(sc)sc.textContent=mkSync(ex.id);});
+  const cp=$("#bcp");if(cp)cp.onclick=()=>{const c=mkSync(ex.id);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>toast("Đã chép: "+c)).catch(()=>toast("Mã: "+c));else toast("Mã: "+c);};
+  const dr=$("#bdrl");if(dr)dr.onclick=()=>openDrill(ex,wr);
+}
+
+function openDrill(ex,wr){
+  let sd=Date.now()%100000,varMode=false;const gs=[gQ1,gQ2,gQ3,gQ4,gQ5,gQ6,gQ7,gQ8],L=["A","B","C","D"];
+  const draw=()=>{
+    const its=wr.map(qi=>varMode?gs[qi](rng32(sd+qi*997),ri(rng32(sd+qi*31),0,5)%3):ex.mc[qi]);
+    let h=`<div class="row btw" style="margin-bottom:10px"><span class="bg bg-wn">Luyện ${wr.length} câu sai · Đề ${p2(ex.id)}</span><button class="btn bs bp" id="bdv">${varMode?"🎲 Đổi biến thể mới":"✨ Sinh biến thể tương tự"}</button></div>`;
+    its.forEach((q,di)=>{h+=`<div class="qc" id="dq-${di}"><div class="row" style="margin-bottom:5px"><span class="bg bg-p">Câu ${q.id}</span><span class="bg">${q.ch}</span>${varMode?'<span class="bg bg-wn">Biến thể</span>':""}</div><p style="margin:0 0 8px">${q.stem}</p>${q.svg}<div class="opts">${q.opts.map((o,oi)=>`<button class="opt" data-dq="${di}" data-do="${oi}"><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div><div class="exp" id="de-${di}" style="display:none"></div></div>`;});
+    modal(`🎯 Luyện câu sai — Đề ${p2(ex.id)}`,h);
+    $("#bdv").onclick=()=>{varMode=true;sd+=137;draw();};
+    $$("[data-dq]",$("#mbod")).forEach(b=>b.onclick=()=>{
+      const di=+b.dataset.dq,oi=+b.dataset.do,q=its[di];
+      $$(".opt",$(`#dq-${di}`)).forEach(x=>{const i=+x.dataset.do;x.classList.remove("ok","er");if(i===q.ans)x.classList.add("ok");else if(i===oi)x.classList.add("er");});
+      const e=$(`#de-${di}`);e.style.display="block";e.innerHTML=`<strong>${oi===q.ans?"✅ Đã khắc phục!":"❌ Vẫn nhầm — Đáp án "+L[q.ans]+"."}</strong> ${q.exp}`;
+    });
+  };
+  draw();
+}
+
+$("#bimp").onclick=()=>{
+  modal("📥 Tra cứu Mã Báo Cáo (Portable State Sync)",`<p class="mu" style="margin-top:0">Dán mã học sinh gửi (VD: <code class="mono">6A3-DE01-1.75D-SAI:C4</code>) để xem nhanh kết quả và mở đúng đề.</p><div class="row" style="margin-bottom:10px"><input id="syin" class="sin mono" placeholder="6A3-DE01-1.75D-SAI:C4"><button class="btn bp" id="syp">Giải mã</button></div><div id="syout"></div>`);
+  $("#syp").onclick=()=>{
+    const m=$("#syin").value.trim().toUpperCase().match(/^6A3-DE(\d{2})-(\d+(?:\.\d+)?)D(?:-TL(\d+(?:\.\d+)?))?-(FULL|SAI:[C0-9,]+)$/);
+    if(!m||+m[1]<1||+m[1]>30){$("#syout").innerHTML=`<div class="trap">Mã chưa đúng định dạng (VD: <code>6A3-DE01-1.75D-SAI:C4</code>).</div>`;return;}
+    const de=+m[1];
+    $("#syout").innerHTML=`<div class="qc ok"><strong>Đề số ${p2(de)}</strong> · Trắc nghiệm: <strong>${m[2]}/2,00đ</strong>${m[3]?` · Tự luận: <strong>${m[3]}/8,00đ</strong>`:""}<br>Câu sai: <strong>${m[4]==="FULL"?"Không sai câu nào (8/8)!":m[4].replace("SAI:","")}</strong><div style="margin-top:8px"><button class="btn bs bp" id="opde">Mở Đề ${p2(de)}</button></div></div>`;
+    $("#opde").onclick=()=>{closeM();selEx(de);};
+  };
+};
+$("#bprt").onclick=()=>window.print();
+$$(".fb").forEach(b=>b.onclick=()=>{$$(".fb").forEach(x=>x.classList.remove("on"));b.classList.add("on");curF=b.dataset.f;drawGrid();});
+
+/* ===== MODULE 3 DATA (SHARED 50 TRAP CARDS FOR ZERO-G & CHAPTER FLIP DECKS) ===== */
+const ZG_DECKS=[
+  {n:"Bộ 1 · Số tự nhiên & Lũy thừa",c:[
+    ["3² = 6",false,"Bẫy! 3² = 3 · 3 = 9, không phải 3 · 2."],
+    ["2³ = 3²",false,"Bẫy! 2³ = 8 còn 3² = 9 nên 2³ ≠ 3²."],
+    ["2026⁰ = 1",true,"Chuẩn! Quy ước a⁰ = 1 với mọi a ≠ 0."],
+    ["5⁰ = 0",false,"Bẫy! 5⁰ = 1 (không phải 0)."],
+    ["Số La Mã XIX = 19",true,"Chuẩn! X = 10 và IX = 9 ⇒ 19."],
+    ["Số La Mã XIV = 16",false,"Bẫy! XIV = 14, còn XVI mới là 16."],
+    ["Số La Mã XXIV = 24",true,"Chuẩn! XX = 20 và IV = 4 ⇒ 24."],
+    ["{x ∈ ℕ | 2 ≤ x ≤ 5} có 3 phần tử",false,"Bẫy! Có dấu ≤ nên gồm {2;3;4;5} → 4 phần tử."],
+    ["0 ∈ ℕ*",false,"Bẫy! ℕ* = {1; 2; 3; ...} KHÔNG chứa số 0."],
+    ["2⁵ : 2² = 2³",true,"Chuẩn! Chia lũy thừa cùng cơ số: giữ cơ số, trừ số mũ."]
+  ]},
+  {n:"Bộ 2 · Chia hết & Số nguyên tố",c:[
+    ["Số 1 là số nguyên tố nhỏ nhất",false,"Bẫy! 0 và 1 không phải SNT; SNT nhỏ nhất là 2."],
+    ["Số 0 là hợp số",false,"Bẫy! 0 không phải SNT cũng không phải hợp số."],
+    ["Số 2 là số nguyên tố chẵn duy nhất",true,"Chuẩn! Mọi số chẵn > 2 đều chia hết cho 2."],
+    ["60 = 4 · 3 · 5 là phân tích TSNT",false,"Bẫy! 4 chưa là SNT. Chuẩn là 60 = 2² · 3 · 5."],
+    ["36 = 2² · 3² là phân tích TSNT",true,"Chuẩn! 2 và 3 đều là số nguyên tố."],
+    ["Số 51 là số nguyên tố",false,"Bẫy! 5+1=6 ⋮ 3 ⇒ 51 = 3 · 17 là hợp số."],
+    ["Mọi số lẻ > 1 đều là SNT",false,"Bẫy! 9, 15, 21, 27... lẻ nhưng là hợp số."],
+    ["a ⋮ 3 và b ⋮ 3 ⇒ (a + b) ⋮ 3",true,"Chuẩn! Tính chất chia hết của một tổng."],
+    ["ƯCLN(12, 18) = 36",false,"Bẫy! 36 là BCNN; còn ƯCLN(12, 18) = 6."],
+    ["BCNN(4, 6) = 12",true,"Chuẩn! 4 = 2²; 6 = 2 · 3 ⇒ BCNN = 2² · 3 = 12."]
+  ]},
+  {n:"Bộ 3 · Số nguyên & Dấu ngoặc",c:[
+    ["−10 > −5",false,"Bẫy! Trên trục số −10 bên trái −5 nên −10 < −5."],
+    ["−7 ≤ −3",true,"Chuẩn! Vì −7 < −3 nên −7 ≤ −3 đúng."],
+    ["Số đối của −15 là 15",true,"Chuẩn! (−15) + 15 = 0."],
+    ["−(a − b) = −a − b",false,"Bẫy! Bỏ ngoặc dấu '−' phải đổi dấu mọi hạng tử: −a + b."],
+    ["−(a − b + c) = −a + b − c",true,"Chuẩn! Đổi dấu toàn bộ hạng tử trong ngoặc."],
+    ["(−3) · (−4) = −12",false,"Bẫy! Nhân hai số âm ra kết quả DƯƠNG: +12."],
+    ["(−5) + (−7) = −12",true,"Chuẩn! Cộng hai số nguyên âm."],
+    ["(−8) − (−3) = −11",false,"Bẫy! (−8) − (−3) = (−8) + 3 = −5."],
+    ["Mọi số nguyên âm đều nhỏ hơn 0",true,"Chuẩn! Số nguyên âm < 0 < số nguyên dương."],
+    ["Ư(6) trong ℤ chỉ gồm {1; 2; 3; 6}",false,"Bẫy! Trong ℤ còn có ước âm: {±1; ±2; ±3; ±6}."]
+  ]},
+  {n:"Bộ 4 · Hình phẳng & Diện tích",c:[
+    ["Diện tích hình thoi = d₁ · d₂",false,"Bẫy! Quên chia 2! Đúng là S = (d₁ · d₂) : 2."],
+    ["S hình thang = ((a + b) · h) : 2",true,"Chuẩn! Tổng hai đáy nhân chiều cao chia 2."],
+    ["Hai đường chéo HBH vuông góc nhau",false,"Bẫy! HBH tổng quát hai đường chéo không vuông góc."],
+    ["Hai đường chéo hình thoi vuông góc nhau",true,"Chuẩn! Và cắt nhau tại trung điểm mỗi đường."],
+    ["Hai đường chéo hình thang cân bằng nhau",true,"Chuẩn! Tính chất quan trọng của hình thang cân."],
+    ["Mỗi góc lục giác đều bằng 120°",true,"Chuẩn! Ghép từ 6 tam giác đều (60° + 60° = 120°)."],
+    ["S hình bình hành = tích hai cạnh kề",false,"Bẫy! Đúng là S = đáy · chiều cao tương ứng."],
+    ["Chu vi hình thoi cạnh a là 4a",true,"Chuẩn! Hình thoi có 4 cạnh bằng nhau."],
+    ["Hình chữ nhật có 4 cạnh bằng nhau",false,"Bẫy! HCN chỉ có các cạnh đối bằng nhau."],
+    ["Hai đường chéo HBH luôn bằng nhau",false,"Bẫy! Đường chéo HBH tổng quát không bằng nhau."]
+  ]},
+  {n:"Bộ 5 · Tính đối xứng",c:[
+    ["HBH có tâm ĐX nhưng KHÔNG có trục ĐX",true,"Chuẩn! (Xét hình bình hành tổng quát)."],
+    ["Tam giác đều có 3 trục ĐX, KHÔNG có tâm ĐX",true,"Chuẩn! Xoay 180° tam giác đều bị lộn ngược."],
+    ["Tam giác đều có tâm đối xứng",false,"Bẫy! Tam giác đều không có tâm đối xứng."],
+    ["Hình bình hành có 2 trục đối xứng",false,"Bẫy! Hình bình hành tổng quát có 0 trục ĐX."],
+    ["Hình lục giác đều có 6 trục đối xứng",true,"Chuẩn! Và có 1 tâm đối xứng."],
+    ["HCN (≠ vuông) có 4 trục đối xứng",false,"Bẫy! Chỉ có 2 trục ĐX (đường chéo không phải trục ĐX)."],
+    ["Chữ N có tâm ĐX, không có trục ĐX",true,"Chuẩn! Xoay 180° chữ N trùng khít chính nó."],
+    ["Chữ A có cả trục ĐX và tâm ĐX",false,"Bẫy! Chữ A chỉ có 1 trục ĐX dọc, không tâm ĐX."],
+    ["Hình thang cân có 1 trục đối xứng",true,"Chuẩn! Đi qua trung điểm hai đáy."],
+    ["Hình thoi có 2 trục ĐX và 1 tâm ĐX",true,"Chuẩn! Hai đường chéo là 2 trục, giao điểm là tâm ĐX."]
+  ]}
+];
+
+/* ===== MODULE 2: 5 CHAPTERS SGK KNTT ===== */
+const CHS=[
+  {id:1,s:"Chương I",t:"Tập hợp các số tự nhiên",m:"12 tiết · 2,0đ",
+   dg:[["B","Thầy Túc ơi! Em tưởng 3² = 3·2 = 6 và 2026⁰ = 0 ạ?"],["T","Bẫy kinh điển Chương I đó Bi! 3² = 3·3 = 9; còn với a ≠ 0 luôn quy ước a⁰ = 1 nên 2026⁰ = 1 nhé!"],["B","Thế tập {x ∈ ℕ | 2 ≤ x ≤ 5} có lấy 2 và 5 không thầy?"],["T","Có chứ! Dấu ≤ (nhỏ hơn hoặc bằng) lấy cả 2 đầu mút → {2; 3; 4; 5} có 4 phần tử!"]],
+   ls:[
+     ["Bài 1–2: Tập hợp & Số La Mã","tập hợp N N* thuộc La Mã XIV XIX XXIV XXIX","• ℕ = {0;1;2;...}; ℕ* = {1;2;3;...} (không có 0). Kí hiệu thuộc (∈), không thuộc (∉).<br>• Số La Mã: I=1, V=5, X=10; IV=4, IX=9 ⇒ <strong>XIV=14, XIX=19, XXIV=24, XXIX=29</strong>."],
+     ["Bài 3: Thứ tự trong ℕ & Kí hiệu ≤, ≥","thứ tự nhỏ hơn hoặc bằng lớn hơn đếm phần tử","• a ≤ b (a < b hoặc a = b); a ≥ b (a > b hoặc a = b).<br>• Tập {x ∈ ℕ | a ≤ x ≤ b} có đúng <strong>b − a + 1</strong> phần tử."],
+     ["Bài 4–5: Phép tính & Tính chất phân phối","cộng trừ nhân chia phân phối","• <strong>a·b + a·c = a·(b + c)</strong>; <strong>a·b − a·c = a·(b − c)</strong> (rất hay dùng tính nhanh)."],
+     ["Bài 6–7: Lũy thừa & Thứ tự phép tính","lũy thừa a^n a^0 cùng cơ số ngoặc thứ tự","• aⁿ = a·a·...·a (n thừa số). Quy ước: <strong>a¹ = a; a⁰ = 1 (a ≠ 0)</strong>.<br>• aᵐ·aⁿ = aᵐ⁺ⁿ; aᵐ:aⁿ = aᵐ⁻ⁿ (a≠0, m≥n). Thứ tự: ( ) → [ ] → { }; Lũy thừa → Nhân, chia → Cộng, trừ."]
+   ],
+   tr:["Nhầm aⁿ thành a·n (3² = 9 ≠ 6; 2³ = 8 ≠ 3² = 9).","Quên a⁰ = 1 (hay viết nhầm 2026⁰ = 0).","Nhầm ≤ với < khi đếm phần tử; nhầm 0 ∈ ℕ*.","Nhầm XIX = 19 với XXI = 21; XIV = 14 với XVI = 16."],
+   pr:[
+     ["NB","Tập A = {x ∈ ℕ* | x ≤ 4} viết liệt kê là:",["{1; 2; 3; 4}","{0; 1; 2; 3; 4}","{1; 2; 3}","{0; 1; 2; 3}"],0,"ℕ* không chứa 0; ≤ lấy cả 4.","A = {1; 2; 3; 4}."],
+     ["TH","Giá trị 2⁵ : 2² + 3² − 2026⁰ bằng:",["16","17","15","12"],0,"2⁵:2² = 2³ = 8; 2026⁰ = 1.","= 8 + 9 − 1 = 16."],
+     ["VD","Tính nhanh 5²·64 + 5²·36 − 500:",["2000","2500","1500","500"],0,"Đặt 5² = 25 làm thừa số chung.","= 25·(64 + 36) − 500 = 2000."]
+   ]},
+  {id:2,s:"Chương II",t:"Tính chia hết trong ℕ",m:"14 tiết · 2,25đ",
+   dg:[["B","Thầy ơi, 1 là số nguyên tố nhỏ nhất và 60 = 4·3·5 là phân tích TSNT đúng không?"],["T","Cảnh báo đỏ Bi ơi! Số 0 và 1 KHÔNG phải SNT cũng KHÔNG phải hợp số. SNT nhỏ nhất là 2!"],["B","Thế 60 = 4·3·5 sai ở đâu ạ?"],["T","Số 4 vẫn là hợp số (4 = 2²)! Phân tích TSNT chuẩn phải là 60 = 2² · 3 · 5."]],
+   ls:[
+     ["Bài 8–9: Tính chia hết tổng/hiệu & Dấu hiệu 2,3,5,9","chia hết tổng hiệu dấu hiệu 2 3 5 9","• Nếu mọi số hạng chia hết cho m ⇒ tổng/hiệu chia hết cho m; chỉ 1 số hạng không chia hết ⇒ tổng/hiệu không chia hết.<br>• Chia hết cho 2 (tận cùng chẵn), 5 (0 hoặc 5), 3 và 9 (tổng các chữ số)."],
+     ["Bài 10: Số nguyên tố, Hợp số & Phân tích TSNT","số nguyên tố hợp số phân tích thừa số","• <strong>0 và 1 không phải SNT cũng không phải hợp số</strong>. 2 là SNT chẵn duy nhất.<br>• Phân tích TSNT chuẩn: mọi cơ số là SNT, viết dạng lũy thừa (VD: 72 = 2³ · 3²)."],
+     ["Bài 11–12: ƯCLN & BCNN","ƯCLN BCNN ước chung bội chung toán lời văn","• <strong>ƯCLN</strong>: thừa số <em>CHUNG</em>, mũ <em>NHỎ NHẤT</em> (bài toán chia đều nhiều phần/hàng nhất).<br>• <strong>BCNN</strong>: thừa số <em>CHUNG &amp; RIÊNG</em>, mũ <em>LỚN NHẤT</em> (bài toán chu kì lặp lại/cùng khởi hành)."]
+   ],
+   tr:["Nhầm 1 là SNT hoặc 0 là hợp số.","Nhầm 51, 57, 91 là SNT (51 = 3·17; 91 = 7·13).","Phân tích TSNT còn chứa 4, 6, 9.","Đảo quy tắc ƯCLN với BCNN."],
+   pr:[
+     ["NB","Phân tích 120 ra TSNT chuẩn được:",["2³ · 3 · 5","2² · 3 · 10","4 · 3 · 10","2³ · 15"],0,"Mọi cơ số đều là SNT.","120 = 2³ · 3 · 5."],
+     ["TH","ƯCLN(24, 36) và BCNN(24, 36) là:",["12 và 72","6 và 72","12 và 144","24 và 36"],0,"24 = 2³·3; 36 = 2²·3².","ƯCLN = 2²·3 = 12; BCNN = 2³·3² = 72."],
+     ["VD","Hai xe buýt xuất phát 6h00, chu kì 15' và 20'. Lần kế tiếp cùng xuất phát lúc:",["7 giờ 00 phút","6 giờ 35 phút","6 giờ 45 phút","7 giờ 30 phút"],0,"Tìm BCNN(15, 20).","BCNN(15, 20) = 60 phút → 7h00."]
+   ]},
+  {id:3,s:"Chương III",t:"Số nguyên ℤ",m:"16 tiết · 2,5đ",
+   dg:[["B","Thầy ơi, vì 10 > 5 nên −10 > −5, còn −(a − b) = −a − b đúng không ạ?"],["T","Hai bẫy lớn nhất Chương III luôn Bi! Trên trục số, −10 ở bên TRÁI −5 nên −10 < −5."],["B","Còn bỏ dấu ngoặc có dấu trừ đằng trước ạ?"],["T","Phải ĐỔI DẤU TẤT CẢ hạng tử trong ngoặc: −(a − b) = −a + b nhé!"]],
+   ls:[
+     ["Bài 13: Tập ℤ, Số đối & So sánh","số nguyên Z số đối trục số so sánh <= >=","• ℤ = {...; −2; −1; 0; 1; 2; ...}. Số đối của a là −a.<br>• Trên trục số, số bên trái nhỏ hơn số bên phải: nếu a > b > 0 thì <strong>−a < −b</strong>."],
+     ["Bài 14–15: Cộng, trừ & Quy tắc dấu ngoặc","cộng trừ quy tắc dấu ngoặc đổi dấu","• a − b = a + (−b).<br>• Bỏ ngoặc có dấu '−' đằng trước → <strong>đổi dấu mọi hạng tử</strong>: −(a − b + c) = −a + b − c."],
+     ["Bài 16–17: Nhân & Chia hết trong ℤ","nhân số nguyên cùng dấu khác dấu ước âm","• Nhân cùng dấu → DƯƠNG: (−a)·(−b) = +(a·b); khác dấu → ÂM.<br>• <strong>Ước trong ℤ gồm cả ước ÂM và ước DƯƠNG</strong> (VD: Ư(6) = {±1; ±2; ±3; ±6})."]
+   ],
+   tr:["So sánh ngược số âm (−10 > −5 là SAI).","Bỏ ngoặc dấu trừ quên đổi dấu hạng tử sau.","Nhầm (−3)·(−4) = −12 (đúng là +12).","Bài a ⋮ (x + k) trong ℤ bỏ sót ước âm."],
+   pr:[
+     ["NB","Kết quả (−14) − (−9) bằng:",["−5","−23","5","23"],0,"Đổi thành (−14) + 9.","(−14) + 9 = −5."],
+     ["TH","(135 − 48 + 27) − (135 + 27 − 58) bằng:",["10","−10","106","−106"],0,"Đổi dấu toàn bộ ngoặc thứ hai.","= −48 + 58 = 10."],
+     ["VD","Có bao nhiêu số nguyên x sao cho 6 ⋮ (x + 1)?",["8 số","4 số","6 số","2 số"],0,"Lấy đủ ước âm và dương của 6.","x+1 ∈ {±1;±2;±3;±6} ⇒ 8 giá trị."]
+   ]},
+  {id:4,s:"Chương IV",t:"Một số hình phẳng trong thực tiễn",m:"12 tiết · 2,0đ",
+   dg:[["B","Thầy ơi, diện tích hình thoi là d₁·d₂, diện tích hình bình hành là tích hai cạnh kề a·b ạ?"],["T","Suýt dính bẫy kép Bi ơi! Hình thoi PHẢI CHIA 2: S = (d₁·d₂):2. Hình bình hành là ĐÁY × CHIỀU CAO: S = a·h!"],["B","Để em kéo thử mô phỏng cắt – ghép hình bình hành bên dưới xem sao!"],["T","Kéo đến 100%, tam giác cắt ra ghép khít thành đúng Hình chữ nhật kích thước a × h luôn!"]],
+   ls:[
+     ["Bài 18: Tam giác đều, Hình vuông, Lục giác đều","tam giác đều hình vuông lục giác đều 60 90 120","• Tam giác đều: 3 góc <strong>60°</strong>. Hình vuông: 4 góc <strong>90°</strong>. Lục giác đều: 6 góc <strong>120°</strong>."],
+     ["Bài 19: HCN, Hình thoi, HBH, Hình thang cân","HCN hình thoi hình bình hành hình thang cân đường chéo","• <strong>HCN</strong>: 2 đường chéo bằng nhau, cắt tại trung điểm.<br>• <strong>Hình thoi</strong>: 4 cạnh bằng nhau, 2 đường chéo <strong>vuông góc</strong> tại trung điểm.<br>• <strong>HBH</strong>: 2 đường chéo cắt tại trung điểm (<em>không nhất thiết vuông góc/bằng nhau</em>).<br>• <strong>Hình thang cân</strong>: 2 cạnh bên bằng nhau, <strong>2 đường chéo bằng nhau</strong>."],
+     ["Bài 20: Chu vi & Diện tích tứ giác","chu vi diện tích hình thoi hình thang hình bình hành","• HBH: C = 2(a+b); <strong>S = a·h</strong>.<br>• Hình thoi: C = 4a; <strong>S = (d₁·d₂):2</strong>.<br>• Hình thang: <strong>S = ((a+b)·h):2</strong>."]
+   ],
+   tr:["Quên chia 2 ở diện tích hình thoi và hình thang.","Lấy tích hai cạnh kề làm diện tích HBH.","Nhầm đường chéo HBH vuông góc hoặc bằng nhau.","Quên đổi về cùng đơn vị đo trước khi tính."],
+   pr:[
+     ["NB","Mỗi góc hình lục giác đều bằng:",["120°","60°","90°","100°"],0,"Ghép từ 6 tam giác đều.","60° + 60° = 120°."],
+     ["TH","Hình thoi có 2 đường chéo 10 cm và 14 cm có diện tích:",["70 cm²","140 cm²","48 cm²","24 cm²"],0,"S = (d₁ · d₂) : 2.","(10 · 14) : 2 = 70 cm²."],
+     ["VD","Vườn HCN 20m × 10m có lối đi HBH đáy 4m băng ngang. Phần còn lại:",["160 m²","200 m²","40 m²","120 m²"],0,"S_còn = S_HCN − S_HBH.","200 − 40 = 160 m²."]
+   ]},
+  {id:5,s:"Chương V",t:"Tính đối xứng của hình phẳng",m:"9 tiết · 1,25đ",
+   dg:[["B","Thầy ơi, hình bình hành chắc có trục ĐX, còn tam giác đều chắc có tâm ĐX phải không ạ?"],["T","Ngược hoàn toàn Bi ơi! Hình bình hành CÓ tâm ĐX nhưng KHÔNG có trục ĐX!"],["B","Còn tam giác đều thì sao thầy?"],["T","Tam giác đều có 3 trục ĐX nhưng xoay 180° bị lộn ngược nên KHÔNG có tâm ĐX! Mở Lab Xoay 180° kiểm chứng ngay nhé!"]],
+   ls:[
+     ["Bài 21: Hình có trục đối xứng","trục đối xứng số trục lục giác vuông chữ nhật tam giác đều","• Số trục ĐX chuẩn: <strong>Lục giác đều: 6</strong> · <strong>Hình vuông: 4</strong> · <strong>Tam giác đều: 3</strong> · <strong>HCN (≠ vuông): 2</strong> · <strong>Hình thoi (≠ vuông): 2</strong> · <strong>Hình thang cân: 1</strong> · <strong>HBH tổng quát: 0</strong> · Đường tròn: vô số.<br>• Chữ có trục ĐX: A, B, C, D, E, H, I, M, O, T, U, V, W, X."],
+     ["Bài 22: Hình có tâm đối xứng","tâm đối xứng xoay 180 độ hình bình hành chữ N S Z H O X","• Xoay <strong>180°</strong> quanh O trùng khít hình cũ ⇒ có tâm đối xứng O.<br>• Có tâm ĐX: <strong>HBH</strong>, HCN, Hình thoi, Hình vuông, Lục giác đều, Đường tròn.<br>• Không có tâm ĐX: <strong>Tam giác đều</strong>, Hình thang cân.<br>• Chữ chỉ có tâm ĐX: <strong>N, S, Z</strong>. Có cả hai: <strong>H, I, O, X</strong>."]
+   ],
+   tr:["Nhầm đường chéo HCN là trục đối xứng (SAI!).","Nhầm HBH có trục ĐX (tổng quát 0 trục).","Nhầm tam giác đều có tâm đối xứng.","Nhầm chữ A có tâm ĐX hoặc chữ N có trục ĐX."],
+   pr:[
+     ["NB","Hình nào có tâm ĐX nhưng KHÔNG có trục ĐX?",["Hình bình hành (tổng quát)","Tam giác đều","Hình thang cân","Hình vuông"],0,"Thử xoay 180° và gấp đôi.","HBH có tâm ĐX nhưng 0 trục ĐX."],
+     ["TH","Số trục ĐX của lục giác đều và HCN (≠ vuông) lần lượt là:",["6 và 2","6 và 4","3 và 2","4 và 2"],0,"Đường chéo HCN không phải trục ĐX.","Lục giác đều: 6; HCN: 2."],
+     ["VD","Trong A, H, N, O, S, T có mấy chữ có CẢ trục ĐX và tâm ĐX?",["2 chữ (H, O)","3 chữ (H, O, T)","4 chữ (A, H, O, T)","1 chữ (O)"],0,"A, T chỉ trục; N, S chỉ tâm.","Chỉ H và O có cả hai."]
+   ]}
+];
+
+let rCh=1,rTab="learn",rSrch="",rLvl="ALL",fIdx=0,fSc=0,fStr=0;
+function drawTree(){
+  const p=$("#tpane"),q=rSrch.trim().toLowerCase();let cnt=0,h="";
+  CHS.forEach(c=>{
+    const ml=c.ls.filter(l=>!q||(l[0]+" "+l[1]+" "+l[2]).toLowerCase().includes(q));
+    if(q&&!c.t.toLowerCase().includes(q)&&!ml.length)return;
+    cnt+=ml.length;const op=q?true:c.id===rCh;
+    h+=`<div class="tc${op?" open":""}"><button class="tc-b${c.id===rCh?" on":""}" data-ch="${c.id}"><span>📁 ${c.s}: ${c.t}</span><small style="opacity:.85;white-space:nowrap">${c.m.split("·")[1].trim()}</small></button><ul class="tls">${ml.map((l,i)=>`<li class="tli${q?" hit":""}" data-ch="${c.id}" data-ls="${i}">📄 ${l[0]}</li>`).join("")}</ul></div>`;
+  });
+  p.innerHTML=h||`<p class="mu" style="padding:8px">Không tìm thấy "${rSrch}".</p>`;
+  $("#rinfo").textContent=q?`Tìm thấy ${cnt} mục bài học`:"5 Chương · 63 tiết · 10,0đ";
+  $$(".tc-b",p).forEach(b=>b.onclick=()=>{rCh=+b.dataset.ch;fIdx=0;drawTree();drawCh();});
+  $$(".tli",p).forEach(li=>li.onclick=()=>{rCh=+li.dataset.ch;rTab="learn";drawTree();drawCh();const t=$(`#ls-${li.dataset.ls}`);if(t)t.scrollIntoView({behavior:"smooth",block:"center"});});
+}
+const hl=t=>{const q=rSrch.trim();if(!q)return t;return t.replace(new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")})`,"gi"),'<span class="hl">$1</span>');};
+
+function drawCh(){
+  const c=CHS[rCh-1]||CHS[0],host=$("#rcont");
+  let h=`<span class="bg bg-p">${c.s} · ${c.m}</span><h2 style="margin:4px 0 10px;font-size:1.18em">${c.t}</h2><div class="ctabs"><button class="st-b${rTab==="learn"?" on":""}" data-rt="learn">📖 Kiến thức &amp; Mô phỏng SVG</button><button class="st-b${rTab==="prac"?" on":""}" data-rt="prac">✏️ Luyện tập 3 cấp độ</button><button class="st-b${rTab==="flip"?" on":""}" data-rt="flip">🃏 Lật thẻ Đúng/Sai (10 thẻ)</button></div>`;
+  if(rTab==="learn"){
+    h+=`<div class="dlg"><strong style="display:block;margin-bottom:7px">💬 Đối thoại: Thầy Túc Thông Thái &amp; Bi Tò Mò</strong>${c.dg.map(([w,t])=>`<div class="dl"><div class="av ${w==="T"?"avt":"avb"}">${w==="T"?"Thầy":"Bi"}</div><div><strong>${w==="T"?"Thầy Túc":"Bi Tò Mò"}:</strong> ${t}</div></div>`).join("")}</div><h3 class="stitle">📌 Kiến thức trọng tâm SGK Kết nối tri thức</h3>${c.ls.map((l,i)=>`<div class="qc" id="ls-${i}"><strong style="color:var(--p)">${hl(l[0])}</strong><div style="margin-top:5px;font-size:.94em">${hl(l[2])}</div></div>`).join("")}<div class="trap"><strong>⚠️ Cảnh báo bẫy sai lầm:</strong><ul style="margin:5px 0 0;padding-left:18px">${c.tr.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="lab" id="lhost"></div>`;
+  }else if(rTab==="prac"){
+    const nm={ALL:"Tất cả",NB:"Nhận biết",TH:"Thông hiểu",VD:"Vận dụng"},L=["A","B","C","D"];
+    h+=`<div class="row" style="margin-bottom:10px">${["ALL","NB","TH","VD"].map(lv=>`<button class="fb${rLvl===lv?" on":""}" data-lv="${lv}">${nm[lv]}</button>`).join("")}</div>`;
+    const list=c.pr.filter(p=>rLvl==="ALL"||p[0]===rLvl);
+    list.forEach((p,pi)=>{h+=`<div class="qc" id="pq-${pi}"><div class="row" style="margin-bottom:6px"><span class="bg bg-p">${nm[p[0]]}</span><button class="btn bs" data-ht="${pi}">💡 Gợi ý</button></div><p style="margin:0 0 8px">${p[1]}</p><div class="mu" id="pht-${pi}" style="display:none;margin-bottom:7px;font-size:.89em">💡 <em>${p[4]}</em></div><div class="opts">${p[2].map((o,oi)=>`<button class="opt" data-pq="${pi}" data-po="${oi}"><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div><div class="exp" id="pe-${pi}" style="display:none"></div></div>`;});
+  }else{
+    const deck=ZG_DECKS[c.id-1].c,card=deck[fIdx%deck.length];
+    h+=`<div class="farena"><div class="row btw"><span class="bg bg-p">Thẻ ${(fIdx%deck.length)+1}/${deck.length}</span><span class="bg bg-ok">Đúng: ${fSc}</span><span class="bg bg-wn">Chuỗi: ${fStr}🔥</span></div><div class="fsc"><div class="fcard" id="fc"><div class="fface"><span class="bg" style="margin-bottom:9px">Nhận định Toán 6 — Đúng hay Sai?</span><div style="font-size:1.2em;font-weight:800">${card[0]}</div><small class="mu" style="margin-top:10px">Chọn Đúng / Sai bên dưới hoặc chạm thẻ để lật</small></div><div class="fface fback"><div style="font-size:1.2em;font-weight:800;color:${card[1]?"var(--ok)":"var(--dg)"}">${card[1]?"✅ MỆNH ĐỀ ĐÚNG":"❌ MỆNH ĐỀ SAI (BẪY)"}</div><p style="margin:9px 0 0">${card[2]}</p></div></div></div><div class="row" style="justify-content:center"><button class="btn bp" id="ft">✅ Đúng</button><button class="btn bdg" id="ff">❌ Sai (Bẫy)</button><button class="btn" id="fn">Thẻ tiếp →</button></div></div>`;
+  }
+  host.innerHTML=h;
+  $$(".st-b",host).forEach(b=>b.onclick=()=>{rTab=b.dataset.rt;drawCh();});
+  if(rTab==="learn")mountLab(c.id,$("#lhost",host));
+  if(rTab==="prac"){
+    $$("[data-lv]",host).forEach(b=>b.onclick=()=>{rLvl=b.dataset.lv;drawCh();});
+    $$("[data-ht]",host).forEach(b=>b.onclick=()=>{const x=$(`#pht-${b.dataset.ht}`,host);x.style.display=x.style.display==="none"?"block":"none";});
+    const list=c.pr.filter(p=>rLvl==="ALL"||p[0]===rLvl);
+    $$("[data-pq]",host).forEach(b=>b.onclick=()=>{
+      const pi=+b.dataset.pq,oi=+b.dataset.po,p=list[pi];
+      $$(".opt",$(`#pq-${pi}`,host)).forEach(x=>{const i=+x.dataset.po;x.classList.remove("ok","er");if(i===p[3])x.classList.add("ok");else if(i===oi)x.classList.add("er");});
+      const e=$(`#pe-${pi}`,host);e.style.display="block";e.innerHTML=`<strong>${oi===p[3]?"✅ Tuyệt vời!":"❌ Chưa đúng."}</strong> ${p[5]}`;
+    });
+  }
+  if(rTab==="flip"){
+    const fc=$("#fc",host),deck=ZG_DECKS[c.id-1].c,card=deck[fIdx%deck.length];let dn=false;
+    fc.onclick=()=>fc.classList.toggle("fl");
+    const jg=ch=>{if(dn)return;dn=true;fc.classList.add("fl");if(ch===card[1]){fSc++;fStr++;toast("✅ Chính xác! Chuỗi "+fStr);}else{fStr=0;toast("❌ Dính bẫy! Xem giải thích ở mặt sau.");}};
+    $("#ft",host).onclick=()=>jg(true);$("#ff",host).onclick=()=>jg(false);$("#fn",host).onclick=()=>{fIdx=(fIdx+1)%deck.length;drawCh();};
+  }
+}
+
+/* ===== 5 INTERACTIVE SVG LABS (DARK-MODE SAFE) ===== */
+function mountLab(id,el){
+  if(id===1){
+    el.innerHTML=`<h3 class="stitle">🧪 Mô phỏng Lũy thừa aⁿ &amp; So sánh bẫy</h3><div class="lctrl"><label>Cơ số a = <strong id="la">3</strong><input type="range" id="ia" min="1" max="8" value="3"></label><label>Số mũ n = <strong id="ln">2</strong><input type="range" id="in" min="0" max="5" value="2"></label></div><div id="lo"></div>`;
+    const d=()=>{
+      const a=+$("#ia",el).value,n=+$("#in",el).value,v=Math.pow(a,n),tr=a*n,rv=n===0?0:Math.pow(n,a),mx=Math.max(v,tr,rv,1),bw=x=>Math.max(6,Math.round(x/mx*215));
+      $("#la",el).textContent=a;$("#ln",el).textContent=n;
+      $("#lo",el).innerHTML=`<div style="margin-bottom:7px"><strong>${a}${sup(n)} = ${n===0?"Quy ước a⁰ = 1 (a ≠ 0)":Array(n).fill(a).join(" · ")} = <span style="color:var(--p)">${v}</span></strong></div><div class="svgw"><svg viewBox="0 0 380 116" width="380" height="116"><text x="8" y="28" font-size="13" font-weight="700" fill="var(--p)">${a}${sup(n)} (ĐÚNG)</text><rect x="115" y="14" width="${bw(v)}" height="19" rx="5" fill="var(--p)"/>${tx(122+bw(v),28,v)}<text x="8" y="64" font-size="13" font-weight="700" fill="var(--dg)">${a}·${n} (Bẫy!)</text><rect x="115" y="50" width="${bw(tr)}" height="19" rx="5" fill="var(--dg)"/>${tx(122+bw(tr),64,tr)}<text x="8" y="100" font-size="13" font-weight="700" fill="var(--ac)">${n}${sup(a)} (Đảo)</text><rect x="115" y="86" width="${bw(rv)}" height="19" rx="5" fill="var(--ac)"/>${tx(122+bw(rv),100,rv)}</svg></div>`;
+    };$("#ia",el).oninput=$("#in",el).oninput=d;d();
+  }else if(id===2){
+    el.innerHTML=`<h3 class="stitle">🧪 Mô phỏng ƯCLN &amp; BCNN (Sơ đồ Ven TSNT)</h3><div class="lctrl"><label>a = <strong id="la">24</strong><input type="range" id="ia" min="4" max="60" value="24"></label><label>b = <strong id="lb">36</strong><input type="range" id="ib" min="4" max="60" value="36"></label></div><div id="lo"></div>`;
+    const d=()=>{
+      const a=+$("#ia",el).value,b=+$("#ib",el).value,g=gcd(a,b),l=lcm(a,b),oA=a/g,oB=b/g;
+      $("#la",el).textContent=a;$("#lb",el).textContent=b;
+      $("#lo",el).innerHTML=`<div style="font-size:.93em;margin-bottom:7px">${a} = <strong>${fPF(pf(a))}</strong> · ${b} = <strong>${fPF(pf(b))}</strong><br><strong style="color:var(--p)">ƯCLN(${a}, ${b}) = ${g}</strong> · <strong style="color:var(--ac)">BCNN(${a}, ${b}) = ${l}</strong> (a·b = ƯCLN·BCNN = ${a*b})</div><div class="svgw"><svg viewBox="0 0 380 142" width="380" height="142"><circle cx="145" cy="72" r="54" fill="rgba(15,118,110,.18)" stroke="var(--p)" stroke-width="2"/><circle cx="235" cy="72" r="54" fill="rgba(217,119,6,.18)" stroke="var(--ac)" stroke-width="2"/><text x="115" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Riêng ${a}</text><text x="115" y="78" text-anchor="middle" font-size="15" font-weight="800" fill="var(--in)">${oA===1?"(1)":fPF(pf(oA))}</text><text x="190" y="62" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--dg)">ƯCLN</text><text x="190" y="85" text-anchor="middle" font-size="16" font-weight="800" fill="var(--dg)">${g}</text><text x="265" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ac)">Riêng ${b}</text><text x="265" y="78" text-anchor="middle" font-size="15" font-weight="800" fill="var(--in)">${oB===1?"(1)":fPF(pf(oB))}</text><text x="190" y="136" text-anchor="middle" font-size="12" fill="var(--mu)">BCNN = ${oA} · ${g} · ${oB} = ${l}</text></svg></div>`;
+    };$("#ia",el).oninput=$("#ib",el).oninput=d;d();
+  }else if(id===3){
+    el.innerHTML=`<h3 class="stitle">🧪 Mô phỏng Trục số nguyên ℤ (a + b &amp; Số đối)</h3><div class="lctrl"><label>a = <strong id="la">-4</strong><input type="range" id="ia" min="-8" max="8" value="-4"></label><label>b = <strong id="lb">6</strong><input type="range" id="ib" min="-6" max="6" value="6"></label></div><div id="lo"></div>`;
+    const d=()=>{
+      const a=+$("#ia",el).value,b=+$("#ib",el).value,rs=a+b,toX=v=>200+Math.max(-12,Math.min(12,v))*15;
+      $("#la",el).textContent=a;$("#lb",el).textContent=b;
+      let tk="";for(let i=-12;i<=12;i+=2){const x=toX(i);tk+=`<line x1="${x}" y1="76" x2="${x}" y2="88" stroke="var(--in)" stroke-width="${i===0?2.5:1.2}"/><text x="${x}" y="104" text-anchor="middle" font-size="11" font-weight="${i===0?800:500}" fill="var(--in)">${i}</text>`;}
+      const xa=toX(a),xr=toX(rs),md=(xa+xr)/2,col=b>=0?"var(--p)":"var(--dg)";
+      $("#lo",el).innerHTML=`<div style="margin-bottom:7px"><strong>(${a}) + (${b}) = <span style="color:var(--p)">${rs}</span></strong> · So sánh: <strong>${a} ${a<rs?"<":(a>rs?">":"=")} ${rs}</strong> · Số đối của ${a} là <strong>${-a}</strong></div><div class="svgw"><svg viewBox="0 0 400 120" width="400" height="120"><line x1="12" y1="82" x2="388" y2="82" stroke="var(--in)" stroke-width="2"/><polygon points="388,82 380,77 380,87" fill="var(--in)"/>${tk}<path d="M ${xa} 74 Q ${md} 22 ${xr} 74" fill="none" stroke="${col}" stroke-width="2.4"/><text x="${md}" y="36" text-anchor="middle" font-size="12.5" font-weight="800" fill="${col}">${b>=0?"+"+b:b} (${b>=0?"sang phải":"sang trái"})</text><circle cx="${xa}" cy="82" r="5" fill="var(--ac)"/><circle cx="${xr}" cy="82" r="6" fill="var(--p)"/></svg></div>`;
+    };$("#ia",el).oninput=$("#ib",el).oninput=d;d();
+  }else if(id===4){
+    el.innerHTML=`<h3 class="stitle">🧪 Mô phỏng Cắt – Ghép Diện tích Hình bình hành (S = a · h)</h3><div class="lctrl"><label>Đáy a = <strong id="la">8</strong>cm<input type="range" id="ia" min="5" max="12" value="8"></label><label>Cao h = <strong id="lh">5</strong>cm<input type="range" id="ih" min="3" max="7" value="5"></label><label>Cắt-ghép: <strong id="lt">0%</strong><input type="range" id="it" min="0" max="100" value="0"></label></div><div id="lo"></div>`;
+    const d=()=>{
+      const a=+$("#ia",el).value,h=+$("#ih",el).value,t=+$("#it",el).value/100,w=a*18,hh=h*18,sl=34,x0=56,y0=22,dx=t*w;
+      $("#la",el).textContent=a;$("#lh",el).textContent=h;$("#lt",el).textContent=Math.round(t*100)+"%";
+      $("#lo",el).innerHTML=`<div style="margin-bottom:7px"><strong>S = a · h = ${a} · ${h} = <span style="color:var(--p)">${a*h} cm²</span></strong> ${t===1?"(✅ Đã ghép khít thành Hình chữ nhật!)":""}</div><div class="svgw"><svg viewBox="0 0 380 180" width="380" height="180"><polygon class="shp" points="${x0+sl},${y0} ${x0+sl+w},${y0} ${x0+w},${y0+hh} ${x0+sl},${y0+hh}"/><polygon points="${x0+dx},${y0+hh} ${x0+sl+dx},${y0} ${x0+sl+dx},${y0+hh}" fill="rgba(217,119,6,.38)" stroke="var(--ac)" stroke-width="2"/>${ln(x0+sl,y0,x0+sl,y0+hh)}<text x="${x0+sl+w/2}" y="${y0+hh+20}" text-anchor="middle" class="st">Đáy a = ${a} cm</text><text x="${x0+sl-6}" y="${y0+hh/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--dg)">h=${h}</text></svg></div>`;
+    };$("#ia",el).oninput=$("#ih",el).oninput=$("#it",el).oninput=d;d();
+  }else{
+    el.innerHTML=`<h3 class="stitle">🧪 Mô phỏng Xoay 180° Tâm đối xứng &amp; Trục đối xứng</h3><div class="lctrl"><label>Hình:<select id="is" class="btn bs"><option value="hbh">Hình bình hành (Có tâm, 0 trục)</option><option value="tgd">Tam giác đều (Không tâm, 3 trục)</option><option value="sq">Hình vuông (Có tâm, 4 trục)</option><option value="rec">Hình chữ nhật (Có tâm, 2 trục)</option><option value="hex">Lục giác đều (Có tâm, 6 trục)</option><option value="N">Chữ cái N (Có tâm, 0 trục)</option></select></label><label>Xoay: <strong id="lg">0°</strong><input type="range" id="ig" min="0" max="180" value="0"></label><label><input type="checkbox" id="ix" checked> Hiện trục ĐX</label></div><div id="lo"></div>`;
+    const SH={
+      hbh:["Hình bình hành",1,0,`<polygon points="105,52 245,52 215,138 75,138"/>`,""],
+      tgd:["Tam giác đều",0,3,`<polygon points="160,30 222,138 98,138"/>`,ln(160,16,160,156)+ln(88,144,200,80)+ln(232,144,120,80)],
+      sq:["Hình vuông",1,4,`<rect x="108" y="43" width="104" height="104"/>`,ln(160,24,160,166)+ln(88,95,232,95)+ln(96,31,224,159)+ln(224,31,96,159)],
+      rec:["Hình chữ nhật",1,2,`<rect x="86" y="53" width="148" height="84"/>`,ln(160,32,160,158)+ln(68,95,252,95)],
+      hex:["Lục giác đều",1,6,`<polygon points="215,95 187.5,142.6 132.5,142.6 105,95 132.5,47.4 187.5,47.4"/>`,ln(90,95,230,95)+ln(160,28,160,162)+ln(125,35,195,155)+ln(195,35,125,155)+ln(100,60,220,130)+ln(220,60,100,130)],
+      N:["Chữ cái N",1,0,`<path d="M126,142 L126,48 L194,142 L194,48" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>`,""]
+    };
+    const d=()=>{
+      const k=$("#is",el).value,ang=+$("#ig",el).value,ax=$("#ix",el).checked,sh=SH[k],cy=k==="tgd"?102:95;
+      $("#lg",el).textContent=ang+"°";
+      const vd=ang===180?(sh[1]?"✅ TRÙNG KHÍT 100% → CÓ TÂM ĐỐI XỨNG!":"❌ KHÔNG TRÙNG KHÍT → KHÔNG CÓ TÂM ĐỐI XỨNG!"):"Kéo thanh xoay đến 180° để kiểm chứng!";
+      $("#lo",el).innerHTML=`<div style="margin-bottom:7px"><strong>${sh[0]}:</strong> ${sh[2]} trục ĐX · <strong>${vd}</strong></div><div class="svgw"><svg viewBox="0 0 320 188" width="320" height="188"><g fill="rgba(148,163,184,.2)" stroke="var(--mu)" stroke-width="2" stroke-dasharray="4 3">${sh[3]}</g><g transform="rotate(${ang} 160 ${cy})" class="shp">${sh[3]}</g>${ax?sh[4]:""}<circle cx="160" cy="${cy}" r="4.5" fill="var(--ac)"/><text x="168" y="${cy-5}" font-size="12" font-weight="700" fill="var(--ac)">O</text></svg></div>`;
+    };$("#is",el).onchange=$("#ig",el).oninput=$("#ix",el).onchange=d;d();
+  }
+}
+$("#btgl").onclick=()=>{const c=$("#rlay").classList.toggle("col");$("#btgl").textContent=c?"📂 Mở mục lục 5 chương":"📂 Thu gọn mục lục";};
+$("#rsrch").oninput=e=>{rSrch=e.target.value;drawTree();drawCh();};
+
+/* ===== MODULE 3: ZERO-G 2D PHYSICS ENGINE (g = 0, ACTIVE ONLY ON TAB) ===== */
+const ZG={di:0,bs:[],raf:null,run:false,pau:false,sc:0,cb:1,tot:10,cl:0,ts:0,dr:null,sl:null};
+const drawZTh=()=>{const h=$("#zthm");h.innerHTML=ZG_DECKS.map((d,i)=>`<button class="fb${i===ZG.di?" on":""}" data-z="${i}">${d.n} (${d.c.length})</button>`).join("");$$("[data-z]",h).forEach(b=>b.onclick=()=>{ZG.di=+b.dataset.z;drawZTh();initZG();});};
+const updZH=()=>{
+  $("#zsc").textContent=`Điểm: ${ZG.sc}`;$("#zcb").textContent=`Combo: x${ZG.cb}`;
+  $("#zlf").textContent=`Còn: ${ZG.tot-ZG.cl}/${ZG.tot}`;$("#zpau").textContent=ZG.pau?"▶ Tiếp tục":"⏸ Tạm dừng";
+};
+const zFb=(m,c="")=>{const f=$("#zfb");f.className="zfb"+(c?" "+c:"");f.innerHTML=m;};
+
+function initZG(){
+  const ch=$("#zch");$$(".zc",ch).forEach(e=>e.remove());
+  ZG.bs=[];ZG.dr=null;ZG.sl=null;ZG.sc=0;ZG.cb=1;ZG.cl=0;ZG.pau=false;
+  const dk=ZG_DECKS[ZG.di].c;ZG.tot=dk.length;
+  const W=ch.clientWidth||760,H=(ch.clientHeight||510)-98,cw=window.innerWidth<=640?162:200,chH=64;
+  dk.forEach((it,i)=>{
+    const el=document.createElement("div");el.className="zc";el.textContent=it[0];ch.appendChild(el);
+    const cols=Math.max(2,Math.floor((W-22)/(cw+10))),col=i%cols,row=Math.floor(i/cols);
+    const x=Math.min(Math.max(10,14+col*(cw+10)+(row%2)*12),Math.max(12,W-cw-10));
+    const y=Math.min(Math.max(10,14+row*(chH+12)),Math.max(12,H-chH-8));
+    const ang=(i*1.37+.5)%(Math.PI*2),spd=36+(i%3)*12;
+    const b={el,tx:it[0],ok:it[1],ex:it[2],x,y,w:el.offsetWidth||cw,h:el.offsetHeight||chH,vx:Math.cos(ang)*spd,vy:Math.sin(ang)*spd,al:true,px:0,py:0,ox:0,oy:0,lx:0,ly:0};
+    el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
+    bindPtr(b);ZG.bs.push(b);
+  });
+  updZH();zFb(`<strong>${ZG_DECKS[ZG.di].n}</strong>: 10 thẻ lơ lửng Zero-G (g = 0). Kéo thả vào <strong>Cổng ĐÚNG</strong> hoặc <strong>Cổng BẪY (SAI)</strong>!`);
+}
+function hitPortal(b){
+  const r=$("#zch").getBoundingClientRect(),cx=r.left+b.x+b.w/2,cy=r.top+b.y+b.h/2;
+  const hit=id=>{const p=$(id).getBoundingClientRect();return cx>=p.left-14&&cx<=p.right+14&&cy>=p.top-14&&cy<=p.bottom+14;};
+  return hit("#pt")?true:(hit("#pf")?false:null);
+}
+function judgeZG(b,chTrue){
+  if(!b||!b.al)return;
+  if(b.ok===chTrue){
+    b.al=false;b.el.remove();if(ZG.sl===b)ZG.sl=null;
+    const gain=100*ZG.cb;ZG.cl++;ZG.sc+=gain;ZG.cb=Math.min(5,ZG.cb+1);updZH();
+    zFb(`✅ <strong>Chính xác (+${gain}đ)!</strong> "${b.tx}" → ${b.ex}`,"ok");
+    if(ZG.cl===ZG.tot){zFb(`🏆 <strong>HOÀN THÀNH BỘ ${ZG.di+1} (${ZG.sc} điểm)!</strong> Chọn bộ tiếp theo để tiếp tục săn bẫy!`,"ok");toast("🏆 Hoàn thành bộ Zero-G!");}
+  }else{
+    ZG.cb=1;ZG.sc=Math.max(0,ZG.sc-30);
+    b.y=Math.max(20,($("#zch").clientHeight||500)-215);b.vx=(Math.random()<.5?-1:1)*95;b.vy=-120;
+    updZH();zFb(`❌ <strong>Bị cổng đẩy ngược (-30đ)!</strong> "${b.tx}" — ${b.ex}`,"er");
+  }
+}
+function bindPtr(b){
+  const el=b.el;
+  el.addEventListener("pointerdown",e=>{
+    if(!b.al)return;e.preventDefault();el.setPointerCapture(e.pointerId);
+    ZG.dr=b;ZG.bs.forEach(x=>x.el.classList.remove("sel"));ZG.sl=b;el.classList.add("sel","drag");
+    const r=$("#zch").getBoundingClientRect();b.ox=e.clientX-r.left-b.x;b.oy=e.clientY-r.top-b.y;b.px=e.clientX;b.py=e.clientY;b.lx=b.ly=0;
+  });
+  el.addEventListener("pointermove",e=>{
+    if(ZG.dr!==b||!b.al)return;const r=$("#zch").getBoundingClientRect();
+    b.x=Math.max(4,Math.min(r.width-b.w-4,e.clientX-r.left-b.ox));
+    b.y=Math.max(4,Math.min(r.height-b.h-4,e.clientY-r.top-b.oy));
+    b.lx=(e.clientX-b.px)*14;b.ly=(e.clientY-b.py)*14;b.px=e.clientX;b.py=e.clientY;
+    el.style.transform=`translate3d(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px,0)`;
+    const hp=hitPortal(b);$("#pt").classList.toggle("hot",hp===true);$("#pf").classList.toggle("hot",hp===false);
+  });
+  const rel=()=>{
+    if(ZG.dr!==b)return;ZG.dr=null;el.classList.remove("drag");$("#pt").classList.remove("hot");$("#pf").classList.remove("hot");
+    const hp=hitPortal(b);if(hp!==null){judgeZG(b,hp);return;}
+    if(Math.hypot(b.lx,b.ly)>12){b.vx=Math.max(-130,Math.min(130,b.lx));b.vy=Math.max(-130,Math.min(130,b.ly));}
+  };
+  el.addEventListener("pointerup",rel);el.addEventListener("pointercancel",rel);
+}
+function stepZG(ts){
+  if(!ZG.run)return;
+  const dt=Math.min(.033,(ts-(ZG.ts||ts))/1000);ZG.ts=ts;
+  if(!ZG.pau&&dt>0){
+    const ch=$("#zch"),W=ch.clientWidth||760,H=ch.clientHeight||510,al=ZG.bs.filter(b=>b.al);
+    for(const b of al){
+      if(b===ZG.dr)continue;b.x+=b.vx*dt;b.y+=b.vy*dt;
+      if(b.x<=6){b.x=6;b.vx=Math.abs(b.vx);}else if(b.x+b.w>=W-6){b.x=W-b.w-6;b.vx=-Math.abs(b.vx);}
+      if(b.y<=6){b.y=6;b.vy=Math.abs(b.vy);}else if(b.y+b.h>=H-94){b.y=H-b.h-94;b.vy=-Math.abs(b.vy);}
+    }
+    for(let i=0;i<al.length;i++){
+      const a=al[i];if(a===ZG.dr)continue;
+      for(let j=i+1;j<al.length;j++){
+        const b=al[j];if(b===ZG.dr)continue;
+        const ox=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),oy=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);
+        if(ox>0&&oy>0){
+          if(ox<oy){const s=a.x<b.x?-1:1;a.x+=s*ox*.5;b.x-=s*ox*.5;[a.vx,b.vx]=[b.vx,a.vx];}
+          else{const s=a.y<b.y?-1:1;a.y+=s*oy*.5;b.y-=s*oy*.5;[a.vy,b.vy]=[b.vy,a.vy];}
+        }
+      }
+    }
+    for(const b of al)if(b!==ZG.dr)b.el.style.transform=`translate3d(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px,0)`;
+  }
+  ZG.raf=requestAnimationFrame(stepZG);
+}
+const startZG=()=>{if(ZG.run)return;if(!ZG.bs.length){drawZTh();initZG();}ZG.run=true;ZG.ts=performance.now();ZG.raf=requestAnimationFrame(stepZG);};
+const stopZG=()=>{ZG.run=false;if(ZG.raf){cancelAnimationFrame(ZG.raf);ZG.raf=null;}};
+$("#zpau").onclick=()=>{ZG.pau=!ZG.pau;updZH();};$("#zrst").onclick=()=>initZG();
+$("#zst").onclick=()=>{if(!ZG.sl||!ZG.sl.al)toast("Chạm chọn 1 thẻ trước!");else judgeZG(ZG.sl,true);};
+$("#zsf").onclick=()=>{if(!ZG.sl||!ZG.sl.al)toast("Chạm chọn 1 thẻ trước!");else judgeZG(ZG.sl,false);};
+
+/* ===== NAV, PREFS & INIT ===== */
+function go(v){
+  $$(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
+  $$(".nb").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="zerog")startZG();else stopZG();
+  if(v==="review"&&!$("#tpane").innerHTML){drawTree();drawCh();}
+}
+$$(".nb").forEach(b=>b.onclick=()=>go(b.dataset.v));
+const applyP=()=>{
+  document.documentElement.classList.toggle("tv",!!S.p.tv);
+  document.documentElement.classList.toggle("dark",!!S.p.dk);
+  $("#btv").classList.toggle("on",!!S.p.tv);$("#bdk").textContent=S.p.dk?"☀️":"🌙";
+};
+$("#btv").onclick=()=>{S.p.tv=!S.p.tv;save();applyP();toast(S.p.tv?"Đã bật cỡ chữ Smart Tivi":"Đã tắt chế độ Smart Tivi");};
+$("#bdk").onclick=()=>{S.p.dk=!S.p.dk;save();applyP();};
+
+window.__T6__={genExam,CHS,ZG_DECKS};
+applyP();selEx(curId);
+})();
+</script>
+</body>
+</html>

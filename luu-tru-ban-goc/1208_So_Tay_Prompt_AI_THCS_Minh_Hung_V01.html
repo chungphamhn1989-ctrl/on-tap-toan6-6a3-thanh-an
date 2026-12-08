@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kính tặng các Thầy Cô Trường THCS Minh Hưng - Sổ tay Prompt AI Thực chiến</title>
+  <style>
+    :root {
+      --bg-page: #f4f7fb;
+      --bg-card: #ffffff;
+      --bg-input: #f8fafc;
+      --bg-prompt: #f1f5f9;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --primary: #0f4c81;
+      --primary-light: #e0f2fe;
+      --primary-hover: #0a365c;
+      --accent: #d97706;
+      --accent-bg: #fef3c7;
+      --success: #059669;
+      --success-bg: #d1fae5;
+      --border: #cbd5e1;
+      --shadow: 0 4px 14px rgba(15, 76, 129, 0.08);
+      --base-font: 16px;
+    }
+
+    body.high-contrast {
+      --bg-page: #ffffff;
+      --bg-card: #ffffff;
+      --bg-input: #fffbeb;
+      --bg-prompt: #f8fafc;
+      --text-main: #000000;
+      --text-muted: #1e293b;
+      --primary: #003366;
+      --primary-light: #dbeafe;
+      --border: #334155;
+      --shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-size: var(--base-font);
+      line-height: 1.6;
+      transition: font-size 0.2s ease, background-color 0.2s ease;
+    }
+
+    /* HEADER */
+    .hero-header {
+      background: linear-gradient(135deg, #0f4c81 0%, #1e6fa8 100%);
+      color: #ffffff;
+      padding: 28px 20px 24px;
+      border-bottom: 4px solid #f59e0b;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .dedication-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85em;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-title {
+      font-size: 1.75em;
+      font-weight: 800;
+      line-height: 1.28;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02em;
+      color: #e0f2fe;
+      max-width: 860px;
+      margin-bottom: 14px;
+    }
+
+    .survey-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .survey-pill {
+      background: rgba(15, 23, 42, 0.28);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.85em;
+      color: #f8fafc;
+    }
+
+    /* TOOLBAR */
+    .toolbar {
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .toolbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-box {
+      flex: 1 1 280px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 9px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95em;
+      background: var(--bg-input);
+      color: var(--text-main);
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .control-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .control-label {
+      font-size: 0.85em;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .btn-tool {
+      padding: 7px 12px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 7px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.9em;
+      transition: all 0.15s;
+    }
+
+    .btn-tool:hover, .btn-tool.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* TABS */
+    .tabs-wrapper {
+      max-width: 1180px;
+      margin: 20px auto 10px;
+      padding: 0 20px;
+    }
+
+    .tabs-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      padding: 10px 16px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-main);
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 3px 10px rgba(15, 76, 129, 0.22);
+    }
+
+    .tab-count {
+      font-size: 0.8em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.25);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+
+    /* MAIN CONTENT */
+    .main-content {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 10px 20px 40px;
+    }
+
+    .section-banner {
+      background: var(--bg-card);
+      border-left: 5px solid var(--primary);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-banner h2 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .section-banner p {
+      font-size: 0.92em;
+      color: var(--text-muted);
+    }
+
+    .group-divider {
+      margin: 24px 0 14px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 1em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .group-core {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .group-ext {
+      background: var(--accent-bg);
+      color: #92400e;
+    }
+
+    /* PROMPT CARDS */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .prompt-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .badge-tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82em;
+      font-weight: 700;
+    }
+
+    .badge-core {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .badge-ext {
+      background: var(--accent-bg);
+      color: #92400e;
+    }
+
+    .card-title {
+      font-size: 1.15em;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-top: 6px;
+    }
+
+    .card-tip {
+      font-size: 0.9em;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    /* DYNAMIC INPUTS (1A) */
+    .inputs-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      background: var(--bg-input);
+      border: 1px dashed var(--primary);
+      padding: 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .field-group label {
+      display: block;
+      font-size: 0.85em;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .field-group input, .field-group select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.95em;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    .field-group input:focus, .field-group select:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    /* PROMPT DISPLAY */
+    .prompt-box {
+      background: var(--bg-prompt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 0.95em;
+      white-space: pre-wrap;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      line-height: 1.65;
+    }
+
+    .hl-var {
+      background: #fef08a;
+      color: #854d0e;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-copy {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95em;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s;
+    }
+
+    .btn-copy:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-copy.copied {
+      background: var(--success);
+    }
+
+    .btn-reset {
+      background: transparent;
+      color: var(--text-muted);
+      border: 1.5px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.9em;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-reset:hover {
+      background: var(--bg-prompt);
+      color: var(--text-main);
+    }
+
+    /* HANDBOOK TAB */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .guide-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .guide-card h3 {
+      color: var(--primary);
+      font-size: 1.12em;
+      margin-bottom: 10px;
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 6px;
+    }
+
+    .guide-card ul, .guide-card ol {
+      padding-left: 20px;
+    }
+
+    .guide-card li {
+      margin-bottom: 8px;
+    }
+
+    .rule-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92em;
+    }
+
+    .rule-table th, .rule-table td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    .rule-table th {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    /* FOOTER */
+    .footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 28px 20px;
+      margin-top: 30px;
+      border-top: 4px solid #f59e0b;
+    }
+
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer h4 {
+      color: #ffffff;
+      font-size: 1.05em;
+      margin-bottom: 6px;
+    }
+
+    .footer p {
+      font-size: 0.9em;
+      margin-bottom: 4px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 640px) {
+      .hero-title {
+        font-size: 1.35em;
+      }
+      .tab-btn {
+        width: 100%;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero-header">
+    <div class="container">
+      <div class="dedication-badge">🎁 QUÀ TẶNG CHUYÊN MÔN • CHẠY OFFLINE 100% KHÔNG CẦN MẠNG</div>
+      <h1 class="hero-title">Kính tặng các Thầy Cô Trường THCS Minh Hưng</h1>
+      <p class="hero-subtitle">
+        Sổ tay Câu lệnh AI Thực chiến (Bám sát Chương trình GDPT 2018 &amp; SGK Kết nối tri thức với cuộc sống) — Gõ tên bài vào ô trống và bấm Sao chép 1 chạm.
+      </p>
+      <div class="survey-pill-row">
+        <span class="survey-pill">📊 Thiết kế riêng từ khảo sát 39/39 CBGV Trường THCS Minh Hưng</span>
+        <span class="survey-pill">⚡ Giảm tải Ma trận đề 4 cấp độ (82,1%) &amp; KHBD 5512 (74,4%)</span>
+        <span class="survey-pill">🔒 Chuẩn hóa khung 5 thành phần &amp; An toàn dữ liệu học sinh</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY TOOLBAR -->
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="🔍 Tìm nhanh câu lệnh (VD: 5512, ma trận, NotebookLM, nhận xét TT22, QĐ 2422...)" />
+      </div>
+      <div class="control-group">
+        <span class="control-label">Cỡ chữ:</span>
+        <button class="btn-tool active" data-size="16px" onclick="setFontSize('16px', this)">A</button>
+        <button class="btn-tool" data-size="19px" onclick="setFontSize('19px', this)">A+</button>
+        <button class="btn-tool" data-size="22px" onclick="setFontSize('22px', this)">A++</button>
+        <button class="btn-tool" id="contrastBtn" onclick="toggleContrast()">🌓 Chống chói Tivi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION TABS -->
+  <div class="tabs-wrapper">
+    <nav class="tabs-nav" id="tabsNav">
+      <button class="tab-btn active" onclick="switchTab('toan_khtn', this)">
+        📐 Toán &amp; KHTN <span class="tab-count">8 mẫu</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('van_khxh', this)">
+        📖 Ngữ văn &amp; KHXH <span class="tab-count">8 mẫu</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('tieng_anh', this)">
+        🌐 Tiếng Anh <span class="tab-count">8 mẫu</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('tin_cn', this)">
+        💻 Tin học &amp; Công nghệ <span class="tab-count">8 mẫu</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('nang_khieu', this)">
+        🎨 Năng khiếu, GDTC &amp; Nghệ thuật <span class="tab-count">8 mẫu</span>
+      </button>
+      <button class="tab-btn" onclick="switchTab('cam_nang', this)">
+        📘 Cẩm nang Cầm tay Chỉ việc <span class="tab-count">4 bí kíp</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="main-content" id="mainContent"></main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>Kính chúc Hội đồng Sư phạm Trường THCS Minh Hưng sức khỏe &amp; hạnh phúc!</h4>
+        <p>Tài liệu lưu hành nội bộ phục vụ công tác giảng dạy, chuyển đổi số và tập huấn AI cho giáo viên.</p>
+        <p>Mẹo sử dụng: Thầy cô có thể lưu file HTML này vào USB, Zalo cá nhân hoặc màn hình Desktop để mở dùng bất cứ lúc nào kể cả khi mất mạng Internet.</p>
+      </div>
+      <div>
+        <h4>Biên soạn &amp; Trao tặng</h4>
+        <p><strong>Thầy giáo Nguyễn Tiến Túc</strong> — Giáo viên Toán, KHTN &amp; AI</p>
+        <p>Đơn vị: Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình</p>
+        <p>Email: nguyentientuc@gmail.com | Điện thoại: 0943.693.086</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const SUBJECT_CONFIG = {
+      toan_khtn: {
+        title: "Tổ Toán học & Khoa học Tự nhiên (Vật lý, Hóa học, Sinh học)",
+        desc: "Tối ưu cho 15 thầy cô (38,5% trường): Khóa chặt công thức Toán/KHTN chuẩn không vỡ font, chống trùng câu hỏi trắc nghiệm và bám sát thí nghiệm SGK Kết nối tri thức.",
+        defaultSubject: "Toán 6 (hoặc KHTN 6)",
+        defaultLesson: "Bài 13: Hỗn hợp các chất (hoặc Phép cộng phân số)",
+        specialConstraint: "Tất cả công thức Toán học, hóa học, đơn vị đo lường viết bằng ký hiệu Unicode chuẩn (², ³, °C, →, ≤, ≥, ×, ÷) hoặc LaTeX rõ ràng để dán sang Word không bị vỡ font. Không dùng từ ngữ vượt quá trình độ học sinh THCS."
+      },
+      van_khxh: {
+        title: "Tổ Ngữ văn & Khoa học Xã hội (Lịch sử, Địa lý, GDCD)",
+        desc: "Tối ưu cho 12 thầy cô (30,8% trường): Ép AI viết cô đọng đúng khung 4 bước Công văn 5512, chọn ngữ liệu đọc hiểu ngoài SGK chuẩn mực và không bịa đặt sự kiện lịch sử.",
+        defaultSubject: "Ngữ văn 7 (hoặc Lịch sử & Địa lý 7)",
+        defaultLesson: "Văn bản nghị luận xã hội (hoặc Khí hậu Việt Nam)",
+        specialConstraint: "Văn phong sư phạm cô đọng, súc tích, tuyệt đối không viết lan man dài dòng. Nếu ra đề Đọc hiểu Ngữ văn, bắt buộc sử dụng ngữ liệu mới ngoài SGK có nguồn rõ ràng, phù hợp tâm lý lứa tuổi THCS."
+      },
+      tieng_anh: {
+        title: "Tổ Ngoại ngữ (Tiếng Anh - Global Success)",
+        desc: "Tối ưu cho 6 thầy cô (15,4% trường): Kiểm soát chặt từ vựng đúng khung A1–A2 của chương trình THCS, khắc phục triệt để lỗi AI dùng từ vựng quá khó vượt tầm học sinh.",
+        defaultSubject: "Tiếng Anh 7 (Global Success)",
+        defaultLesson: "Unit 4: Music and Arts",
+        specialConstraint: "Toàn bộ câu hỏi, bài đọc và đáp án tiếng Anh phải giới hạn từ vựng và cấu trúc ngữ pháp trong khung trình độ A1–A2 (chuẩn SGK Tiếng Anh THCS Global Success), tuyệt đối không dùng từ vựng học thuật bậc THPT/Đại học."
+      },
+      tin_cn: {
+        title: "Tổ Tin học & Công nghệ",
+        desc: "Tối ưu cho 4 thầy cô (10,3% trường): Thiết kế hoạt động thực hành phòng máy, bài tập tư duy thuật toán, sơ đồ khối và quy trình kỹ thuật an toàn theo SGK Kết nối tri thức.",
+        defaultSubject: "Tin học 6 (hoặc Công nghệ 6)",
+        defaultLesson: "Thuật toán và biểu diễn thuật toán (hoặc Nhà ở thông minh)",
+        specialConstraint: "Trình bày các bước thực hành rõ ràng theo trình tự thao tác trên máy tính/vật liệu thật. Sơ đồ khối hoặc quy trình mô tả bằng ký tự mũi tên trực quan, dễ chiếu lên Tivi phòng máy."
+      },
+      nang_khieu: {
+        title: "Tổ Năng khiếu, Giáo dục Thể chất, Âm nhạc, Mỹ thuật & Hoạt động trải nghiệm",
+        desc: "Tối ưu cho 2 thầy cô (5,1% trường): Thiết kế giáo án thực hành vận động/thẩm mỹ sinh động, phiếu đánh giá sản phẩm theo rubric trực quan chuẩn Thông tư 22.",
+        defaultSubject: "Âm nhạc / Mỹ thuật / GDTC / HĐTN 6",
+        defaultLesson: "Chủ đề thực hành kỹ năng và sáng tạo sản phẩm",
+        specialConstraint: "Tập trung vào hoạt động trải nghiệm, thực hành vận động hoặc tạo hình trực quan trên lớp; giảm tối đa lý thuyết hàn lâm; có tiêu chí đánh giá mức Đạt / Chưa đạt rõ ràng theo Thông tư 22."
+      }
+    };
+
+    function buildPromptsForSubject(key) {
+      const cfg = SUBJECT_CONFIG[key];
+      return [
+        {
+          id: `${key}_1`,
+          tier: "core",
+          badge: "Lõi #1 • Giải quyết nỗi đau #2 (74,4% GV)",
+          title: "Soạn Kế hoạch bài dạy (KHBD) chuẩn 4 bước Công văn 5512",
+          tip: "Khắc phục lỗi AI viết dài dòng, lan man. Ép xuất đúng 4 hoạt động: Khởi động – Hình thành kiến thức – Luyện tập – Vận dụng.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "bai", label: "Tên bài học (SGK KNTT)", val: cfg.defaultLesson },
+            { key: "tiet", label: "Thời lượng", val: "2 tiết (90 phút)" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là giáo viên cốt cán cấp THCS giàu kinh nghiệm giảng dạy chương trình GDPT 2018, bộ sách Kết nối tri thức với cuộc sống.
+2. NGỮ CẢNH: Tôi đang soạn Kế hoạch bài dạy môn ${v.mon}, bài "${v.bai}", thời lượng ${v.tiet} cho học sinh THCS có trình độ không đồng đều.
+3. NHIỆM VỤ: Hãy thiết kế KHBD ngắn gọn, thực chiến gồm:
+   - Mục tiêu bài học (Kiến thức, Năng lực đặc thù, Năng lực chung, Phẩm chất) bám sát Yêu cầu cần đạt.
+   - Tiến trình dạy học đúng 4 hoạt động chuẩn Công văn 5512: Hoạt động 1 (Mở đầu - 5 phút), Hoạt động 2 (Hình thành kiến thức mới), Hoạt động 3 (Luyện tập), Hoạt động 4 (Vận dụng thực tiễn). Mỗi hoạt động ghi rõ 4 bước: Chuyển giao nhiệm vụ -> Thực hiện -> Báo cáo thảo luận -> Kết luận nhận định.
+4. RÀNG BUỘC CHẤT LƯỢNG: ${cfg.specialConstraint} Không viết lời dẫn rườm rà.
+5. ĐỊNH DẠNG ĐẦU RA: Trình bày bằng đề mục rõ ràng, có bảng tóm tắt sản phẩm dự kiến của học sinh để tôi copy thẳng vào file Word giáo án.`
+        },
+        {
+          id: `${key}_2`,
+          tier: "core",
+          badge: "Lõi #2 • Giải quyết nỗi đau #1 (82,1% GV)",
+          title: "Tạo Ma trận & Đề kiểm tra 4 cấp độ phân hóa (Chống trùng câu hỏi)",
+          tip: "Giải phóng thầy cô khỏi việc thức đêm soạn đề. Tự động cân đối tỷ lệ Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "phamvi", label: "Phạm vi kiến thức ôn tập/kiểm tra", val: cfg.defaultLesson },
+            { key: "thoigian", label: "Thời gian & Tỷ lệ mức độ", val: "45 phút (40% NB - 30% TH - 20% VD - 10% VDC)" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là chuyên gia khảo thí và ra đề kiểm tra định kỳ cấp THCS theo Thông tư 22/2021/TT-BGDĐT và chương trình SGK Kết nối tri thức với cuộc sống.
+2. NGỮ CẢNH: Tôi cần xây dựng bộ đề kiểm tra môn ${v.mon}, phạm vi kiến thức: "${v.phamvi}", thời gian làm bài ${v.thoigian}.
+3. NHIỆM VỤ:
+   - Bước 1: Lập bảng Ma trận đề kiểm tra phân bổ số câu và số điểm chính xác theo 4 cấp độ (Nhận biết, Thông hiểu, Vận dụng, Vận dụng cao).
+   - Bước 2: Biên soạn đề kiểm tra hoàn chỉnh (gồm phần Trắc nghiệm khách quan 4 lựa chọn và phần Tự luận) khớp 100% với ma trận trên.
+   - Bước 3: Lập Hướng dẫn chấm chi tiết từng 0,25 điểm cho phần Tự luận và bảng đáp án Trắc nghiệm.
+4. RÀNG BUỘC CHẤT LƯỢNG: Tuyệt đối không lặp lại ý giữa các câu hỏi; các phương án nhiễu phải hợp lý; ${cfg.specialConstraint}
+5. ĐỊNH DẠNG ĐẦU RA: Bảng Ma trận chuẩn -> Đề kiểm tra hoàn chỉnh -> Đáp án & Biểu điểm chi tiết.`
+        },
+        {
+          id: `${key}_3`,
+          tier: "core",
+          badge: "Lõi #3 • Chuyên trị Google NotebookLM",
+          title: "Khai thác SGK Kết nối tri thức trên NotebookLM & Phân hóa 2 nhóm HS",
+          tip: "Dán vào ô chat của NotebookLM sau khi đã tải file PDF SGK/SGV lên. Khóa chặt kiến thức trong nguồn, không bịa ngoài chương trình.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "bai", label: "Tên bài / Chương trong SGK", val: cfg.defaultLesson },
+            { key: "socau", label: "Số lượng câu hỏi cần tạo", val: "10 câu hỏi" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là trợ lý học liệu chuyên sâu chỉ được phép trích xuất thông tin từ các nguồn tài liệu SGK và SGV Kết nối tri thức tôi đã tải lên NotebookLM.
+2. NGỮ CẢNH: Tôi đang ôn tập bài "${v.bai}" môn ${v.mon} cho 2 đối tượng học sinh trong lớp: Nhóm A (Học sinh Trung bình - Yếu cần nắm chắc kiến thức nền) và Nhóm B (Học sinh Khá - Giỏi cần tư duy mở rộng).
+3. NHIỆM VỤ: Dựa duy nhất vào tài liệu nguồn của bài "${v.bai}", hãy tạo ${v.socau} ôn tập chia làm 2 phần:
+   - Phần 1 (50% số câu): Dành cho Nhóm A (mức Nhận biết - Thông hiểu, bám sát định nghĩa, ví dụ trong SGK).
+   - Phần 2 (50% số câu): Dành cho Nhóm B (mức Vận dụng - Giải quyết tình huống thực tế).
+4. RÀNG BUỘC CHẤT LƯỢNG: Tuyệt đối không sử dụng kiến thức hay từ vựng nằm ngoài tài liệu nguồn đã nạp. Ghi rõ trích dẫn trang/mục trong SGK ngay sau mỗi đáp án. ${cfg.specialConstraint}
+5. ĐỊNH DẠNG ĐẦU RA: Danh sách câu hỏi phân nhóm rõ ràng kèm Đáp án và giải thích ngắn gọn.`
+        },
+        {
+          id: `${key}_4`,
+          tier: "core",
+          badge: "Lõi #4 • Đóng gói bài giảng điện tử (56,4% GV)",
+          title: "Chuyển nội dung bài học thành dàn ý Slide PowerPoint & Trò chơi khởi động",
+          tip: "Giải quyết khó khăn chuyển văn bản sang slide bị nhiều chữ. Tối ưu hiển thị chữ to rõ trên Tivi lớp học.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "bai", label: "Tên bài học", val: cfg.defaultLesson },
+            { key: "soslide", label: "Số lượng Slide mong muốn", val: "10 Slide" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là chuyên gia thiết kế bài giảng điện tử E-Learning và trò chơi học tập tương tác cho học sinh THCS.
+2. NGỮ CẢNH: Tôi cần trình chiếu bài "${v.bai}" môn ${v.mon} lên màn hình Tivi lớp học với thời lượng gói gọn trong ${v.soslide}.
+3. NHIỆM VỤ:
+   - Thiết kế dàn ý chi tiết cho từng Slide từ Slide 1 đến ${v.soslide}. Mỗi Slide ghi rõ: [Tiêu đề Slide], [Nội dung chữ cốt lõi tối đa 4 gạch đầu dòng ngắn], [Gợi ý hình ảnh/sơ đồ minh họa] và [Lời dẫn ngắn gọn cho giáo viên].
+   - Tích hợp 01 trò chơi khởi động hoặc củng cố 5 phút (dạng Hộp quà bí mật / Ai nhanh hơn) gồm 5 câu hỏi vui nhộn gắn với bài học.
+4. RÀNG BUỘC CHẤT LƯỢNG: Mỗi gạch đầu dòng trên Slide không quá 15 từ để học sinh ngồi cuối lớp vẫn đọc rõ trên Tivi. ${cfg.specialConstraint}
+5. ĐỊNH DẠNG ĐẦU RA: Phân chia rõ từng khung Slide và kịch bản trò chơi ở cuối bài.`
+        },
+        {
+          id: `${key}_5`,
+          tier: "core",
+          badge: "Lõi #5 • Nhu cầu tập huấn cao (51,3% GV)",
+          title: "Thiết kế bài tập 'Phản biện AI' rèn tư duy & chống học sinh gian lận",
+          tip: "Biến AI thành công cụ rèn tư duy phản biện: AI cố tình giải sai một lỗi tinh vi để học sinh tự tìm lỗi và sửa lại.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "bai", label: "Chủ đề kiến thức", val: cfg.defaultLesson },
+            { key: "hinhthuc", label: "Hình thức tổ chức", val: "Thảo luận nhóm 10 phút trên lớp" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là chuyên gia đổi mới phương pháp dạy học tích cực môn ${v.mon} cấp THCS.
+2. NGỮ CẢNH: Học sinh hiện nay có xu hướng dùng AI làm hộ bài tập về nhà. Tôi muốn tổ chức hoạt động "${v.hinhthuc}" cho bài "${v.bai}" để rèn năng lực tự chủ và tư duy phản biện cho học sinh.
+3. NHIỆM VỤ: Hãy tạo 02 phiếu bài tập "Thử thách bắt lỗi AI":
+   - Đưa ra 01 đề bài thực tế và 01 bài làm mẫu do "AI trả lời" có chứa sẵn 2 lỗi sai ngụy biện/nhầm lẫn kiến thức điển hình mà học sinh hay mắc phải.
+   - Đặt 3 câu hỏi gợi mở yêu cầu học sinh chỉ ra chỗ sai, giải thích vì sao sai dựa trên SGK Kết nối tri thức và viết lại lời giải đúng.
+4. RÀNG BUỘC CHẤT LƯỢNG: Lỗi sai phải tinh vi, mang tính sư phạm cao chứ không sai ngô nghê. ${cfg.specialConstraint}
+5. ĐỊNH DẠNG ĐẦU RA: Phiếu học tập phát cho học sinh + Khung đáp án dành riêng cho giáo viên.`
+        },
+        {
+          id: `${key}_6`,
+          tier: "ext",
+          badge: "Mở rộng #6 • Giảm tải sổ sách cuối kỳ (46,2% GV)",
+          title: "Viết nhận xét học bạ & đánh giá định kỳ chuẩn Thông tư 22 (Không trùng lặp)",
+          tip: "Tạo nhanh hàng chục mẫu nhận xét chân thực, khích lệ học sinh theo 3 mức: Tốt – Đạt – Cần cố gắng.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "soluong", label: "Số mẫu nhận xét mỗi mức", val: "10 mẫu đa dạng câu từ" },
+            { key: "trongtam", label: "Kỹ năng nổi bật trong học kỳ", val: "Tư duy giải quyết vấn đề và hợp tác nhóm" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là giáo viên bộ môn ${v.mon} tận tâm, am hiểu quy định đánh giá học sinh THCS theo Thông tư 22/2021/TT-BGDĐT.
+2. NGỮ CẢNH: Cuối học kỳ, tôi cần nhập nhận xét học bạ cho nhiều lớp môn ${v.mon}, tập trung vào năng lực: ${v.trongtam}.
+3. NHIỆM VỤ: Hãy viết ${v.soluong} nhận xét khác nhau cho mỗi nhóm học sinh sau (tổng 3 nhóm):
+   - Nhóm 1: Học sinh Hoàn thành tốt (nổi bật tư duy, sáng tạo, tích cực phát biểu).
+   - Nhóm 2: Học sinh Hoàn thành (nắm được kiến thức cơ bản nhưng cần chủ động hơn).
+   - Nhóm 3: Học sinh Chưa hoàn thành / Cần cố gắng (ghi nhận sự nỗ lực và chỉ rõ nội dung cần rèn thêm một cách nhẹ nhàng, mang tính động viên).
+4. RÀNG BUỘC CHẤT LƯỢNG: Mỗi câu nhận xét dài từ 18 đến 28 từ, tự nhiên, giàu tính khích lệ, tuyệt đối không dùng từ ngữ chê bai nặng nề và không lặp cấu trúc câu.
+5. ĐỊNH DẠNG ĐẦU RA: Chia 3 danh sách đánh số thứ tự để tôi dễ dàng sao chép vào phần mềm quản lý điểm.`
+        },
+        {
+          id: `${key}_7`,
+          tier: "ext",
+          badge: "Mở rộng #7 • Công tác Chủ nhiệm & Phụ huynh (35,9% GV)",
+          title: "Soạn thông báo Zalo nhóm lớp & Tư vấn xử lý tình huống phụ huynh tinh tế",
+          tip: "Giúp GVCN truyền đạt thông tin gãy gọn, ấm áp, tạo sự đồng thuận cao từ phụ huynh học sinh THCS.",
+          fields: [
+            { key: "lop", label: "Lớp chủ nhiệm", val: "Lớp 7A (Trường THCS Minh Hưng)" },
+            { key: "tinhhuong", label: "Nội dung thông báo / Tình huống cần xử lý", val: "Nhắc nhở nề nếp ôn tập giữa kỳ và phối hợp quản lý thời gian dùng điện thoại ở nhà" },
+            { key: "giongvan", label: "Sắc thái giao tiếp", val: "Chân thành, tôn trọng, thấu cảm và xây dựng" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là giáo viên chủ nhiệm THCS giàu kinh nghiệm tâm lý lứa tuổi và kỹ năng giao tiếp sư phạm.
+2. NGỮ CẢNH: Tôi là GVCN ${v.lop}, đang cần trao đổi với phụ huynh về vấn đề: "${v.tinhhuong}".
+3. NHIỆM VỤ:
+   - Phần 1: Soạn 01 bản tin thông báo gửi lên nhóm Zalo phụ huynh của lớp (ngắn gọn, chia ý rõ ràng bằng biểu tượng trực quan, dễ đọc trên điện thoại).
+   - Phần 2: Soạn 01 kịch bản tin nhắn riêng gửi cho phụ huynh có con đang gặp khó khăn liên quan đến vấn đề trên, áp dụng kỹ thuật "Khen trước – Góp ý sau – Đề xuất giải pháp phối hợp".
+4. RÀNG BUỘC CHẤT LƯỢNG: Giọng văn ${v.giongvan}, tuyệt đối không nêu tên công khai học sinh vi phạm trên nhóm chung.
+5. ĐỊNH DẠNG ĐẦU RA: 2 mẫu tin nhắn hoàn chỉnh sẵn sàng gửi ngay.`
+        },
+        {
+          id: `${key}_8`,
+          tier: "ext",
+          badge: "Mở rộng #8 • Gỡ rối Quyết định 2422 (71,8% GV trăn trở)",
+          title: "Tích hợp giáo dục AI (Khung 12 tiết theo QĐ 2422/QĐ-BGDĐT) vào bài học",
+          tip: "Biến nội dung Quyết định 2422 thành hoạt động thực tế 10–15 phút ngay trong tiết dạy chính khóa mà không gây quá tải.",
+          fields: [
+            { key: "mon", label: "Môn học & Khối lớp", val: cfg.defaultSubject },
+            { key: "bai", label: "Tên bài học lồng ghép", val: cfg.defaultLesson },
+            { key: "chude_ai", label: "Mạch kiến thức AI (QĐ 2422)", val: "Sử dụng AI có trách nhiệm và kiểm chứng thông tin" }
+          ],
+          template: (v) => `1. VAI TRÒ: Bạn là chuyên gia chương trình giáo dục phổ thông am hiểu Quyết định 2422/QĐ-BGDĐT về khung nội dung giáo dục trí tuệ nhân tạo cho học sinh phổ thông.
+2. NGỮ CẢNH: Tôi muốn lồng ghép mạch kiến thức "${v.chude_ai}" vào bài "${v.bai}" môn ${v.mon} cấp THCS trong khoảng 10–15 phút.
+3. NHIỆM VỤ: Hãy thiết kế một tiểu dự án hoặc hoạt động trải nghiệm ngắn trên lớp gồm:
+   - Mục tiêu năng lực số / năng lực AI học sinh đạt được.
+   - Tình huống thực hành cụ thể gắn với kiến thức bài "${v.bai}" (học sinh tương tác với AI dưới sự dẫn dắt của giáo viên).
+   - 03 câu hỏi thảo luận giúp học sinh nhận diện giới hạn của AI và quy tắc đạo đức, an toàn thông tin.
+4. RÀNG BUỘC CHẤT LƯỢNG: Thiết kế khả thi cho lớp học chỉ có 1 máy tính giáo viên và màn hình Tivi kết nối Internet (học sinh không cần mang điện thoại cá nhân).
+5. ĐỊNH DẠNG ĐẦU RA: Phụ lục tích hợp sẵn sàng chèn vào Kế hoạch bài dạy 5512.`
+        }
+      ];
+    }
+
+    const userState = {};
+
+    function getCardValues(promptObj) {
+      if (!userState[promptObj.id]) {
+        userState[promptObj.id] = {};
+        promptObj.fields.forEach(f => {
+          userState[promptObj.id][f.key] = f.val;
+        });
+      }
+      return userState[promptObj.id];
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderHighlightedPrompt(promptObj) {
+      const vals = getCardValues(promptObj);
+      const markedVals = {};
+      for (const k in vals) {
+        const displayVal = vals[k].trim() === "" ? "[Chưa nhập]" : escapeHtml(vals[k]);
+        markedVals[k] = `<span class="hl-var">${displayVal}</span>`;
+      }
+      return promptObj.template(markedVals);
+    }
+
+    function getPlainPromptText(promptObj) {
+      const vals = getCardValues(promptObj);
+      return promptObj.template(vals);
+    }
+
+    let currentTab = "toan_khtn";
+
+    function renderTab(tabKey) {
+      currentTab = tabKey;
+      const container = document.getElementById("mainContent");
+      const searchTerm = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      if (tabKey === "cam_nang") {
+        container.innerHTML = renderHandbookTab();
+        return;
+      }
+
+      const cfg = SUBJECT_CONFIG[tabKey];
+      const prompts = buildPromptsForSubject(tabKey);
+
+      const filtered = prompts.filter(p => {
+        if (!searchTerm) return true;
+        const plain = getPlainPromptText(p).toLowerCase();
+        return (
+          p.title.toLowerCase().includes(searchTerm) ||
+          p.badge.toLowerCase().includes(searchTerm) ||
+          p.tip.toLowerCase().includes(searchTerm) ||
+          plain.includes(searchTerm)
+        );
+      });
+
+      const coreList = filtered.filter(p => p.tier === "core");
+      const extList = filtered.filter(p => p.tier === "ext");
+
+      let html = `
+        <div class="section-banner">
+          <h2>${cfg.title}</h2>
+          <p>${cfg.desc}</p>
+        </div>
+      `;
+
+      if (filtered.length === 0) {
+        html += `<div class="section-banner"><p>Không tìm thấy câu lệnh phù hợp với từ khóa "<strong>${escapeHtml(searchTerm)}</strong>". Thầy/Cô thử xóa từ khóa hoặc chuyển sang nhóm bộ môn khác nhé!</p></div>`;
+        container.innerHTML = html;
+        return;
+      }
+
+      if (coreList.length > 0) {
+        html += `<div class="group-divider group-core">⭐ NHÓM 1: 5 CÂU LỆNH LÕI DÙNG HÀNG TUẦN (GIẢI QUYẾT SOẠN GIẢNG &amp; RA ĐỀ)</div>`;
+        html += `<div class="cards-grid">${coreList.map(p => renderPromptCard(p)).join("")}</div>`;
+      }
+
+      if (extList.length > 0) {
+        html += `<div class="group-divider group-ext">🚀 NHÓM 2: 3 CÂU LỆNH MỞ RỘNG (SỔ SÁCH TT22, CHỦ NHIỆM &amp; QUYẾT ĐỊNH 2422)</div>`;
+        html += `<div class="cards-grid">${extList.map(p => renderPromptCard(p)).join("")}</div>`;
+      }
+
+      container.innerHTML = html;
+    }
+
+    function renderPromptCard(p) {
+      const vals = getCardValues(p);
+      const badgeClass = p.tier === "core" ? "badge-core" : "badge-ext";
+
+      const inputsHtml = p.fields.map(f => `
+        <div class="field-group">
+          <label for="inp_${p.id}_${f.key}">✏️ ${f.label}:</label>
+          <input
+            type="text"
+            id="inp_${p.id}_${f.key}"
+            value="${escapeHtml(vals[f.key])}"
+            oninput="updateField('${currentTab}', '${p.id}', '${f.key}', this.value)"
+          />
+        </div>
+      `).join("");
+
+      return `
+        <article class="prompt-card" id="card_${p.id}">
+          <div class="card-header">
+            <div>
+              <span class="badge-tag ${badgeClass}">${p.badge}</span>
+              <h3 class="card-title">${p.title}</h3>
+            </div>
+          </div>
+          <p class="card-tip">💡 <strong>Mục đích:</strong> ${p.tip}</p>
+          <div class="inputs-row">${inputsHtml}</div>
+          <div class="prompt-box" id="box_${p.id}">${renderHighlightedPrompt(p)}</div>
+          <div class="card-actions">
+            <button class="btn-copy" id="btn_copy_${p.id}" onclick="copyPrompt('${currentTab}', '${p.id}')">
+              📋 Sao chép câu lệnh 1 chạm
+            </button>
+            <button class="btn-reset" onclick="resetCard('${currentTab}', '${p.id}')">
+              ↺ Đặt lại nội dung mẫu
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function updateField(tabKey, promptId, fieldKey, newValue) {
+      const prompts = buildPromptsForSubject(tabKey);
+      const target = prompts.find(p => p.id === promptId);
+      if (!target) return;
+      getCardValues(target)[fieldKey] = newValue;
+      const box = document.getElementById(`box_${promptId}`);
+      if (box) {
+        box.innerHTML = renderHighlightedPrompt(target);
+      }
+    }
+
+    function resetCard(tabKey, promptId) {
+      delete userState[promptId];
+      renderTab(tabKey);
+    }
+
+    function copyPrompt(tabKey, promptId) {
+      const prompts = buildPromptsForSubject(tabKey);
+      const target = prompts.find(p => p.id === promptId);
+      if (!target) return;
+
+      const textToCopy = getPlainPromptText(target);
+      const btn = document.getElementById(`btn_copy_${promptId}`);
+
+      const markSuccess = () => {
+        if (!btn) return;
+        const originalText = "📋 Sao chép câu lệnh 1 chạm";
+        btn.classList.add("copied");
+        btn.innerHTML = "✅ Đã sao chép! Dán ngay vào Gemini / NotebookLM";
+        setTimeout(() => {
+          btn.classList.remove("copied");
+          btn.innerHTML = originalText;
+        }, 2600);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(textToCopy).then(markSuccess).catch(() => fallbackCopy(textToCopy, markSuccess));
+      } else {
+        fallbackCopy(textToCopy, markSuccess);
+      }
+    }
+
+    function fallbackCopy(text, onSuccess) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try {
+        document.execCommand("copy");
+        onSuccess();
+      } catch (e) {
+        alert("Trình duyệt chặn tự động sao chép. Thầy/Cô vui lòng bôi đen khung câu lệnh và nhấn Ctrl + C nhé!");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function renderHandbookTab() {
+      return `
+        <div class="section-banner">
+          <h2>📘 Cẩm nang Cầm tay Chỉ việc &amp; Gỡ rối 4 điểm nghẽn tại Trường THCS Minh Hưng</h2>
+          <p>Dành riêng cho thầy cô mới bắt đầu làm quen với AI: Thao tác từng bước rõ ràng, chống vỡ font công thức và bảo mật tuyệt đối thông tin học sinh.</p>
+        </div>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <h3>1. Quy trình 3 bước khóa nguồn SGK trên NotebookLM</h3>
+            <p>Khắc phục lỗi AI sinh câu hỏi ngoài chương trình (20,5% thầy cô phản ánh):</p>
+            <ol>
+              <li><strong>Tạo Sổ tay theo từng khối lớp:</strong> Truy cập <em>notebooklm.google.com</em>, bấm <strong>+ Tạo mới</strong> và đặt tên rõ ràng (VD: <em>KHTN 7 - Kết nối tri thức</em>).</li>
+              <li><strong>Nạp bộ 3 tài liệu gốc:</strong> Tải file PDF <em>Sách giáo khoa + Sách giáo viên + Phân phối chương trình</em> của trường vào mục Nguồn (Sources).</li>
+              <li><strong>Dán câu lệnh Lõi #3:</strong> Copy câu lệnh Lõi #3 trong sổ tay này dán vào ô chat để ép AI chỉ trích xuất kiến thức từ đúng bộ sách của trường.</li>
+            </ol>
+          </div>
+
+          <div class="guide-card">
+            <h3>2. Mẹo chống vỡ font Toán/KHTN &amp; Lỗi chữ Tiếng Việt</h3>
+            <p>Khắc phục lỗi hiển thị công thức và sơ đồ (15,4% thầy cô phản ánh):</p>
+            <ul>
+              <li><strong>Khi dán công thức từ Gemini sang Word:</strong> Không bôi đen rồi bấm Ctrl+C thông thường (dễ dính nền xám và vỡ ký hiệu). Hãy bấm biểu tượng <strong>Sao chép (Copy)</strong> ở cuối câu trả lời của Gemini, sau đó sang Word nhấn <strong>Ctrl + Shift + V</strong> (dán văn bản thuần).</li>
+              <li><strong>Khi cần vẽ Sơ đồ tư duy:</strong> Đừng yêu cầu AI vẽ ảnh trực tiếp (hay bị sai chính tả tiếng Việt). Hãy yêu cầu: <em>"Trình bày sơ đồ tư duy dạng cây phân nhánh bằng ký tự văn bản thụt đầu dòng"</em> rồi copy sang Word/PowerPoint.</li>
+            </ul>
+          </div>
+
+          <div class="guide-card">
+            <h3>3. Mẹo biến Giáo án thành Slide đẹp trong 3 phút</h3>
+            <p>Khắc phục khó khăn đóng gói bài giảng điện tử (17,9% thầy cô phản ánh):</p>
+            <ol>
+              <li>Dùng <strong>Câu lệnh Lõi #4</strong> để ép AI chia bài giảng thành từng Slide cô đọng (mỗi ý dưới 15 từ).</li>
+              <li>Mở PowerPoint &rarr; Chọn thẻ <strong>Home</strong> &rarr; <strong>New Slide</strong> &rarr; <strong>Slides from Outline</strong> (hoặc dán dàn ý vào Canva / Gamma) để tự động dàn trang.</li>
+              <li>Khi cần giọng đọc minh họa cho tiết thao giảng, copy phần <em>Lời dẫn giáo viên</em> sang công cụ đọc tiếng Việt (như Vbee AI giọng Hà Nội) để xuất file MP3 chèn vào Slide.</li>
+            </ol>
+          </div>
+
+          <div class="guide-card">
+            <h3>4. Quy tắc An toàn Dữ liệu Học sinh (Giải tỏa lo ngại cho 41% GV)</h3>
+            <p>Tuyệt đối tuân thủ nguyên tắc <strong>Ẩn danh hóa</strong> trước khi gửi dữ liệu lên AI:</p>
+            <table class="rule-table">
+              <thead>
+                <tr>
+                  <th>❌ 3 KHÔNG (Tuyệt đối tránh)</th>
+                  <th>✅ 3 NÊN (Thay thế an toàn)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Không nhập Họ tên đầy đủ, ngày sinh, số định danh cá nhân của học sinh.</td>
+                  <td>Thay tên thật bằng mã số hoặc ký hiệu (VD: <em>HS01, Nhóm 1, Em A</em>).</td>
+                </tr>
+                <tr>
+                  <td>Không tải bảng điểm gốc có đủ SĐT, địa chỉ phụ huynh lên AI công cộng.</td>
+                  <td>Xóa cột Họ tên &amp; SĐT trước khi tải bảng điểm lên nhờ AI thống kê.</td>
+                </tr>
+                <tr>
+                  <td>Không dùng nguyên văn kết quả AI mà chưa đọc rà soát lại chuyên môn.</td>
+                  <td>Luôn giữ vai trò <strong>Người thẩm định cuối cùng</strong> trước khi in ấn, giảng dạy.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function switchTab(tabKey, btnEl) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderTab(tabKey);
+    }
+
+    function setFontSize(size, btnEl) {
+      document.documentElement.style.setProperty("--base-font", size);
+      localStorage.setItem("mh_font_size", size);
+      document.querySelectorAll(".toolbar .btn-tool[data-size]").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+    }
+
+    function toggleContrast() {
+      document.body.classList.toggle("high-contrast");
+      const isHC = document.body.classList.contains("high-contrast");
+      localStorage.setItem("mh_high_contrast", isHC ? "1" : "0");
+      document.getElementById("contrastBtn").classList.toggle("active", isHC);
+    }
+
+    document.getElementById("searchInput").addEventListener("input", () => renderTab(currentTab));
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const savedSize = localStorage.getItem("mh_font_size");
+      if (savedSize) {
+        const btn = document.querySelector(`.toolbar .btn-tool[data-size="${savedSize}"]`);
+        setFontSize(savedSize, btn);
+      }
+      if (localStorage.getItem("mh_high_contrast") === "1") {
+        toggleContrast();
+      }
+      renderTab("toan_khtn");
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<meta name="description" content="Tự học Sinh học 9 — Ôn thi vào lớp 10 THPT Chuyên & Học sinh giỏi (KHTN 9 · Mạch Vật sống, GDPT 2018 & SGK Kết nối tri thức). 5 Chuyên đề kèm 5 Phòng thí nghiệm SVG tương tác, 15 Đề thi thử tự chấm và Trạm Săn Bẫy Zero-G chạy Offline 100%.">
+<title>Tự Học Sinh Học 9 · Ôn Thi Chuyên &amp; HSG (KHTN 9 · Offline 100%)</title>
+<style>
+/* =========================================================================
+   DESIGN SYSTEM — BOTANICAL FOREST GREEN & WARM IVORY PAPER (ZERO-CDN)
+   Optimized for Smart TV 65", Windows Laptop & Mobile · Light + Dark Mode
+   ========================================================================= */
+:root{
+  --bg:#f5f6f2;
+  --sf:#ffffff;
+  --s2:#eef3ef;
+  --s3:#e2ebe4;
+  --in:#13261d;
+  --mu:#496154;
+  --bd:#d1ddd5;
+  --bd2:#b0c4b7;
+  --p:#1b5e3f;
+  --pd:#13452e;
+  --pl:#e5f3eb;
+  --pb:#9cccb2;
+  --ac:#c26d0a;
+  --ad:#9a5205;
+  --al:#fef3c7;
+  --dg:#c52222;
+  --dl:#fde8e8;
+  --ok:#15803d;
+  --ol:#dcfce7;
+  --nv:#143b2a;
+  --nv2:#1e543b;
+  --sh:0 2px 10px rgba(19,38,29,.07),0 1px 2px rgba(19,38,29,.04);
+  --sh2:0 14px 36px rgba(10,24,18,.24);
+  --fs:16px;
+}
+html.dark{
+  --bg:#0c1512;
+  --sf:#13211b;
+  --s2:#1b2e26;
+  --s3:#233a30;
+  --in:#eaf3ee;
+  --mu:#9db5a7;
+  --bd:#294236;
+  --bd2:#3c5d4d;
+  --p:#34d399;
+  --pd:#10b981;
+  --pl:#12362a;
+  --pb:#225c48;
+  --ac:#f59e0b;
+  --ad:#fbbf24;
+  --al:#3a2c11;
+  --dg:#f87171;
+  --dl:#3b1d20;
+  --ok:#4ade80;
+  --ol:#123624;
+  --nv:#08120e;
+  --nv2:#10241c;
+  --sh:0 4px 16px rgba(0,0,0,.4);
+  --sh2:0 16px 42px rgba(0,0,0,.6);
+}
+html.tv{--fs:20px}
+*,*::before,*::after{box-sizing:border-box}
+html,body{
+  margin:0;padding:0;background:var(--bg);color:var(--in);
+  font:400 var(--fs)/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  transition:background-color .2s ease,color .2s ease;
+}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+
+/* TOPBAR */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 100%);
+  color:#fff;border-bottom:3px solid #d97706;
+  box-shadow:0 3px 14px rgba(0,0,0,.22);
+}
+.topbar-in{
+  max-width:1280px;margin:0 auto;padding:9px 14px;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:9px;margin-right:auto;min-width:0}
+.bmark{
+  width:40px;height:40px;border-radius:10px;
+  background:linear-gradient(145deg,#34d399,#1b5e3f);
+  color:#fff;display:grid;place-items:center;font-weight:900;font-size:.95em;flex-shrink:0;
+  box-shadow:0 3px 10px rgba(16,185,129,.35);
+}
+html.dark .bmark{color:#061710}
+.brand h1{margin:0;font-size:.99em;line-height:1.22;font-weight:800;letter-spacing:-.01em}
+.brand small{display:block;font-size:.72em;color:#c3e4d2;margin-top:1px}
+.nav{display:flex;gap:5px;flex-wrap:wrap}
+.nb{
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+  color:#e8f6ee;padding:6px 12px;border-radius:8px;font-weight:700;font-size:.85em;
+  white-space:nowrap;transition:background-color .15s,border-color .15s,transform .12s;
+}
+.nb:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.nb.on{background:#34d399;border-color:#34d399;color:#082016;box-shadow:0 4px 12px rgba(52,211,153,.32)}
+.tools{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.ib{
+  border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.09);color:#fff;
+  padding:6px 9px;border-radius:8px;font-size:.82em;font-weight:700;
+}
+.ib:hover{background:rgba(255,255,255,.2)}
+.ib.on{background:var(--ac);border-color:var(--ac);color:#111}
+.pp{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);
+  padding:5px 10px;border-radius:99px;font-size:.79em;font-weight:700;color:#d6f8e8;white-space:nowrap;
+}
+
+/* HERO STRIP */
+.hero-strip{
+  background:
+    radial-gradient(circle at 88% 20%,rgba(52,211,153,.22),transparent 42%),
+    linear-gradient(135deg,#15422e 0%,#1d593d 55%,#236b49 100%);
+  color:#fff;border-radius:14px;padding:18px 20px;margin:14px 0 12px;
+  display:grid;grid-template-columns:1.4fr .9fr;gap:16px;align-items:center;
+  border:1px solid rgba(255,255,255,.12);box-shadow:var(--sh);
+}
+@media(max-width:860px){.hero-strip{grid-template-columns:1fr}}
+.hero-eyebrow{
+  display:inline-block;padding:3px 10px;border-radius:6px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  font-size:.75em;font-weight:700;letter-spacing:.04em;color:#fef3c7;margin-bottom:7px;
+}
+.hero-strip h2{margin:0 0 6px;font-size:1.35em;line-height:1.25;font-weight:800}
+.hero-strip p{margin:0;font-size:.9em;color:#dcf4e6}
+.hero-metrics{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+}
+.hm{
+  background:rgba(8,26,18,.38);border:1px solid rgba(255,255,255,.18);
+  border-radius:10px;padding:10px 8px;text-align:center;
+}
+.hm strong{display:block;font-size:1.15em;color:#fde68a}
+.hm span{display:block;font-size:.74em;color:#d6efe1;margin-top:2px}
+
+/* COMMON UI */
+.view{display:none;padding:14px 0 40px}.view.on{display:block}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;box-shadow:var(--sh);padding:18px}
+.card+.card{margin-top:14px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btw{justify-content:space-between}
+.btn{
+  border:1.5px solid var(--bd);background:var(--sf);color:var(--in);
+  padding:7px 14px;border-radius:9px;font-weight:700;font-size:.88em;
+  display:inline-flex;align-items:center;gap:5px;transition:all .14s;
+}
+.btn:hover{background:var(--s2);border-color:var(--bd2)}
+.bp{background:var(--p);border-color:var(--p);color:#fff}
+.bp:hover{background:var(--pd);border-color:var(--pd)}
+html.dark .bp,html.dark .ex.cur,html.dark .tc-b.on,html.dark .st-b.on,html.dark .opt.sel .ok-k{color:#061710}
+.ba{background:var(--ac);border-color:var(--ac);color:#fff}
+.ba:hover{background:var(--ad);border-color:var(--ad)}
+.bdg{background:var(--dg);border-color:var(--dg);color:#fff}
+.bs{padding:5px 10px;font-size:.82em;border-radius:7px}
+.bg{
+  display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:99px;
+  font-size:.77em;font-weight:700;background:var(--s2);color:var(--mu);
+}
+.bg-ok{background:var(--ol);color:var(--ok)}
+.bg-er{background:var(--dl);color:var(--dg)}
+.bg-wn{background:var(--al);color:var(--ad)}
+.bg-p{background:var(--pl);color:var(--p)}
+.mono{font-family:"Cascadia Code",Consolas,ui-monospace,monospace}
+.mu{color:var(--mu)}
+.hl{background:#fde047;color:#111;padding:0 3px;border-radius:3px;font-weight:700}
+.stitle{margin:0 0 10px;font-size:1.08em;font-weight:800}
+
+/* MODULE 1: 5 TOPICS & INTERACTIVE BIO LABS */
+.rtop{
+  display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+  margin-bottom:12px;padding:10px 13px;background:var(--sf);
+  border:1px solid var(--bd);border-radius:12px;box-shadow:var(--sh);
+}
+.sin{flex:1;min-width:210px;padding:8px 12px;border-radius:8px;border:1.5px solid var(--bd);background:var(--s2)}
+.sin:focus{outline:none;border-color:var(--p);background:var(--sf)}
+.rlay{display:grid;grid-template-columns:290px minmax(0,1fr);gap:13px;align-items:start}
+.rlay.col{grid-template-columns:1fr}.rlay.col .tpane{display:none}
+@media(max-width:880px){.rlay{grid-template-columns:1fr}.tpane{position:static!important}}
+.tpane{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:10px;position:sticky;top:72px;box-shadow:var(--sh)}
+.tc{margin-bottom:7px;border:1px solid var(--bd);border-radius:9px;overflow:hidden}
+.tc:last-child{margin-bottom:0}
+.tc-b{
+  width:100%;text-align:left;border:0;background:var(--s2);
+  padding:9px 11px;display:flex;justify-content:space-between;align-items:center;
+  gap:6px;font-weight:700;font-size:.87em;
+}
+.tc-b:hover{background:var(--s3)}
+.tc-b.on{background:var(--p);color:#fff}
+.tls{list-style:none;margin:0;padding:5px 6px 6px;display:none}.tc.open .tls{display:block}
+.tli{padding:6px 8px;border-radius:6px;font-size:.83em;cursor:pointer;color:var(--mu)}
+.tli:hover,.tli.hit{background:var(--pl);color:var(--in);font-weight:600}
+.ctabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px;border-bottom:1.5px solid var(--bd);padding-bottom:10px}
+.st-b{border:1.5px solid var(--bd);background:var(--s2);padding:7px 13px;border-radius:9px;font-weight:700;font-size:.86em}
+.st-b:hover{border-color:var(--p);color:var(--p)}
+.st-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.yccd-tbl{width:100%;border-collapse:collapse;font-size:.87em;margin:10px 0 14px}
+.yccd-tbl th,.yccd-tbl td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top}
+.yccd-tbl th{background:var(--s2);color:var(--p);font-weight:800}
+.trap{background:var(--dl);border:1.5px solid var(--dg);border-radius:11px;padding:12px 14px;margin:12px 0}
+.lab{background:var(--s2);border:1.5px solid var(--pb);border-radius:12px;padding:15px;margin-top:14px}
+.lctrl{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:10px}
+.lctrl label{display:flex;align-items:center;gap:7px;font-size:.87em;font-weight:700}
+.lctrl input[type=range]{accent-color:var(--p);width:140px}
+.svgw{margin:9px 0;text-align:center;overflow-x:auto}
+.svgw svg{max-width:100%;height:auto;border-radius:10px;background:var(--sf);border:1px solid var(--bd)}
+.pun-tbl{margin:10px auto;border-collapse:collapse;font-size:.9em;min-width:260px}
+.pun-tbl th,.pun-tbl td{border:1.5px solid var(--bd2);padding:8px 12px;text-align:center;font-weight:700}
+.pun-tbl th{background:var(--pl);color:var(--p)}
+.pun-dom{background:var(--ol);color:var(--ok)}
+.pun-rec{background:var(--al);color:var(--ad)}
+.pun-mix{background:var(--pl);color:var(--p)}
+
+/* CARDS, OPTIONS, RUBRIC */
+.qc{border:1.5px solid var(--bd);border-radius:11px;padding:14px;margin-bottom:11px;background:var(--sf)}
+.qc.ok{border-color:var(--ok);background:var(--ol)}.qc.er{border-color:var(--dg);background:var(--dl)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{
+  display:flex;align-items:flex-start;gap:8px;border:1.5px solid var(--bd);
+  background:var(--sf);border-radius:9px;padding:9px 11px;text-align:left;transition:all .14s;
+}
+.opt:hover:not(:disabled),.opt.sel{border-color:var(--p);background:var(--pl)}
+.opt.ok{border-color:var(--ok);background:var(--ol)}.opt.er{border-color:var(--dg);background:var(--dl)}
+.ok-k{font-weight:800;min-width:25px;height:25px;border-radius:6px;background:var(--s2);display:grid;place-items:center;font-size:.84em;flex-shrink:0}
+.opt.sel .ok-k{background:var(--p);color:#fff}
+.opt.ok .ok-k{background:var(--ok);color:#fff}
+.opt.er .ok-k{background:var(--dg);color:#fff}
+.exp{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--sf);border:1px dashed var(--bd2);font-size:.91em}
+.sol{display:none;margin-top:10px;padding:12px;border-radius:9px;background:var(--s2);border:1px solid var(--bd);font-size:.93em}
+.sol.on{display:block}
+.step{margin:5px 0;padding-left:10px;border-left:2.5px solid var(--p)}
+.rub{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;padding-top:9px;border-top:1px dashed var(--bd2);font-size:.88em}
+.rub input[type=range]{accent-color:var(--p);vertical-align:middle;margin:0 6px}
+
+/* MODULE 2: 15 EXAMS */
+.fb{border:1.5px solid var(--bd);background:var(--sf);padding:6px 12px;border-radius:8px;font-size:.85em;font-weight:700;color:var(--mu)}
+.fb:hover{border-color:var(--p);color:var(--p)}
+.fb.on{background:var(--pl);border-color:var(--p);color:var(--p)}
+.egrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(94px,1fr));gap:7px;margin-top:11px}
+.ex{border:1.5px solid var(--bd);background:var(--sf);border-radius:9px;padding:7px 5px;text-align:center;font-weight:800;font-size:.84em}
+.ex:hover{border-color:var(--p);transform:translateY(-1px)}
+.ex.cur{background:var(--p);color:#fff;border-color:var(--p)}
+.ex.done:not(.cur){background:var(--ol);border-color:var(--ok);color:var(--ok)}
+.ex.drf:not(.cur):not(.done){background:var(--al);border-color:var(--ac);color:var(--ad)}
+.ex span{display:block;font-size:.74em;font-weight:600;margin-top:2px;opacity:.92}
+.ehead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-bottom:13px;border-bottom:1.5px solid var(--bd);margin-bottom:14px}
+.tbox{display:flex;align-items:center;gap:8px;background:var(--s2);padding:7px 12px;border-radius:10px;border:1.5px solid var(--bd)}
+.tval{font-family:Consolas,monospace;font-weight:900;font-size:1.18em;min-width:60px;text-align:center;color:var(--p)}
+.tval.low{color:var(--dg)}
+.phdr{margin:18px 0 11px;padding:9px 14px;background:var(--s2);border-left:4px solid var(--p);border-radius:0 9px 9px 0;font-weight:800;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.rban{padding:14px 16px;border-radius:12px;background:var(--pl);border:1.5px solid var(--p);margin-bottom:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.scode{font-family:Consolas,monospace;font-weight:800;padding:5px 10px;border-radius:7px;background:var(--sf);border:1.5px solid var(--bd2);user-select:all;font-size:.9em}
+.pbar{flex:1;min-width:140px;height:8px;border-radius:99px;background:var(--s2);overflow:hidden;border:1px solid var(--bd)}
+.pbar-fill{height:100%;background:linear-gradient(90deg,var(--p),#34d399);border-radius:99px;transition:width .3s ease}
+
+/* FLASHCARD 3D */
+.farena{max-width:560px;margin:10px auto;text-align:center}
+.fsc{perspective:960px;margin:14px 0}
+.fcard{position:relative;min-height:210px;transform-style:preserve-3d;transition:transform .44s cubic-bezier(.22,.68,.35,1.1);cursor:pointer}
+.fcard.fl{transform:rotateY(180deg)}
+.fface{
+  position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;padding:20px;
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  border:2px solid var(--bd);background:var(--sf);box-shadow:var(--sh);
+}
+.fback{transform:rotateY(180deg);background:var(--s2)}
+.fback.is-ok{border-color:var(--ok);background:var(--ol)}
+.fback.is-er{border-color:var(--dg);background:var(--dl)}
+
+/* MODULE 3: ZERO-G */
+.zch{
+  position:relative;height:520px;min-height:410px;border-radius:14px;overflow:hidden;
+  background:
+    radial-gradient(1.5px 1.5px at 18% 24%,rgba(167,243,208,.55),transparent),
+    radial-gradient(1.5px 1.5px at 48% 16%,rgba(255,255,255,.5),transparent),
+    radial-gradient(1.5px 1.5px at 80% 30%,rgba(253,224,71,.5),transparent),
+    radial-gradient(circle at 25% 18%,#143d2d,#0a1e16 65%,#06120d);
+  border:2px solid #265944;touch-action:none;user-select:none;
+}
+@media(max-width:640px){.zch{height:465px}}
+.zps{position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;z-index:2;pointer-events:none}
+.zp{height:82px;border-radius:12px;border:2px dashed rgba(255,255,255,.38);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:800;text-align:center;padding:6px;transition:transform .14s,filter .14s}
+.zp small{font-weight:500;font-size:.73em;opacity:.88;margin-top:2px}
+.zpo{background:rgba(21,128,61,.3);border-color:#4ade80}.zpt{background:rgba(200,30,30,.3);border-color:#f87171}
+.zp.hot{transform:scale(1.035);border-style:solid;filter:brightness(1.28)}
+.zc{
+  position:absolute;top:0;left:0;width:210px;padding:10px 12px;border-radius:11px;
+  background:rgba(255,255,255,.96);color:#13261d;font-weight:700;font-size:.85em;line-height:1.32;
+  box-shadow:0 7px 18px rgba(0,0,0,.34);border:2px solid #cbd5e1;
+  cursor:grab;touch-action:none;will-change:transform;z-index:5;
+}
+.zc.drag{cursor:grabbing;z-index:20;border-color:#f59e0b}
+.zc.sel{border-color:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.5)}
+@media(max-width:640px){.zc{width:164px;font-size:.79em;padding:8px 9px}}
+.zdone{position:absolute;inset:0 0 96px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:18px;z-index:10}
+.zdone h3{margin:0 0 6px;font-size:1.3em;color:#fde68a}
+.zfb{margin-top:10px;padding:11px 14px;border-radius:10px;border:1.5px solid var(--bd);background:var(--sf);min-height:46px;font-size:.91em}
+.zfb.ok{background:var(--ol);border-color:var(--ok);color:var(--ok)}.zfb.er{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+
+/* MODAL, TOAST, FOOTER, PRINT */
+.mbg{position:fixed;inset:0;background:rgba(8,20,14,.64);z-index:80;display:none;align-items:center;justify-content:center;padding:14px}.mbg.on{display:flex}
+.mod{background:var(--sf);border:1.5px solid var(--bd);border-radius:14px;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;padding:18px;box-shadow:var(--sh2)}
+.toast{position:fixed;bottom:18px;right:18px;z-index:95;background:var(--nv);color:#fff;padding:10px 15px;border-radius:10px;font-weight:700;font-size:.88em;border:1px solid rgba(255,255,255,.16);box-shadow:var(--sh2);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s;max-width:min(90vw,430px)}
+.toast.on{opacity:1;transform:translateY(0)}
+footer{text-align:center;padding:18px 14px 26px;font-size:.82em;color:var(--mu);border-top:1px solid var(--bd);margin-top:18px}
+.print-banner{display:none}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+  html,body{background:#fff!important;color:#000!important;font-size:11pt!important;line-height:1.45!important}
+  .topbar,.hero-strip,.no-p,footer,.toast,.mbg{display:none!important}
+  .wrap{max-width:100%!important;padding:0!important}.view{padding:0!important}
+  .card{box-shadow:none!important;border:0!important;padding:0!important;background:#fff!important}
+  .print-banner{display:flex!important;justify-content:space-between;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px;font-size:10pt}
+  .qc{border:1px solid #555!important;background:#fff!important;page-break-inside:avoid;break-inside:avoid}
+  .svgw svg{background:#fff!important;border:1px solid #777!important}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="bmark" aria-hidden="true">SH9</div>
+      <div>
+        <h1>Tự Học Sinh Học 9 · Ôn Thi Chuyên &amp; HSG</h1>
+        <small>Môn KHTN · Mạch Vật sống (GDPT 2018 &amp; KNTT) · Offline 100%</small>
+      </div>
+    </div>
+    <nav class="nav" aria-label="3 phân hệ chính">
+      <button type="button" class="nb on" data-v="topics">🧬 5 Chuyên Đề &amp; Lab SVG</button>
+      <button type="button" class="nb" data-v="exams">📝 15 Đề Chuyên &amp; HSG</button>
+      <button type="button" class="nb" data-v="zerog">🚀 Săn Bẫy Zero-G</button>
+    </nav>
+    <div class="tools">
+      <span class="pp" id="hprog">Đã nộp: 0/15</span>
+      <button type="button" class="ib" id="btv" title="Cỡ chữ lớn 20px cho Smart Tivi">📺 Tivi</button>
+      <button type="button" class="ib" id="bdk" title="Đổi chế độ Sáng / Tối">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero-strip no-p">
+    <div>
+      <span class="hero-eyebrow">MÔN KHOA HỌC TỰ NHIÊN 9 • MẠCH NỘI DUNG VẬT SỐNG • KHÔNG CẦN MẠNG</span>
+      <h2>Sinh học 9 — Ôn thi vào lớp 10 THPT Chuyên &amp; HSG</h2>
+      <p>Kết hợp kiến thức chuẩn <strong>CT GDPT 2018 (SGK KNTT + Campbell)</strong>, gắn mã năng lực <strong>NT · TH · VD</strong> với <strong>5 Phòng thí nghiệm SVG tương tác trực tiếp</strong>, 15 đề thi thử sinh động và Trạm Săn Bẫy Zero-G.</p>
+    </div>
+    <div class="hero-metrics">
+      <div class="hm"><strong>5 Lab SVG</strong><span>Tương tác trực tiếp</span></div>
+      <div class="hm"><strong>15 Đề</strong><span>Hiểu 40·VD 40·VDC 20</span></div>
+      <div class="hm"><strong>50 Bẫy</strong><span>Zero-G &amp; Thẻ 3D</span></div>
+    </div>
+  </div>
+
+  <!-- PHÂN HỆ 1: 5 CHUYÊN ĐỀ & 5 PHÒNG THÍ NGHIỆM SVG -->
+  <section class="view on" id="v-topics">
+    <div class="rtop">
+      <button type="button" class="btn bs" id="btgl">📂 Thu gọn mục lục</button>
+      <input class="sin" id="rsrch" type="search" aria-label="Tìm nhanh kiến thức Sinh học 9" placeholder="🔍 Tìm nhanh: giới hạn sinh thái, cá rô phi, lưới thức ăn, ADN, phiên mã, nguyên phân, giảm phân, Mendel...">
+      <span class="bg bg-p" id="rinfo">5 Chuyên đề · 5 Lab SVG</span>
+    </div>
+    <div class="rlay" id="rlay">
+      <aside class="tpane" id="tpane"></aside>
+      <div class="card" id="rcont"></div>
+    </div>
+  </section>
+
+  <!-- PHÂN HỆ 2: 15 ĐỀ THI THỬ CHUYÊN & HSG -->
+  <section class="view" id="v-exams">
+    <div class="card no-p">
+      <div class="row btw">
+        <div class="row">
+          <button type="button" class="fb on" data-f="all">Tất cả 15 đề</button>
+          <button type="button" class="fb" data-f="todo">Chưa làm</button>
+          <button type="button" class="fb" data-f="done">Đã nộp bài</button>
+        </div>
+        <div class="row">
+          <button type="button" class="btn bs" id="bimp">📥 Tra cứu mã báo cáo</button>
+          <button type="button" class="btn bs" id="bprt">🖨️ In đề A4</button>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px;font-size:.82em;color:var(--mu)">
+        <span>Tiến độ 15 đề Chuyên &amp; HSG (<strong>40% Hiểu · 40% VD · 20% VDC</strong>):</span>
+        <div class="pbar"><div class="pbar-fill" id="pbarFill" style="width:0%"></div></div>
+        <strong id="pbarText">0/15 đã nộp</strong>
+      </div>
+      <div class="egrid" id="egrid"></div>
+    </div>
+
+    <div class="print-banner">
+      <div><strong>TỰ HỌC SINH HỌC 9 — ÔN THI CHUYÊN &amp; HSG</strong><br>Môn KHTN · Mạch Vật sống (CT GDPT 2018 · SGK KNTT)</div>
+      <div style="text-align:right"><strong>ĐỀ LUYỆN TẬP TỔNG HỢP (90 PHÚT · 10,0 ĐIỂM)</strong><br>Họ tên HS: ..................................................</div>
+    </div>
+    <div class="card" id="ehost"></div>
+  </section>
+
+  <!-- PHÂN HỆ 3: TRẠM SĂN BẪY ZERO-G -->
+  <section class="view" id="v-zerog">
+    <div class="card">
+      <div class="row btw" style="margin-bottom:10px">
+        <div>
+          <h2 class="stitle" style="margin:0">🚀 Trạm Săn Bẫy Sinh Học Phi Trọng Lực (Zero-G · g = 0)</h2>
+          <small class="mu">Kéo thả mệnh đề Sinh học 9 vào đúng cổng — hoặc chạm chọn thẻ rồi bấm 1 trong 2 nút Cổng bên dưới.</small>
+        </div>
+        <div class="row">
+          <span class="bg bg-p" id="zsc">Điểm: 0</span>
+          <span class="bg bg-wn" id="zcb">Combo: x1</span>
+          <span class="bg bg-ok" id="zlf">Còn: 10/10</span>
+          <button type="button" class="btn bs" id="zpau">⏸ Tạm dừng</button>
+          <button type="button" class="btn bs bp" id="zrst">↻ Chơi lại</button>
+        </div>
+      </div>
+      <div class="row" id="zthm" style="margin-bottom:10px"></div>
+      <div class="zch" id="zch">
+        <div class="zps">
+          <div class="zp zpo" id="pt"><span>✅ CỔNG CHUẨN XÁC (ĐÚNG)</span><small>Thả nhận định Sinh học ĐÚNG</small></div>
+          <div class="zp zpt" id="pf"><span>⚠️ CỔNG CẢM BẪY (SAI)</span><small>Thả nhận định SAI / Bẫy thi Chuyên</small></div>
+        </div>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:10px">
+        <button type="button" class="btn bs" id="zst">✅ Đưa thẻ chọn vào CỔNG ĐÚNG</button>
+        <button type="button" class="btn bs" id="zsf">⚠️ Đưa thẻ chọn vào CỔNG BẪY (SAI)</button>
+      </div>
+      <div class="zfb" id="zfb">Kéo bất kì thẻ nào trong khoang Zero-G vào đúng cổng!</div>
+    </div>
+  </section>
+</main>
+
+<div class="mbg" id="mbg" role="dialog" aria-modal="true" aria-labelledby="mtit">
+  <div class="mod">
+    <div class="row btw" style="margin-bottom:10px">
+      <h3 id="mtit" style="margin:0">Chi tiết</h3>
+      <button type="button" class="btn bs" id="mcls">✕ Đóng</button>
+    </div>
+    <div id="mbod"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer>
+  <strong>Tự Học Sinh Học 9 — Ôn Thi Chuyên &amp; HSG</strong> · Chương trình GDPT 2018 (Môn KHTN · Mạch Vật sống · SGK Kết nối tri thức) · Chạy Offline 100% không cần Internet, tự động lưu toàn bộ tiến độ và bài tự chấm trên máy.
+</footer>
+
+<script>
+(()=>{"use strict";
+
+/* ===== 1. CORE HELPERS & STORAGE ===== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const SK="sinhhoc9_chuyen_hsg_2026_v1";
+const S=(()=>{try{return JSON.parse(localStorage.getItem(SK))||{e:{},t:{},p:{}}}catch{return{e:{},t:{},p:{}}}})();
+if(!S.e)S.e={};if(!S.t)S.t={};if(!S.p)S.p={};
+const save=()=>{try{localStorage.setItem(SK,JSON.stringify(S))}catch{}};
+
+let tT=0;
+const toast=m=>{const el=$("#toast");el.textContent=m;el.classList.add("on");clearTimeout(tT);tT=setTimeout(()=>el.classList.remove("on"),2600);};
+const modal=(t,h)=>{$("#mtit").textContent=t;$("#mbod").innerHTML=h;$("#mbg").classList.add("on");};
+const closeM=()=>$("#mbg").classList.remove("on");
+$("#mcls").onclick=closeM;$("#mbg").onclick=e=>{if(e.target.id==="mbg")closeM();};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#mbg").classList.contains("on"))closeM();});
+
+function copyOffline(text,onDone){
+  const fb=()=>{
+    const ta=document.createElement("textarea");ta.value=text;ta.setAttribute("readonly","");
+    ta.style.cssText="position:fixed;left:-9999px;top:-9999px;opacity:0";
+    document.body.appendChild(ta);ta.focus();ta.select();
+    let ok=false;try{ok=document.execCommand("copy");}catch{ok=false;}
+    document.body.removeChild(ta);onDone(ok);
+  };
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(()=>onDone(true)).catch(fb);else fb();
+}
+
+const rng32=s=>{let a=s>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};};
+const ri=(r,a,b)=>a+Math.floor(r()*(b-a+1));
+const pk=(r,a)=>a[Math.floor(r()*a.length)];
+const shf=(r,a)=>{const x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
+const p2=n=>String(n).padStart(2,"0");
+const normVi=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
+function hl(htmlText,q){
+  q=String(q||"").trim();if(!q)return htmlText;
+  const rx=new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")})`,"gi");
+  return htmlText.split(/(<[^>]+>)/g).map(seg=>seg.startsWith("<")?seg:seg.replace(rx,'<span class="hl">$1</span>')).join("");
+}
+
+/* ===== 2. SHARED 50 BIOLOGY TRAP CARDS (ZERO-G & 3D FLASHCARDS) ===== */
+const ZG_DECKS=[
+  {n:"Bộ 1 · Môi trường & Nhân tố sinh thái",c:[
+    ["Ánh sáng, nhiệt độ, độ ẩm là nhân tố vô sinh",true,"Chuẩn! Đây là các yếu tố không sống của môi trường."],
+    ["Con người thuộc nhóm nhân tố vô sinh",false,"Bẫy! Con người là nhân tố hữu sinh có tác động đặc biệt mạnh mẽ."],
+    ["Cá rô phi Việt Nam có giới hạn nhiệt độ 5,6°C – 42°C",true,"Chuẩn SGK KHTN 8 (KNTT)! Khoảng thuận lợi là 20°C – 35°C."],
+    ["Ngoài giới hạn sinh thái, sinh vật vẫn sinh trưởng bình thường",false,"Bẫy! Vượt điểm gây chết dưới hoặc trên, sinh vật sẽ chết."],
+    ["Loài có giới hạn sinh thái rộng thường có vùng phân bố rộng",true,"Chuẩn! Loài rộng nhiệt/rộng ẩm dễ thích nghi nhiều vùng địa lí."],
+    ["Cây ưa sáng thường mọc dưới tán rừng rậm",false,"Bẫy! Dưới tán rừng rậm là cây ưa bóng; cây ưa sáng mọc nơi quang đãng."],
+    ["Ở khoảng chống chịu, sinh vật phát triển cực đại",false,"Bẫy! Ở khoảng chống chịu, hoạt động sinh lí bị ức chế; phát triển tốt nhất ở khoảng thuận lợi."],
+    ["Có 4 môi trường sống chủ yếu: cạn, nước, đất, sinh vật",true,"Chuẩn CT 2018! Cơ thể sinh vật là môi trường của kí sinh/cộng sinh."],
+    ["Động vật hằng nhiệt có thân nhiệt thay đổi theo môi trường",false,"Bẫy! Hằng nhiệt (chim, thú) giữ thân nhiệt ổn định; biến nhiệt mới thay đổi theo môi trường."],
+    ["Các nhân tố sinh thái tác động độc lập, không ảnh hưởng nhau",false,"Bẫy! Quy luật tác động tổng hợp: các nhân tố sinh thái luôn tác động qua lại lẫn nhau."]
+  ]},
+  {n:"Bộ 2 · Quần xã, Hệ sinh thái & Lưới thức ăn",c:[
+    ["Trong chuỗi thức ăn, sinh vật sản xuất đứng đầu bậc dinh dưỡng 1",true,"Chuẩn! Thực vật/tảo quang hợp tạo chất hữu cơ khởi đầu chuỗi thức ăn."],
+    ["Hiệu suất sinh thái chuyển năng lượng qua mỗi bậc khoảng 90%",false,"Bẫy! Chỉ khoảng 10% truyền lên bậc trên; ~90% thất thoát qua hô hấp, nhiệt và chất thải."],
+    ["Nấm và vi khuẩn hoại sinh là sinh vật phân giải",true,"Chuẩn! Chúng phân giải xác sinh vật thành chất vô cơ trả lại môi trường."],
+    ["Nếu diệt sạch rắn trên ruộng lúa, số lượng chuột sẽ giảm mạnh",false,"Bẫy! Mất thiên địch (rắn), chuột sẽ bùng phát tăng mạnh và phá hại lúa."],
+    ["Lưới thức ăn càng nhiều loài, hệ sinh thái càng dễ mất cân bằng",false,"Bẫy! Ngược lại: lưới thức ăn càng phức tạp, hệ sinh thái càng ổn định."],
+    ["Quan hệ giữa lúa và cỏ dại là cạnh tranh khác loài",true,"Chuẩn! Hai loài cùng tranh giành ánh sáng, nước và muối khoáng."],
+    ["Quan hệ giữa vi khuẩn nốt sần và cây họ Đậu là kí sinh",false,"Bẫy! Đây là quan hệ cộng sinh: cả hai bên cùng có lợi."],
+    ["Sinh vật tiêu thụ bậc 2 ăn sinh vật tiêu thụ bậc 1",true,"Chuẩn! VD: Ếch (bậc 2) ăn sâu/châu chấu (bậc 1)."],
+    ["Dòng năng lượng trong hệ sinh thái tuần hoàn khép kín",false,"Bẫy! Vật chất tuần hoàn, còn năng lượng truyền một chiều và thất thoát dần dưới dạng nhiệt."],
+    ["Mỗi loài trong lưới thức ăn có thể thuộc nhiều bậc dinh dưỡng",true,"Chuẩn! Khi một loài tham gia nhiều chuỗi thức ăn có độ dài khác nhau."]
+  ]},
+  {n:"Bộ 3 · ADN, ARN, Prôtêin & Đột biến gen",c:[
+    ["Trong phân tử ADN mạch kép, luôn có A = T và G = X",true,"Chuẩn nguyên tắc bổ sung (Chargaff)! Suy ra A + G = 50% tổng số nuclêôtit."],
+    ["Phân tử mARN có đơn phân Timin (T)",false,"Bẫy! ARN có 4 loại A, U, G, X — KHÔNG có T (thay bằng Uraxin U)."],
+    ["Số liên kết Hiđrô của ADN là H = 2A + 3G",true,"Chuẩn! Cặp A–T có 2 liên kết Hiđrô; cặp G–X có 3 liên kết Hiđrô."],
+    ["Chiều dài phân tử ADN là L = N · 3,4 Å",false,"Bẫy kinh điển! Quên chia 2! ADN có 2 mạch nên L = (N : 2) · 3,4 Å."],
+    ["Trong nhân đôi ADN, mạch mới tổng hợp theo nguyên tắc bán bảo toàn",true,"Chuẩn! Mỗi ADN con gồm 1 mạch cũ của mẹ và 1 mạch mới tổng hợp."],
+    ["Mạch mARN được tổng hợp từ cả hai mạch của gen cùng lúc",false,"Bẫy! Phiên mã chỉ dùng 1 mạch khuôn (mạch gốc 3'→5') của gen."],
+    ["Mất 1 cặp nuclêôtit thường gây hậu quả nghiêm trọng hơn thay thế 1 cặp",true,"Chuẩn! Mất 1 cặp làm dịch khung đọc mã di truyền từ vị trí đột biến trở về sau."],
+    ["Thay thế 1 cặp A–T bằng G–X làm số liên kết Hiđrô tăng thêm 1",true,"Chuẩn! A–T (2 lk H) → G–X (3 lk H) ⇒ tăng 1 liên kết Hiđrô."],
+    ["Mọi đột biến gen đều có hại cho sinh vật",false,"Bẫy! Đa số có hại nhưng có đột biến trung tính hoặc có lợi (nguyên liệu tiến hóa)."],
+    ["Một bộ ba mã hóa trên mARN (codon) gồm 3 nuclêôtit kế tiếp",true,"Chuẩn! Mã di truyền là mã bộ ba, đọc liên tục không gối lên nhau."]
+  ]},
+  {n:"Bộ 4 · Nguyên phân, Giảm phân & NST",c:[
+    ["Từ 1 tế bào (2n) nguyên phân k lần tạo ra 2ᵏ tế bào con (2n)",true,"Chuẩn! Mỗi tế bào con đều giữ nguyên bộ NST 2n giống mẹ."],
+    ["Ở kì giữa nguyên phân, NST đóng xoắn cực đại và xếp thành 2 hàng",false,"Bẫy! Xếp 1 hàng ở mặt phẳng xích đạo là nguyên phân; xếp 2 hàng là kì giữa giảm phân I."],
+    ["Ở kì sau nguyên phân, trong 1 tế bào có 4n NST đơn và 0 crômatit",true,"Chuẩn! 2n NST kép tách tâm động thành 4n NST đơn phân li về 2 cực."],
+    ["Giảm phân tạo ra các tế bào con có bộ NST giống hệt tế bào mẹ (2n)",false,"Bẫy! Giảm phân tạo giao tử có bộ NST giảm đi một nửa (n)."],
+    ["Từ 1 tế bào sinh tinh giảm phân tạo ra 4 tinh trùng (n)",true,"Chuẩn! Còn 1 tế bào sinh trứng chỉ tạo 1 trứng (n) và 3 thể cực."],
+    ["Số NST đơn môi trường cung cấp cho 1 tế bào nguyên phân k lần là 2n·2ᵏ",false,"Bẫy! Phải trừ đi 2n ban đầu: đúng là 2n · (2ᵏ − 1)."],
+    ["Quá trình thụ tinh khôi phục lại bộ NST lưỡng bội 2n ở hợp tử",true,"Chuẩn! Giao tử đực (n) kết hợp giao tử cái (n) → hợp tử (2n)."],
+    ["Ở kì giữa nguyên phân, số crômatit trong 1 tế bào là 4n",true,"Chuẩn! Có 2n NST kép, mỗi NST kép gồm 2 crômatit ⇒ 4n crômatit."],
+    ["Nhân đôi NST diễn ra ở kì đầu của quá trình phân bào",false,"Bẫy! NST nhân đôi ở pha S của kì trung gian (trước kì đầu)."],
+    ["Thể ba nhiễm (2n + 1) như hội chứng Down có 47 NST ở người",true,"Chuẩn! Người bình thường 2n = 46; hội chứng Down có 3 NST số 21 → 47 NST."]
+  ]},
+  {n:"Bộ 5 · Quy luật Mendel & Di truyền học Người",c:[
+    ["Phép lai Aa × Aa (trội hoàn toàn) cho tỉ lệ kiểu hình 3 trội : 1 lặn",true,"Chuẩn! Tỉ lệ kiểu gen là 1 AA : 2 Aa : 1 aa → 3 trội : 1 lặn."],
+    ["Phép lai phân tích là lai cá thể trội với cá thể dị hợp (Aa)",false,"Bẫy! Lai phân tích phải lai với cá thể mang tính trạng LẶN (aa) để kiểm tra kiểu gen."],
+    ["Phép lai AaBb × AaBb (phân li độc lập, trội hoàn toàn) cho tỉ lệ KH 9:3:3:1",true,"Chuẩn! Tích (3:1) × (3:1) = 9 : 3 : 3 : 1 với 9 loại kiểu gen."],
+    ["Cặp NST giới tính ở người nữ là XY, ở người nam là XX",false,"Bẫy! Ngược rồi: Nữ là XX, Nam là XY."],
+    ["Tỉ lệ con trai : con gái ở người xấp xỉ 1 : 1 do bố tạo 2 loại tinh trùng X và Y ngang nhau",true,"Chuẩn! Mẹ chỉ tạo 1 loại trứng X; bố tạo 50% X và 50% Y."],
+    ["Cơ thể có kiểu gen AaBb giảm phân bình thường tạo tối đa 4 loại giao tử",true,"Chuẩn! Gồm AB, Ab, aB, ab với tỉ lệ bằng nhau 1/4."],
+    ["Phép lai AaBb × aabb cho tỉ lệ kiểu hình 3 : 1",false,"Bẫy! Lai phân tích 2 cặp dị hợp cho tỉ lệ 1 : 1 : 1 : 1."],
+    ["Bố mẹ bình thường sinh con bị bệnh di truyền → bệnh do gen lặn quy định",true,"Chuẩn quy tắc giải phả hệ! Bố mẹ đều dị hợp Aa × Aa sinh con aa."],
+    ["Biến dị tổ hợp là nguyên nhân làm con sinh ra giống hệt bố mẹ",false,"Bẫy! Biến dị tổ hợp tạo các kiểu hình mới khác bố mẹ, làm phong phú đa dạng sinh học."],
+    ["Đột biến ở tế bào sinh dưỡng (xôma) không di truyền qua sinh sản hữu tính",true,"Chuẩn! Chỉ đột biến giao tử mới di truyền qua thụ tinh."]
+  ]}
+];
+
+/* ===== 3. FIVE SPECIALIZED TOPICS (CD01–CD05) WITH COMPETENCY CODES ===== */
+const TOPICS=[
+  {
+    id:1,code:"CĐ01",s:"Chuyên đề 1",t:"Môi trường & Nhân tố sinh thái",
+    meta:"Sinh thái học cá thể · 1,0–2,5đ đề Chuyên/HSG",
+    pos:"Phần 1 – Sinh thái (đề chuyên Sinh: 1,0/10đ; đề HSG lớp 9: 2,5/20đ). Trọng tâm: phân biệt nhân tố vô sinh/hữu sinh, đọc đồ thị giới hạn sinh thái, chọn loài nuôi trồng và dự đoán vùng phân bố.",
+    yccd:[
+      ["Nêu khái niệm môi trường sống & phân biệt 4 môi trường chủ yếu (cạn, nước, đất, sinh vật).","Biết – NT1; Hiểu – NT3"],
+      ["Phân biệt nhân tố vô sinh, hữu sinh (gồm con người) & quy luật tác động tổng hợp.","Hiểu – NT3, NT4, NT5; VD – VD1"],
+      ["Phân tích giới hạn sinh thái (điểm gây chết, khoảng thuận lợi, chống chịu) & ứng dụng nuôi trồng.","Hiểu – NT6; VD – NT7; VDC – TH2"]
+    ],
+    ls:[
+      ["1. Môi trường sống & 4 nhóm nhân tố sinh thái","môi trường sống cạn nước đất sinh vật vô sinh hữu sinh con người","• <strong>4 môi trường sống:</strong> Trên cạn, dưới nước (ngọt/mặn/lợ), trong đất, và <em>sinh vật</em> (cơ thể vật chủ).<br>• <strong>Nhân tố vô sinh:</strong> Ánh sáng, nhiệt độ, nước, độ ẩm, độ mặn, pH đất.<br>• <strong>Nhân tố hữu sinh:</strong> Các sinh vật khác và <strong>con người</strong> (nhân tố hữu sinh đặc biệt)."],
+      ["2. Giới hạn sinh thái & Vùng phân bố","giới hạn sinh thái cá rô phi 5,6 42 điểm gây chết thuận lợi chống chịu cực thuận","• <strong>Giới hạn sinh thái</strong> là khoảng giá trị xác định của 1 nhân tố mà sinh vật có thể tồn tại và phát triển ổn định.<br>• Gồm: <em>Giới hạn dưới (điểm gây chết dưới) → Khoảng chống chịu → Khoảng thuận lợi (chứa điểm cực thuận) → Khoảng chống chịu → Giới hạn trên</em>.<br>• Ví dụ chuẩn SGK KHTN 8 (KNTT): <strong>Cá rô phi Việt Nam: 5,6°C – 42°C</strong> (thuận lợi 20°C – 35°C; cực thuận ~30°C)."],
+      ["3. Hằng nhiệt – Biến nhiệt & Quy luật nhân tố giới hạn","hằng nhiệt biến nhiệt ánh sáng ưa sáng ưa bóng nhân tố giới hạn","• <strong>Động vật hằng nhiệt</strong> (chim, thú) giữ thân nhiệt ổn định nên phân bố rộng hơn <strong>động vật biến nhiệt</strong> (cá, lưỡng cư, bò sát).<br>• <strong>Quy luật nhân tố giới hạn (Liebig):</strong> Nhân tố nào nằm gần giới hạn chịu đựng nhất sẽ khống chế tốc độ sinh trưởng của sinh vật."]
+    ],
+    tr:["Nhầm con người thuộc nhân tố vô sinh (con người là nhân tố HỮU SINH).","Nhầm khoảng chống chịu với khoảng thuận lợi (ở khoảng chống chịu, sinh vật bị ức chế sinh lí, chậm lớn).","Quên quy đổi giới hạn sinh thái hẹp → vùng phân bố hẹp, dễ bị ảnh hưởng bởi biến đổi khí hậu."],
+    pr:[
+      {lv:"Hiểu",code:"NT3",q:"Cá rô phi Việt Nam có giới hạn nhiệt độ từ 5,6°C đến 42°C, khoảng thuận lợi 20°C – 35°C. Khi nhiệt độ nước ao xuống 12°C, cá rô phi sẽ:",opts:["Sống trong khoảng chống chịu, sinh trưởng bị ức chế mạnh","Chết ngay lập tức vì dưới giới hạn dưới","Sinh trưởng và sinh sản mạnh nhất","Chuyển sang trạng thái hằng nhiệt"],ans:0,hint:"So sánh 12°C với mốc 5,6°C và 20°C.",exp:"12°C nằm giữa 5,6°C (giới hạn dưới) và 20°C (đầu khoảng thuận lợi) ⇒ thuộc khoảng chống chịu, cá vẫn sống nhưng ăn kém, chậm lớn."},
+      {lv:"VD",code:"NT6 · VD1",q:"Tại sao mùa đông miền Bắc (có đợt rét đậm 8°C – 10°C), nông dân nuôi cá rô phi thường phải đào hố sâu dưới đáy ao và che bạt mặt ao?",opts:["Tránh nhiệt độ nước tụt xuống dưới 5,6°C gây chết hàng loạt","Để giảm lượng ánh sáng mặt trời cho cá ưa bóng","Để tăng độ mặn của nước ao","Để làm cá biến đổi thành loài hằng nhiệt"],ans:0,hint:"Nhớ điểm gây chết dưới của cá rô phi là 5,6°C.",exp:"Che bạt và tạo hố sâu giúp giữ nhiệt tầng đáy trên ngưỡng gây chết 5,6°C, hạn chế thiệt hại do rét đậm."},
+      {lv:"VDC",code:"NT4 · NT7",q:"Loài A có giới hạn nhiệt 10°C – 38°C; loài B có giới hạn nhiệt 2°C – 44°C. Nhận định nào sau đây ĐÚNG khi dự đoán vùng phân bố?",opts:["Loài B có khả năng phân bố địa lí rộng hơn loài A về mặt nhiệt độ","Loài A chắc chắn có số lượng cá thể lớn hơn loài B","Cả hai loài đều không thể sống chung ở vùng nhiệt độ 25°C","Loài B là sinh vật hẹp nhiệt hơn loài A"],ans:0,hint:"So sánh bề rộng giới hạn: A rộng 28°C, B rộng 42°C.",exp:"Loài B có biên độ nhiệt rộng hơn (42°C > 28°C) nên thích nghi rộng hơn (rộng nhiệt) và có vùng phân bố tiềm năng rộng hơn."}
+    ]
+  },
+  {
+    id:2,code:"CĐ02",s:"Chuyên đề 2",t:"Quần xã, Hệ sinh thái & Lưới thức ăn",
+    meta:"Lưới thức ăn ruộng lúa · Tháp năng lượng 10%",
+    pos:"Phần 1 – Sinh thái (thường xuất hiện câu hỏi phân tích lưới thức ăn ruộng lúa, tính hiệu suất sinh thái 10% và dự đoán cân bằng sinh học khi một loài biến động).",
+    yccd:[
+      ["Phân biệt các mối quan hệ hỗ trợ (cộng sinh, hội sinh) và đối kháng (cạnh tranh, kí sinh, ăn thịt).","Hiểu – NT3, NT5"],
+      ["Xây dựng, đếm số chuỗi thức ăn và xác định bậc dinh dưỡng trong lưới thức ăn thực tế.","VD – NT4, VD1"],
+      ["Vận dụng quy tắc hiệu suất sinh thái ~10% tính năng lượng các bậc và giải thích cân bằng sinh học.","VDC – NT6, TH2"]
+    ],
+    ls:[
+      ["1. Các mối quan hệ khác loài trong quần xã","cộng sinh hội sinh cạnh tranh kí sinh ăn thịt ức chế cảm nhiễm","• <strong>Hỗ trợ:</strong> Cộng sinh (+/+: vi khuẩn nốt sần &amp; cây họ Đậu), Hội sinh (+/0: phong lan bám thân gỗ).<br>• <strong>Đối kháng:</strong> Cạnh tranh (−/−: lúa &amp; cỏ dại), Kí sinh (+/−: giun sán &amp; người), Sinh vật này ăn sinh vật khác (+/−: rắn &amp; chuột)."],
+      ["2. Chuỗi thức ăn & Lưới thức ăn hệ sinh thái","chuỗi thức ăn lưới thức ăn sản xuất tiêu thụ phân giải ruộng lúa","• Mỗi chuỗi thức ăn mở đầu bằng <strong>Sinh vật sản xuất</strong> (thực vật/tảo) → <strong>SV tiêu thụ bậc 1, 2, 3...</strong>.<br>• <strong>SV phân giải</strong> (vi khuẩn hoại sinh, nấm) khép kín vòng tuần hoàn vật chất."],
+      ["3. Tháp năng lượng & Hiệu suất sinh thái ~10%","tháp năng lượng hiệu suất sinh thái 10% thất thoát hô hấp","• Khi truyền từ bậc dinh dưỡng thấp lên bậc liền kề, chỉ khoảng <strong>10%</strong> năng lượng được tích lũy; ~90% mất đi qua hô hấp, tỏa nhiệt và phần không sử dụng.<br>• Vì vậy chuỗi thức ăn trên cạn hiếm khi vượt quá 5–6 mắt xích."]
+    ],
+    tr:["Quên mở đầu chuỗi thức ăn bằng sinh vật sản xuất (lúa/cỏ).","Nhầm 90% năng lượng được truyền lên bậc trên (đúng là chỉ ~10% truyền lên, ~90% thất thoát).","Đếm thiếu chuỗi thức ăn trong lưới có nhánh rẽ."],
+    pr:[
+      {lv:"Hiểu",code:"NT3 · NT5",q:"Mối quan hệ giữa cây tầm gửi bám trên cành cây gỗ lấy nước và muối khoáng của cây gỗ là:",opts:["Nửa kí sinh (đối kháng)","Cộng sinh (hỗ trợ)","Hội sinh (hỗ trợ)","Cạnh tranh khác loài"],ans:0,hint:"Tầm gửi lấy dinh dưỡng làm hại cây chủ nhưng tự quang hợp được.",exp:"Tầm gửi hút nước và khoáng gây hại cho cây gỗ ⇒ quan hệ nửa kí sinh (nhóm đối kháng)."},
+      {lv:"VD",code:"NT4 · VD1",q:"Trong chuỗi thức ăn: Lúa → Sâu → Ếch → Rắn → Diều hâu. Nếu năng lượng ở Lúa là 100 000 kcal và hiệu suất mỗi bậc là 10%, năng lượng ở Rắn là:",opts:["100 kcal","1 000 kcal","10 kcal","10 000 kcal"],ans:0,hint:"Tính qua 3 lần truyền: Lúa → Sâu (10 000) → Ếch (1 000) → Rắn.",exp:"Sâu: 10 000 kcal → Ếch: 1 000 kcal → Rắn: 100 kcal (giảm 10³ lần)."},
+      {lv:"VDC",code:"NT6 · TH2",q:"Trên cánh đồng lúa, nếu người dân săn bắt cạn kiệt ếch và rắn, hệ quả sinh thái trực tiếp nào xảy ra mạnh nhất?",opts:["Sâu hại và chuột bùng phát mạnh làm giảm năng suất lúa","Sản lượng lúa tăng vọt do không còn ếch và rắn phá lúa","Diều hâu tăng số lượng nhanh do thiếu đối thủ","Hệ sinh thái trở nên ổn định hơn"],ans:0,hint:"Ếch ăn sâu, rắn ăn chuột và ếch.",exp:"Mất các loài thiên địch (ếch, rắn), sâu ăn lá và chuột mất vật khống chế nên tăng vọt, phá hoại mùa màng."}
+    ]
+  },
+  {
+    id:3,code:"CĐ03",s:"Chuyên đề 3",t:"ADN, ARN, Prôtêin & Đột biến gen",
+    meta:"Di truyền học phân tử · 2,5–3,0đ đề Chuyên/HSG",
+    pos:"Phần trọng tâm nhất của bài toán định lượng thi Chuyên Sinh: tính số nuclêôtit (N, A, T, G, X), chiều dài L (Å), liên kết Hiđrô (H), phiên mã mARN và bài toán đột biến điểm.",
+    yccd:[
+      ["Vận dụng nguyên tắc bổ sung (A=T, G=X) tính N, chiều dài L, khối lượng M và liên kết Hiđrô H.","Hiểu – NT3; VD – NT4"],
+      ["Mô tả cơ chế nhân đôi ADN (bán bảo toàn), phiên mã mARN (A–U, T–A, G–X, X–G) và dịch mã.","Hiểu – NT2, NT6"],
+      ["Phân tích sự thay đổi chiều dài L và số liên kết Hiđrô H trong các dạng đột biến điểm.","VDC – NT4, NT7"]
+    ],
+    ls:[
+      ["1. Bộ công thức vàng phân tử ADN (mạch kép)","ADN công thức N chiều dài L 3.4 liên kết hidro H 2A 3G","• Tổng số nu: <strong>N = 2A + 2G</strong> ⇒ <strong>A + G = N/2 = 50% N</strong> (luôn có A = T, G = X).<br>• Chiều dài gen: <strong>L = (N / 2) · 3,4 Å</strong> (1 µm = 10⁴ Å). Số chu kì xoắn: <strong>C = N / 20</strong>.<br>• Số liên kết Hiđrô: <strong>H = 2A + 3G</strong>. Khối lượng phân tử: <strong>M = N · 300 đvC</strong>."],
+      ["2. Nhân đôi ADN & Phiên mã mARN","nhân đôi bán bảo toàn phiên mã mARN A U T A G X","• <strong>Nhân đôi k lần:</strong> Tạo <strong>2ᵏ</strong> ADN con; số nu môi trường cung cấp = <strong>N · (2ᵏ − 1)</strong>.<br>• <strong>Phiên mã (từ 1 mạch gốc 3'→5'):</strong> A_gốc → U_mARN; T_gốc → A_mARN; G_gốc → X_mARN; X_gốc → G_mARN.<br>• Số ribônuclêôtit của mARN: <strong>rN = N / 2</strong>; số bộ ba (codon) = <strong>rN / 3</strong>."],
+      ["3. Đột biến điểm (liên quan 1 cặp nuclêôtit)","đột biến gen thay thế mất thêm cặp nuclêôtit liên kết hidro dịch khung","• <strong>Thay thế 1 cặp:</strong> L không đổi; thay A–T ↔ G–X làm H tăng hoặc giảm 1.<br>• <strong>Mất 1 cặp:</strong> L giảm 3,4 Å; H giảm 2 (mất A–T) hoặc giảm 3 (mất G–X), gây <em>dịch khung đọc</em>.<br>• <strong>Thêm 1 cặp:</strong> L tăng 3,4 Å; H tăng 2 hoặc 3, gây <em>dịch khung đọc</em>."]
+    ],
+    tr:["Quên chia 2 khi tính chiều dài ADN (viết nhầm L = N · 3,4 Å).","Nhầm ADN có U hoặc mARN có T.","Quên trừ 1 khi tính số nu tự do môi trường cung cấp: phải là N·(2ᵏ − 1)."],
+    pr:[
+      {lv:"Hiểu",code:"NT3 · NT4",q:"Một gen dài 5100 Å có A = 600 nuclêôtit. Tổng số nuclêôtit (N) và số liên kết Hiđrô (H) của gen là:",opts:["N = 3000; H = 3900","N = 1500; H = 2100","N = 3000; H = 3600","N = 3000; H = 4200"],ans:0,hint:"N = (2 · L) / 3,4; G = N/2 − A; H = 2A + 3G.",exp:"N = 2·5100/3,4 = 3000 ⇒ A = T = 600; G = X = 1500 − 600 = 900 ⇒ H = 2·600 + 3·900 = 3900."},
+      {lv:"VD",code:"NT4 · NT6",q:"Một đoạn mạch gốc ADN có trình tự 3'–TAC GGA CTT–5'. Trình tự mạch mARN tương ứng là:",opts:["5'–AUG XXU GAA–3'","5'–ATG XXT GAA–3'","3'–AUG XXU GAA–5'","5'–UAG XXU GAA–3'"],ans:0,hint:"Bổ sung A→U, T→A, G→X, X→G theo chiều 5'→3'.",exp:"3'–TAC GGA CTT–5' phiên mã thành 5'–AUG XXU GAA–3'."},
+      {lv:"VDC",code:"NT4 · NT7",q:"Một gen sau đột biến điểm có chiều dài không đổi nhưng số liên kết Hiđrô giảm đi 1. Đây là dạng đột biến nào?",opts:["Thay thế 1 cặp G–X bằng 1 cặp A–T","Thay thế 1 cặp A–T bằng 1 cặp G–X","Mất 1 cặp A–T","Thêm 1 cặp G–X"],ans:0,hint:"Chiều dài không đổi ⇒ thay thế; H giảm 1 ⇒ từ 3 lk H xuống 2 lk H.",exp:"Thay 1 cặp G–X (3 lk H) bằng 1 cặp A–T (2 lk H) giữ nguyên chiều dài L và giảm H đi 1."}
+    ]
+  },
+  {
+    id:4,code:"CĐ04",s:"Chuyên đề 4",t:"Nguyên phân, Giảm phân & Thụ tinh",
+    meta:"Phân bào & Nhiễm sắc thể · 2,0đ đề Chuyên/HSG",
+    pos:"Thường kết hợp bài toán đếm số NST đơn/kép, crômatit, tâm động qua các kì và tính tổng số tế bào con, số giao tử, số NST đơn môi trường cung cấp.",
+    yccd:[
+      ["Xác định đúng số NST đơn, NST kép, crômatit, tâm động ở từng kì của Nguyên phân & Giảm phân.","Hiểu – NT3, NT5"],
+      ["Tính số tế bào con (a·2ᵏ), số NST đơn môi trường cung cấp a·2n·(2ᵏ−1) và số giao tử tạo thành.","VD – NT4"],
+      ["Giải thích ý nghĩa của nguyên phân, giảm phân và thụ tinh trong duy trì ổn định bộ NST 2n.","VDC – NT6"]
+    ],
+    ls:[
+      ["1. Bảng trạng thái NST trong Nguyên phân (1 tế bào 2n)","nguyên phân kì đầu kì giữa kì sau kì cuối crômatit tâm động","• <strong>Kì đầu &amp; Kì giữa:</strong> 2n NST kép · <strong>4n crômatit</strong> · 2n tâm động (kì giữa xếp <strong>1 hàng</strong>).<br>• <strong>Kì sau:</strong> <strong>4n NST đơn</strong> · <strong>0 crômatit</strong> · 4n tâm động.<br>• <strong>Kì cuối (mỗi TB con):</strong> 2n NST đơn · 0 crômatit."],
+      ["2. Giảm phân I & Giảm phân II","giảm phân I II tinh trùng trứng thể cực 2 hàng 1 hàng","• <strong>Giảm phân I:</strong> Kì giữa I xếp <strong>2 hàng</strong> (2n kép, 4n crômatit); kết thúc tạo 2 TB con mang <strong>n NST kép</strong>.<br>• <strong>Giảm phân II:</strong> Kì sau II có <strong>2n NST đơn</strong>; kết thúc tạo 4 TB con mang <strong>n NST đơn</strong>.<br>• 1 TB sinh tinh → <strong>4 tinh trùng</strong>; 1 TB sinh trứng → <strong>1 trứng + 3 thể cực</strong>."],
+      ["3. Công thức bài toán phân bào","công thức 2^k môi trường cung cấp thụ tinh hiệu suất","• <strong>a</strong> tế bào (2n) nguyên phân <strong>k</strong> lần tạo: <strong>a · 2ᵏ</strong> tế bào con.<br>• Tổng NST đơn môi trường cung cấp cho nguyên phân: <strong>a · 2n · (2ᵏ − 1)</strong>.<br>• <strong>b</strong> tế bào (2n) giảm phân cần môi trường cung cấp: <strong>b · 2n</strong> NST đơn."]
+    ],
+    tr:["Nhầm kì giữa nguyên phân (1 hàng) với kì giữa giảm phân I (2 hàng).","Đếm nhầm số crômatit ở kì sau nguyên phân (khi đã tách thành NST đơn thì số crômatit = 0).","Nhầm 1 tế bào sinh trứng tạo 4 trứng (đúng là chỉ 1 trứng và 3 thể cực tiêu biến)."],
+    pr:[
+      {lv:"Hiểu",code:"NT3 · NT5",q:"Ở loài có bộ NST 2n = 24, một tế bào đang ở kì sau của nguyên phân có số NST đơn và số crômatit là:",opts:["48 NST đơn và 0 crômatit","24 NST đơn và 48 crômatit","48 NST kép và 96 crômatit","24 NST kép và 0 crômatit"],ans:0,hint:"Kì sau nguyên phân: 2n NST kép tách thành 4n NST đơn.",exp:"4n = 48 NST đơn; vì mỗi NST là đơn nên có 0 crômatit."},
+      {lv:"VD",code:"NT4",q:"Có 3 tế bào sinh dưỡng của loài ruồi giấm (2n = 8) cùng nguyên phân liên tiếp 4 lần. Số tế bào con tạo thành và số NST đơn môi trường cung cấp là:",opts:["48 tế bào con; 360 NST đơn","48 tế bào con; 384 NST đơn","12 tế bào con; 360 NST đơn","48 tế bào con; 120 NST đơn"],ans:0,hint:"Số TB con = a·2ᵏ; NST MTCC = a·2n·(2ᵏ − 1).",exp:"TB con = 3·2⁴ = 48; NST cung cấp = 3·8·(16 − 1) = 360 NST đơn."},
+      {lv:"VDC",code:"NT4 · NT6",q:"5 tế bào sinh trứng của loài (2n = 14) giảm phân bình thường, tất cả trứng đều thụ tinh tạo hợp tử. Số hợp tử tạo ra và tổng số NST trong các hợp tử là:",opts:["5 hợp tử; 70 NST","20 hợp tử; 280 NST","5 hợp tử; 35 NST","10 hợp tử; 140 NST"],ans:0,hint:"Mỗi TB sinh trứng chỉ tạo 1 trứng (n) → 1 hợp tử (2n).",exp:"5 TB sinh trứng → 5 trứng → 5 hợp tử (2n = 14) ⇒ tổng 5 · 14 = 70 NST."}
+    ]
+  },
+  {
+    id:5,code:"CĐ05",s:"Chuyên đề 5",t:"Quy luật Mendel & Di truyền học Người",
+    meta:"Phép lai 1–2 cặp tính trạng & Phả hệ · 2,5đ",
+    pos:"Trọng tâm xác định kiểu gen bố mẹ từ tỉ lệ kiểu hình F₁/F₂ (3:1, 1:1, 9:3:3:1, 3:3:1:1, 1:1:1:1), giải bài tập phả hệ và cơ chế xác định giới tính XX/XY ở người.",
+    yccd:[
+      ["Viết sơ đồ lai & biện luận quy luật phân li (3:1, 1:1) và phân li độc lập (9:3:3:1).","Hiểu – NT3; VD – NT4"],
+      ["Vận dụng phép lai phân tích để kiểm tra kiểu gen thuần chủng hay dị hợp.","VD – TH3, VD1"],
+      ["Giải thích cơ chế xác định giới tính XX/XY và biện luận sơ đồ phả hệ bệnh di truyền lặn/trội.","VDC – NT6, NT7"]
+    ],
+    ls:[
+      ["1. Bảng nhận dạng nhanh phép lai 1 cặp tính trạng (trội hoàn toàn)","Mendel phân li 3:1 1:1 lai phân tích AA Aa aa","• <strong>3 trội : 1 lặn</strong> ⇒ P: <strong>Aa × Aa</strong> (KG: 1 AA : 2 Aa : 1 aa).<br>• <strong>1 trội : 1 lặn</strong> ⇒ P: <strong>Aa × aa</strong> (lai phân tích thể dị hợp).<br>• <strong>100% trội</strong> ⇒ P: AA × AA, AA × Aa hoặc AA × aa."],
+      ["2. Quy luật phân li độc lập (2 cặp tính trạng)","phân li độc lập 9:3:3:1 3:3:1:1 1:1:1:1 tích tỉ lệ","• Tách riêng từng cặp tính trạng rồi nhân tỉ lệ (nguyên tắc xác suất độc lập):<br>&nbsp;&nbsp;– <strong>(3:1) × (3:1) = 9 : 3 : 3 : 1</strong> ⇒ AaBb × AaBb (9 KG, 4 KH).<br>&nbsp;&nbsp;– <strong>(3:1) × (1:1) = 3 : 3 : 1 : 1</strong> ⇒ AaBb × Aabb hoặc AaBb × aaBb.<br>&nbsp;&nbsp;– <strong>(1:1) × (1:1) = 1 : 1 : 1 : 1</strong> ⇒ AaBb × aabb (hoặc Aabb × aaBb)."],
+      ["3. Di truyền giới tính & Quy tắc giải phả hệ người","phả hệ di truyền người XX XY trội lặn bệnh bạch tạng","• Ở người: <strong>Nữ XX</strong> (1 loại trứng X), <strong>Nam XY</strong> (2 loại tinh trùng X, Y tỉ lệ 1:1) ⇒ sinh trai : gái ≈ 1 : 1.<br>• <strong>Mẹo giải phả hệ:</strong> Bố mẹ bình thường sinh con bị bệnh → bệnh do <strong>gen lặn</strong>; Bố mẹ đều bị bệnh sinh con bình thường → bệnh do <strong>gen trội</strong>."]
+    ],
+    tr:["Nhầm số loại kiểu gen của AaBb × AaBb là 4 (4 là số kiểu hình; số kiểu gen là 3×3 = 9).","Quên nhân xác suất khi tính tỉ lệ kiểu hình lai 2 cặp.","Kết luận ngược trội/lặn trong bài tập phả hệ."],
+    pr:[
+      {lv:"Hiểu",code:"NT3 · NT4",q:"Ở đậu Hà Lan, A (hạt vàng) trội hoàn toàn so với a (hạt xanh), B (trơn) trội hoàn toàn so với b (nhăn). Phép lai AaBb × aabb cho tỉ lệ kiểu hình ở F₁ là:",opts:["1 vàng trơn : 1 vàng nhăn : 1 xanh trơn : 1 xanh nhăn","9 vàng trơn : 3 vàng nhăn : 3 xanh trơn : 1 xanh nhăn","3 vàng trơn : 1 xanh nhăn","3 vàng trơn : 3 vàng nhăn : 1 xanh trơn : 1 xanh nhăn"],ans:0,hint:"Tách: (Aa × aa) → 1:1; (Bb × bb) → 1:1.",exp:"(1 vàng : 1 xanh) × (1 trơn : 1 nhăn) = 1 : 1 : 1 : 1."},
+      {lv:"VD",code:"NT4",q:"Phép lai P: AaBb × Aabb (trội hoàn toàn, phân li độc lập). Tỉ lệ kiểu hình mang 2 tính trạng trội (A_B_) ở đời con F₁ là:",opts:["3/8 (37,5%)","9/16 (56,25%)","1/4 (25%)","3/4 (75%)"],ans:0,hint:"P(A_) = 3/4 (từ Aa × Aa); P(B_) = 1/2 (từ Bb × bb).",exp:"P(A_B_) = (3/4) · (1/2) = 3/8 = 37,5%."},
+      {lv:"VDC",code:"NT6 · NT7",q:"Trong một gia đình, bố và mẹ đều bình thường nhưng sinh con đầu lòng bị bệnh bạch tạng (gen nằm trên NST thường). Xác suất để họ sinh đứa con thứ hai là con gái bình thường là:",opts:["3/8 (37,5%)","3/4 (75%)","1/4 (25%)","1/8 (12,5%)"],ans:0,hint:"Bố mẹ đều dị hợp Aa × Aa → P(bình thường) = 3/4; P(con gái) = 1/2.",exp:"P(bình thường) = 3/4; P(gái) = 1/2 ⇒ P(gái bình thường) = (3/4)·(1/2) = 3/8."}
+    ]
+  }
+];
+
+/* ===== 4. FIVE INTERACTIVE BIOLOGY SVG LABS ===== */
+function mountBioLab(id,el){
+  if(id===1){
+    /* LAB 1: ECOLOGICAL TOLERANCE CURVE */
+    const SP={
+      rophi:{n:"Cá rô phi Việt Nam (SGK)",min:5.6,opt1:20,peak:30,opt2:35,max:42},
+      chep:{n:"Cá chép Việt Nam",min:2,opt1:18,peak:28,opt2:32,max:44},
+      lanh:{n:"Cá hồi nước lạnh",min:0,opt1:8,peak:14,opt2:18,max:25}
+    };
+    el.innerHTML=`<h3 class="stitle">🧪 Phòng thí nghiệm 1: Đường cong Giới hạn sinh thái về Nhiệt độ</h3>
+      <div class="lctrl">
+        <label>Loài:<select id="lsp" class="btn bs"><option value="rophi">Cá rô phi VN (5,6°C – 42°C)</option><option value="chep">Cá chép VN (2°C – 44°C)</option><option value="lanh">Cá hồi nước lạnh (0°C – 25°C)</option></select></label>
+        <label>Nhiệt độ môi trường T = <strong id="ltv">30°C</strong><input type="range" id="lt" min="0" max="50" step="0.5" value="30"></label>
+      </div><div id="lo"></div>`;
+    const draw=()=>{
+      const sp=SP[$("#lsp",el).value]||SP.rophi,rawT=$("#lt",el).value,T=rawT===""?30:+rawT;
+      $("#ltv",el).textContent=T.toFixed(1).replace(".0","")+"°C";
+      const toX=t=>32+t*6.8;
+      const xMin=toX(sp.min),xO1=toX(sp.opt1),xPk=toX(sp.peak),xO2=toX(sp.opt2),xMax=toX(sp.max),xT=toX(T);
+      let status="",col="var(--ok)";
+      if(T<sp.min||T>sp.max){status="☠️ NGOÀI GIỚI HẠN SINH THÁI → Sinh vật CHẾT!";col="var(--dg)";}
+      else if(T>=sp.opt1&&T<=sp.opt2){status="✅ KHOẢNG THUẬN LỢI → Sinh trưởng & sinh sản tốt nhất!";col="var(--ok)";}
+      else{status="⚠️ KHOẢNG CHỐNG CHỊU → Sinh vật vẫn sống nhưng bị ức chế sinh lí!";col="var(--ac)";}
+      const curve=`M ${xMin} 145 Q ${(xMin+xO1)/2} 136 ${xO1} 76 Q ${xPk} 18 ${xO2} 76 Q ${(xO2+xMax)/2} 136 ${xMax} 145`;
+      let ticks="";for(let t=0;t<=50;t+=10){const x=toX(t);ticks+=`<line x1="${x}" y1="145" x2="${x}" y2="152" stroke="var(--in)"/><text x="${x}" y="166" text-anchor="middle" font-size="11" fill="var(--in)">${t}°C</text>`;}
+      $("#lo",el).innerHTML=`<div style="margin-bottom:8px;font-weight:700;color:${col}">${sp.n}: ${status}</div>
+        <div class="svgw"><svg viewBox="0 0 400 185" width="400" height="185">
+          <rect x="${xO1}" y="22" width="${xO2-xO1}" height="123" fill="rgba(21,128,61,.14)"/>
+          <rect x="${xMin}" y="22" width="${xO1-xMin}" height="123" fill="rgba(217,119,6,.12)"/>
+          <rect x="${xO2}" y="22" width="${xMax-xO2}" height="123" fill="rgba(217,119,6,.12)"/>
+          <line x1="28" y1="145" x2="384" y2="145" stroke="var(--in)" stroke-width="2"/>
+          ${ticks}
+          <path d="${curve}" fill="none" stroke="var(--p)" stroke-width="3"/>
+          <line x1="${xT}" y1="20" x2="${xT}" y2="145" stroke="${col}" stroke-width="2.4" stroke-dasharray="5 3"/>
+          <circle cx="${xT}" cy="145" r="5.5" fill="${col}"/>
+          <text x="${(xO1+xO2)/2}" y="36" text-anchor="middle" font-size="10.5" font-weight="800" fill="var(--ok)">Thuận lợi (${sp.opt1}–${sp.opt2}°C)</text>
+          <text x="${xMin}" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--dg)">${sp.min}°</text>
+          <text x="${xMax}" y="138" text-anchor="middle" font-size="10" font-weight="700" fill="var(--dg)">${sp.max}°</text>
+          <text x="${xT}" y="15" text-anchor="middle" font-size="11.5" font-weight="800" fill="${col}">T = ${T}°C</text>
+        </svg></div>`;
+    };
+    $("#lsp",el).onchange=$("#lt",el).oninput=draw;draw();
+  }else if(id===2){
+    /* LAB 2: ENERGY PYRAMID & RICE FIELD FOOD WEB */
+    el.innerHTML=`<h3 class="stitle">🧪 Phòng thí nghiệm 2: Tháp Năng Lượng (10%) &amp; Cân bằng Lưới thức ăn Ruộng lúa</h3>
+      <div class="lctrl">
+        <label>Năng lượng Lúa (Bậc 1) = <strong id="le1">100 000</strong> kcal<input type="range" id="ie1" min="10000" max="500000" step="10000" value="100000"></label>
+        <label><input type="checkbox" id="ikill"> Mô phỏng: Săn bắt cạn kiệt Rắn &amp; Ếch</label>
+      </div><div id="lo"></div>`;
+    const draw=()=>{
+      const e1=+$("#ie1",el).value,kill=$("#ikill",el).checked;
+      $("#le1",el).textContent=e1.toLocaleString("vi-VN");
+      const e2=e1/10,e3=e1/100,e4=e1/1000;
+      const warn=kill
+        ?`<div class="trap" style="margin:0 0 9px">⚠️ <strong>MẤT CÂN BẰNG SINH HỌC:</strong> Khi Rắn &amp; Ếch biến mất, <strong>Sâu hại &amp; Chuột</strong> mất thiên địch → bùng phát dữ dội → <strong>Lúa giảm mạnh</strong>, Diều hâu thiếu thức ăn!</div>`
+        :`<div style="margin-bottom:8px;font-size:.91em">✅ <strong>Trạng thái cân bằng:</strong> Mỗi bậc chỉ tích lũy ~<strong>10%</strong> năng lượng từ bậc dưới (thất thoát ~90% qua hô hấp, tỏa nhiệt).</div>`;
+      $("#lo",el).innerHTML=`${warn}<div class="svgw"><svg viewBox="0 0 420 184" width="420" height="184">
+        <rect x="155" y="12" width="110" height="34" rx="6" fill="${kill?"rgba(148,163,184,.25)":"rgba(197,34,34,.2)"}" stroke="${kill?"var(--mu)":"var(--dg)"}" stroke-width="2"/>
+        <text x="210" y="33" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--in)">Bậc 4 · Rắn/Diều hâu: ${e4.toLocaleString("vi-VN")} kcal</text>
+        <rect x="115" y="54" width="190" height="34" rx="6" fill="${kill?"rgba(148,163,184,.25)":"rgba(194,109,10,.2)"}" stroke="${kill?"var(--mu)":"var(--ac)"}" stroke-width="2"/>
+        <text x="210" y="75" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--in)">Bậc 3 · Ếch / Chim sâu: ${e3.toLocaleString("vi-VN")} kcal${kill?" (Cạn kiệt!)":""}</text>
+        <rect x="70" y="96" width="280" height="34" rx="6" fill="${kill?"rgba(197,34,34,.25)":"rgba(27,94,63,.18)"}" stroke="${kill?"var(--dg)":"var(--p)"}" stroke-width="2"/>
+        <text x="210" y="117" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--in)">Bậc 2 · Sâu, Châu chấu, Chuột: ${e2.toLocaleString("vi-VN")} kcal${kill?" (Bùng phát ↑↑)":""}</text>
+        <rect x="24" y="138" width="372" height="34" rx="6" fill="rgba(21,128,61,.22)" stroke="var(--ok)" stroke-width="2"/>
+        <text x="210" y="159" text-anchor="middle" font-size="12" font-weight="800" fill="var(--in)">Bậc 1 · Sinh vật sản xuất (Lúa): ${e1.toLocaleString("vi-VN")} kcal${kill?" (Bị phá hại ↓↓)":""}</text>
+      </svg></div>`;
+    };
+    $("#ie1",el).oninput=$("#ikill",el).onchange=draw;draw();
+  }else if(id===3){
+    /* LAB 3: DNA REPLICATION, TRANSCRIPTION & POINT MUTATION */
+    el.innerHTML=`<h3 class="stitle">🧪 Phòng thí nghiệm 3: Nhân đôi ADN, Phiên mã mARN &amp; Đột biến điểm</h3>
+      <div class="lctrl">
+        <label>Mạch gốc 3'→5':<input id="idna" class="sin mono" style="min-width:190px;text-transform:uppercase" maxlength="18" value="TACGGACTTAGC"></label>
+        <button type="button" class="btn bs ba" id="bmut">⚡ Đột biến thay thế 1 cặp</button>
+        <button type="button" class="btn bs" id="bmutr">↻ Gốc</button>
+      </div><div id="lo"></div>`;
+    const compD={A:"T",T:"A",G:"X",X:"G",C:"G"},compR={A:"U",T:"A",G:"X",X:"G",C:"G"};
+    let orig="TACGGACTTAGC";
+    const draw=()=>{
+      let s=($("#idna",el).value||"").toUpperCase().replace(/C/g,"X").replace(/[^ATGX]/g,"");
+      if(!s)s="TAC";
+      const d2=[...s].map(c=>compD[c]).join(""),mr=[...s].map(c=>compR[c]).join("");
+      const n1=s.length,N=n1*2,L=(n1*3.4).toFixed(1);
+      const cA=([...s].filter(c=>c==="A"||c==="T").length),cG=([...s].filter(c=>c==="G"||c==="X").length);
+      const H=2*cA+3*cG;
+      const bw=Math.max(22,Math.min(34,Math.floor(370/n1)));
+      const W=Math.max(360,n1*bw+54);
+      let svg=`<svg viewBox="0 0 ${W} 142" width="${W}" height="142">`;
+      svg+=`<text x="8" y="34" font-size="11" font-weight="800" fill="var(--p)">3'</text><text x="8" y="80" font-size="11" font-weight="800" fill="var(--in)">5'</text><text x="8" y="124" font-size="11" font-weight="800" fill="var(--ac)">mARN</text>`;
+      for(let i=0;i<n1;i++){
+        const x=48+i*bw,b1=s[i],b2=d2[i],br=mr[i],isGC=b1==="G"||b1==="X";
+        svg+=`<rect x="${x}" y="18" width="${bw-4}" height="24" rx="5" fill="var(--pl)" stroke="var(--p)"/><text x="${x+(bw-4)/2}" y="35" text-anchor="middle" font-size="12" font-weight="800" fill="var(--p)">${b1}</text>`;
+        svg+=`<text x="${x+(bw-4)/2}" y="55" text-anchor="middle" font-size="10" fill="var(--mu)">${isGC?"|||":"||"}</text>`;
+        svg+=`<rect x="${x}" y="62" width="${bw-4}" height="24" rx="5" fill="var(--s2)" stroke="var(--bd2)"/><text x="${x+(bw-4)/2}" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="var(--in)">${b2}</text>`;
+        svg+=`<rect x="${x}" y="104" width="${bw-4}" height="24" rx="5" fill="var(--al)" stroke="var(--ac)"/><text x="${x+(bw-4)/2}" y="121" text-anchor="middle" font-size="12" font-weight="800" fill="var(--ad)">${br}</text>`;
+      }
+      svg+="</svg>";
+      $("#lo",el).innerHTML=`<div class="row" style="margin-bottom:8px;font-size:.89em"><span class="bg bg-p">N = ${N} nu</span><span class="bg bg-ok">A = T = ${cA}; G = X = ${cG}</span><span class="bg bg-wn">L = ${L} Å</span><span class="bg bg-er">H = 2A + 3G = ${H} lk H</span></div><div class="svgw">${svg}</div><small class="mu">Mạch bổ sung ADN: <strong class="mono">5'–${d2}–3'</strong> · Mạch mARN: <strong class="mono">5'–${mr}–3'</strong></small>`;
+    };
+    $("#idna",el).oninput=draw;
+    $("#bmut",el).onclick=()=>{
+      let s=($("#idna",el).value||orig).toUpperCase().replace(/C/g,"X").replace(/[^ATGX]/g,"")||orig;
+      const idx=Math.floor(s.length/2),ch=s[idx],rep=ch==="A"||ch==="T"?"G":"A";
+      $("#idna",el).value=s.slice(0,idx)+rep+s.slice(idx+1);draw();
+      toast(`⚡ Đã thay thế vị trí ${idx+1} (${ch} → ${rep}): Số liên kết Hiđrô thay đổi 1!`);
+    };
+    $("#bmutr",el).onclick=()=>{$("#idna",el).value=orig;draw();};
+    draw();
+  }else if(id===4){
+    /* LAB 4: MITOSIS & MEIOSIS CHROMOSOME COUNTER */
+    el.innerHTML=`<h3 class="stitle">🧪 Phòng thí nghiệm 4: Bộ đếm NST, Crômatit &amp; Tâm động qua các kì phân bào</h3>
+      <div class="lctrl">
+        <label>Bộ NST 2n =<select id="i2n" class="btn bs"><option value="4">4 (Mô phỏng)</option><option value="8" selected>8 (Ruồi giấm)</option><option value="24">24 (Cà chua / Lúa)</option><option value="46">46 (Người)</option></select></label>
+        <label>Quá trình:<select id="ipr" class="btn bs"><option value="np">Nguyên phân</option><option value="gp1">Giảm phân I</option><option value="gp2">Giảm phân II</option></select></label>
+        <label>Kì:<select id="iph" class="btn bs"><option value="0">Kì đầu</option><option value="1" selected>Kì giữa</option><option value="2">Kì sau</option><option value="3">Kì cuối (1 TB con)</option></select></label>
+      </div><div id="lo"></div>`;
+    const draw=()=>{
+      const n2=+$("#i2n",el).value,n=n2/2,pr=$("#ipr",el).value,ph=+$("#iph",el).value;
+      let st="",chr="",cr=0,cent=0,desc="";
+      if(pr==="np"){
+        if(ph===0){st="Kì đầu NP";chr=`${n2} NST kép`;cr=2*n2;cent=n2;desc="NST kép bắt đầu đóng xoắn, màng nhân tiêu biến.";}
+        else if(ph===1){st="Kì giữa NP";chr=`${n2} NST kép`;cr=2*n2;cent=n2;desc="NST kép đóng xoắn cực đại, xếp thành 1 HÀNG ở mặt phẳng xích đạo.";}
+        else if(ph===2){st="Kì sau NP";chr=`${2*n2} NST đơn`;cr=0;cent=2*n2;desc="Tách tâm động → 4n NST đơn phân li đồng đều về 2 cực tế bào (0 crômatit).";}
+        else{st="Kì cuối NP";chr=`${n2} NST đơn`;cr=0;cent=n2;desc="Tạo 2 tế bào con, mỗi tế bào có 2n NST đơn giống hệt mẹ.";}
+      }else if(pr==="gp1"){
+        if(ph===0){st="Kì đầu I";chr=`${n2} NST kép`;cr=2*n2;cent=n2;desc="Các cặp NST kép tương đồng tiếp hợp, có thể trao đổi chéo.";}
+        else if(ph===1){st="Kì giữa I";chr=`${n2} NST kép`;cr=2*n2;cent=n2;desc="NST kép tương đồng xếp thành 2 HÀNG song song ở mặt phẳng xích đạo.";}
+        else if(ph===2){st="Kì sau I";chr=`${n2} NST kép`;cr=2*n2;cent=n2;desc="Mỗi NST kép trong cặp tương đồng phân li độc lập về 1 cực (KHÔNG tách tâm động).";}
+        else{st="Kì cuối I";chr=`${n} NST kép`;cr=n2;cent=n;desc="Tạo 2 tế bào con đơn bội kép (n NST kép).";}
+      }else{
+        if(ph===0){st="Kì đầu II";chr=`${n} NST kép`;cr=n2;cent=n;desc="n NST kép co xoắn trong mỗi tế bào con.";}
+        else if(ph===1){st="Kì giữa II";chr=`${n} NST kép`;cr=n2;cent=n;desc="n NST kép xếp thành 1 HÀNG ở mặt phẳng xích đạo.";}
+        else if(ph===2){st="Kì sau II";chr=`${n2} NST đơn`;cr=0;cent=n2;desc="Tách tâm động → 2n NST đơn phân li về 2 cực (0 crômatit).";}
+        else{st="Kì cuối II";chr=`${n} NST đơn`;cr=0;cent=n;desc="Kết thúc Giảm phân tạo 4 tế bào con đơn bội (n NST đơn).";}
+      }
+      const is2Row=pr==="gp1"&&ph===1,isAfter=ph===2,isEnd=ph===3;
+      let cellSvg=`<svg viewBox="0 0 360 156" width="360" height="156">`;
+      if(isEnd){
+        cellSvg+=`<circle cx="115" cy="78" r="54" fill="var(--pl)" stroke="var(--p)" stroke-width="2.2"/><circle cx="245" cy="78" r="54" fill="var(--pl)" stroke="var(--p)" stroke-width="2.2"/><text x="115" y="75" text-anchor="middle" font-size="13" font-weight="800" fill="var(--p)">TB con 1</text><text x="115" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="var(--in)">${chr}</text><text x="245" y="75" text-anchor="middle" font-size="13" font-weight="800" fill="var(--p)">TB con 2</text><text x="245" y="95" text-anchor="middle" font-size="12" font-weight="700" fill="var(--in)">${chr}</text>`;
+      }else{
+        cellSvg+=`<ellipse cx="180" cy="78" rx="138" ry="62" fill="var(--pl)" stroke="var(--p)" stroke-width="2.2"/><circle cx="58" cy="78" r="4" fill="var(--ac)"/><circle cx="302" cy="78" r="4" fill="var(--ac)"/>`;
+        if(is2Row){
+          cellSvg+=`<line x1="168" y1="26" x2="168" y2="130" stroke="var(--dg)" stroke-dasharray="4 3"/><line x1="192" y1="26" x2="192" y2="130" stroke="var(--dg)" stroke-dasharray="4 3"/><text x="180" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--dg)">Xếp 2 hàng kép song song</text>`;
+          [46,78,110].forEach(y=>{cellSvg+=`<text x="168" y="${y+4}" text-anchor="middle" font-size="15" font-weight="900" fill="var(--p)">X</text><text x="192" y="${y+4}" text-anchor="middle" font-size="15" font-weight="900" fill="var(--ac)">X</text>`;});
+        }else if(isAfter){
+          const sym=pr==="gp1"?"X":"|";
+          [46,78,110].forEach(y=>{cellSvg+=`<text x="118" y="${y+4}" text-anchor="middle" font-size="15" font-weight="900" fill="var(--p)">${sym}</text><text x="242" y="${y+4}" text-anchor="middle" font-size="15" font-weight="900" fill="var(--ac)">${sym}</text>`;});
+          cellSvg+=`<text x="180" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--p)">Phân li về 2 cực: ${chr}</text>`;
+        }else{
+          cellSvg+=`<line x1="180" y1="24" x2="180" y2="132" stroke="var(--dg)" stroke-dasharray="4 3"/>`;
+          [44,68,92,116].forEach(y=>{cellSvg+=`<text x="180" y="${y+4}" text-anchor="middle" font-size="14" font-weight="900" fill="var(--p)">X</text>`;});
+          cellSvg+=`<text x="180" y="150" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--p)">${ph===1?"Xếp 1 hàng kép ở xích đạo":"Co xoắn: "+chr}</text>`;
+        }
+      }
+      cellSvg+="</svg>";
+      $("#lo",el).innerHTML=`<div class="row" style="margin-bottom:8px"><span class="bg bg-p">${st}</span><span class="bg bg-ok">NST: ${chr}</span><span class="bg bg-wn">Crômatit: ${cr}</span><span class="bg">Tâm động: ${cent}</span></div><p style="margin:0 0 8px;font-size:.9em">${desc}</p><div class="svgw">${cellSvg}</div>`;
+    };
+    $("#i2n",el).onchange=$("#ipr",el).onchange=$("#iph",el).onchange=draw;draw();
+  }else{
+    /* LAB 5: INTERACTIVE MENDEL PUNNETT SQUARE */
+    const CROSS={
+      "1_Aa_Aa":{lbl:"Lai 1 cặp: Aa × Aa (Vàng × Vàng)",g1:["A","a"],g2:["A","a"],ph:(x,y)=>x==="A"||y==="A"?"Vàng (Trội)":"Xanh (Lặn)",kg:"1 AA : 2 Aa : 1 aa",kh:"3 Vàng : 1 Xanh"},
+      "1_Aa_aa":{lbl:"Lai phân tích 1 cặp: Aa × aa",g1:["A","a"],g2:["a","a"],ph:(x,y)=>x==="A"||y==="A"?"Vàng (Trội)":"Xanh (Lặn)",kg:"1 Aa : 1 aa",kh:"1 Vàng : 1 Xanh"},
+      "2_AaBb_AaBb":{lbl:"Lai 2 cặp: AaBb × AaBb (Phân li độc lập)",g1:["AB","Ab","aB","ab"],g2:["AB","Ab","aB","ab"],ph:(x,y)=>{const s=x+y;return(s.includes("A")?"Vàng":"Xanh")+" "+(s.includes("B")?"Trơn":"Nhăn");},kg:"9 loại KG (tỉ lệ 1:2:1:2:4:2:1:2:1)",kh:"9 Vàng trơn : 3 Vàng nhăn : 3 Xanh trơn : 1 Xanh nhăn"},
+      "2_AaBb_aabb":{lbl:"Lai phân tích 2 cặp: AaBb × aabb",g1:["AB","Ab","aB","ab"],g2:["ab"],ph:(x,y)=>{const s=x+y;return(s.includes("A")?"Vàng":"Xanh")+" "+(s.includes("B")?"Trơn":"Nhăn");},kg:"1 AaBb : 1 Aabb : 1 aaBb : 1 aabb",kh:"1 Vàng trơn : 1 Vàng nhăn : 1 Xanh trơn : 1 Xanh nhăn"}
+    };
+    const normG=(a,b)=>{
+      const s=a+b;
+      if(s.length===2)return[...s].sort().join("");
+      const as=[s[0],s[2]].sort().join(""),bs=[s[1],s[3]].sort().join("");
+      return as+bs;
+    };
+    el.innerHTML=`<h3 class="stitle">🧪 Phòng thí nghiệm 5: Bảng Punnett Mendel tương tác</h3>
+      <div class="lctrl"><label>Chọn phép lai (A: Vàng > a: Xanh; B: Trơn > b: Nhăn):<select id="icr" class="btn bs">${Object.entries(CROSS).map(([k,v])=>`<option value="${k}">${v.lbl}</option>`).join("")}</select></label></div><div id="lo"></div>`;
+    const draw=()=>{
+      const c=CROSS[$("#icr",el).value]||CROSS["1_Aa_Aa"];
+      let t=`<table class="pun-tbl"><thead><tr><th>♂ \\ ♀</th>${c.g1.map(g=>`<th>${g}</th>`).join("")}</tr></thead><tbody>`;
+      c.g2.forEach(r=>{
+        t+=`<tr><th>${r}</th>`;
+        c.g1.forEach(col=>{
+          const kg=normG(col,r),ph=c.ph(col,r);
+          const cls=ph.includes("Xanh")&&!ph.includes("Trơn")?"pun-rec":(ph.includes("Vàng")&&(ph.includes("Trơn")||ph.includes("Trội"))?"pun-dom":"pun-mix");
+          t+=`<td class="${cls}"><div class="mono">${kg}</div><small style="font-weight:600">${ph}</small></td>`;
+        });
+        t+="</tr>";
+      });
+      t+="</tbody></table>";
+      $("#lo",el).innerHTML=`<div class="row" style="margin-bottom:8px"><span class="bg bg-p">Tỉ lệ Kiểu gen: ${c.kg}</span><span class="bg bg-ok">Tỉ lệ Kiểu hình: ${c.kh}</span></div><div style="overflow-x:auto">${t}</div>`;
+    };
+    $("#icr",el).onchange=draw;draw();
+  }
+}
+
+/* ===== 5. MODULE 1 UI: TOPICS TREE, LABS, PRACTICE & 3D FLASHCARDS ===== */
+let rTop=1,rTab="learn",rSrch="",rLvl="ALL",fIdx=0,fSc=0,fStr=0;
+
+function drawTree(){
+  const p=$("#tpane"),qRaw=rSrch.trim(),qNorm=normVi(qRaw);
+  let cnt=0,h="";
+  TOPICS.forEach(c=>{
+    const idxLs=c.ls.map((l,i)=>({l,i})).filter(({l})=>!qNorm||normVi(l[0]+" "+l[1]+" "+l[2]).includes(qNorm));
+    if(qNorm&&!normVi(c.s+" "+c.t+" "+c.meta).includes(qNorm)&&!idxLs.length)return;
+    cnt+=idxLs.length;
+    const op=qNorm?true:c.id===rTop;
+    h+=`<div class="tc${op?" open":""}"><button type="button" class="tc-b${c.id===rTop?" on":""}" data-ch="${c.id}"><span>🧬 ${c.code}: ${c.t}</span></button><ul class="tls">${idxLs.map(({l,i})=>`<li class="tli${qNorm?" hit":""}" data-ch="${c.id}" data-ls="${i}">📄 ${hl(l[0],qRaw)}</li>`).join("")}</ul></div>`;
+  });
+  p.innerHTML=h||`<p class="mu" style="padding:8px">Không tìm thấy "${qRaw.replace(/</g,"&lt;")}".</p>`;
+  $("#rinfo").textContent=qNorm?`Tìm thấy ${cnt} mục kiến thức`:"5 Chuyên đề · 5 Lab SVG";
+  $$(".tc-b",p).forEach(b=>b.onclick=()=>{rTop=+b.dataset.ch;fIdx=0;drawTree();drawTopic();});
+  $$(".tli",p).forEach(li=>li.onclick=()=>{rTop=+li.dataset.ch;rTab="learn";drawTree();drawTopic();const t=$(`#ls-${li.dataset.ls}`);if(t)t.scrollIntoView({behavior:"smooth",block:"center"});});
+}
+
+function drawTopic(){
+  const c=TOPICS[rTop-1]||TOPICS[0],host=$("#rcont");
+  const stT=S.t[c.id]||(S.t[c.id]={});
+  const doneCnt=Object.keys(stT).length;
+  let h=`<div class="row btw" style="margin-bottom:6px">
+      <div class="row"><span class="bg bg-p">${c.code} · ${c.meta}</span><span class="bg bg-ok">Tự luyện: ${doneCnt}/${c.pr.length} câu</span></div>
+    </div>
+    <h2 style="margin:3px 0 10px;font-size:1.22em">${c.s}: ${c.t}</h2>
+    <div class="ctabs">
+      <button type="button" class="st-b${rTab==="learn"?" on":""}" data-rt="learn">📖 Kiến thức &amp; Phòng thí nghiệm SVG</button>
+      <button type="button" class="st-b${rTab==="prac"?" on":""}" data-rt="prac">✏️ Tự luyện gắn mã năng lực</button>
+      <button type="button" class="st-b${rTab==="flip"?" on":""}" data-rt="flip">🃏 Lật thẻ 3D Đúng/Sai (10 thẻ)</button>
+    </div>`;
+
+  if(rTab==="learn"){
+    h+=`<div class="qc" style="background:var(--s2)"><strong>🎯 Vị trí trong đề thi Chuyên &amp; HSG:</strong> ${c.pos}</div>
+      <h3 class="stitle">📋 Bảng Yêu cầu cần đạt (CT 2018) &amp; Mã năng lực</h3>
+      <div style="overflow-x:auto"><table class="yccd-tbl"><thead><tr><th>Yêu cầu cần đạt</th><th style="width:28%">Mức độ – Mã năng lực</th></tr></thead><tbody>${c.yccd.map(r=>`<tr><td>${r[0]}</td><td><strong>${r[1]}</strong></td></tr>`).join("")}</tbody></table></div>
+      <h3 class="stitle">📌 Kiến thức cốt lõi (SGK KHTN 8–9 KNTT &amp; Mở rộng Chuyên)</h3>
+      ${c.ls.map((l,i)=>`<div class="qc" id="ls-${i}"><strong style="color:var(--p)">${hl(l[0],rSrch)}</strong><div style="margin-top:5px;font-size:.94em">${hl(l[2],rSrch)}</div></div>`).join("")}
+      <div class="trap"><strong>⚠️ Cảnh báo bẫy sai lầm thi Chuyên &amp; HSG:</strong><ul style="margin:6px 0 0;padding-left:19px">${c.tr.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+      <div class="lab" id="lhost"></div>`;
+  }else if(rTab==="prac"){
+    const L=["A","B","C","D"];
+    h+=`<div class="row btw" style="margin-bottom:10px">
+      <div class="row">${["ALL","Hiểu","VD","VDC"].map(lv=>`<button type="button" class="fb${rLvl===lv?" on":""}" data-lv="${lv}">${lv==="ALL"?"Tất cả":lv}</button>`).join("")}</div>
+      <button type="button" class="btn bs" id="bclrt">↻ Làm lại chuyên đề này</button>
+    </div>`;
+    const list=c.pr.map((p,idx)=>({p,idx})).filter(({p})=>rLvl==="ALL"||p.lv===rLvl);
+    list.forEach(({p,idx})=>{
+      const savedAns=stT[idx];
+      const answered=savedAns!==undefined;
+      h+=`<div class="qc${answered?(savedAns===p.ans?" ok":" er"):""}" id="pq-${idx}">
+        <div class="row" style="margin-bottom:6px"><span class="bg bg-p">${p.lv}</span><span class="bg bg-wn">${p.code}</span><button type="button" class="btn bs" data-ht="${idx}">💡 Gợi ý</button></div>
+        <p style="margin:0 0 8px;font-weight:600">${p.q}</p>
+        <div class="mu" id="pht-${idx}" style="display:none;margin-bottom:7px;font-size:.89em">💡 <em>${p.hint}</em></div>
+        <div class="opts">${p.opts.map((o,oi)=>`<button type="button" class="opt${answered?(oi===p.ans?" ok":(savedAns===oi?" er":"")):""}" data-pq="${idx}" data-po="${oi}"><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div>
+        <div class="exp" id="pe-${idx}" style="display:${answered?"block":"none"}">${answered?`<strong>${savedAns===p.ans?"✅ Chính xác!":"❌ Chưa đúng — Đáp án "+L[p.ans]+"."}</strong> ${p.exp}`:""}</div>
+      </div>`;
+    });
+  }else{
+    const deck=ZG_DECKS[c.id-1].c,card=deck[fIdx%deck.length];
+    h+=`<div class="farena">
+      <div class="row btw"><span class="bg bg-p">Thẻ ${(fIdx%deck.length)+1}/${deck.length}</span><div class="row"><span class="bg bg-ok" id="fscBadge">Đúng: ${fSc}</span><span class="bg bg-wn" id="fstrBadge">Chuỗi: ${fStr}🔥</span></div></div>
+      <div class="fsc"><div class="fcard" id="fc">
+        <div class="fface"><span class="bg" style="margin-bottom:10px">Nhận định Sinh học 9 — Đúng hay Sai?</span><div style="font-size:1.16em;font-weight:800">${card[0]}</div><small class="mu" style="margin-top:11px">Chọn Đúng / Sai bên dưới hoặc chạm thẻ để lật 3D</small></div>
+        <div class="fface fback" id="fback"><div style="font-size:1.18em;font-weight:800;color:${card[1]?"var(--ok)":"var(--dg)"}">${card[1]?"✅ MỆNH ĐỀ ĐÚNG":"❌ MỆNH ĐỀ SAI (BẪY)"}</div><p style="margin:10px 0 0">${card[2]}</p></div>
+      </div></div>
+      <div class="row" style="justify-content:center">
+        <button type="button" class="btn bp" id="ft">✅ Đúng</button>
+        <button type="button" class="btn bdg" id="ff">❌ Sai (Bẫy)</button>
+        <button type="button" class="btn" id="fn">Thẻ tiếp →</button>
+        <button type="button" class="btn bs" id="frst" title="Đặt lại">↻</button>
+      </div>
+    </div>`;
+  }
+
+  host.innerHTML=h;
+  $$(".st-b",host).forEach(b=>b.onclick=()=>{rTab=b.dataset.rt;drawTopic();});
+  if(rTab==="learn")mountBioLab(c.id,$("#lhost",host));
+  if(rTab==="prac"){
+    $$("[data-lv]",host).forEach(b=>b.onclick=()=>{rLvl=b.dataset.lv;drawTopic();});
+    $("#bclrt",host).onclick=()=>{S.t[c.id]={};save();drawTopic();toast("Đã xóa bài làm tự luyện chuyên đề này!");};
+    $$("[data-ht]",host).forEach(b=>b.onclick=()=>{const x=$(`#pht-${b.dataset.ht}`,host);x.style.display=x.style.display==="none"?"block":"none";});
+    $$("[data-pq]",host).forEach(b=>b.onclick=()=>{
+      const pi=+b.dataset.pq,oi=+b.dataset.po;
+      S.t[c.id][pi]=oi;save();drawTopic();
+    });
+  }
+  if(rTab==="flip"){
+    const fc=$("#fc",host),fb=$("#fback",host),deck=ZG_DECKS[c.id-1].c,card=deck[fIdx%deck.length];
+    let dn=false;fc.onclick=()=>fc.classList.toggle("fl");
+    const jg=ch=>{
+      if(dn)return;dn=true;fc.classList.add("fl");
+      if(ch===card[1]){fSc++;fStr++;fb.classList.add("is-ok");toast("✅ Chính xác! Chuỗi "+fStr+"🔥");}
+      else{fStr=0;fb.classList.add("is-er");toast("❌ Dính bẫy! Xem giải thích ở mặt sau.");}
+      $("#fscBadge",host).textContent=`Đúng: ${fSc}`;$("#fstrBadge",host).textContent=`Chuỗi: ${fStr}🔥`;
+    };
+    $("#ft",host).onclick=()=>jg(true);$("#ff",host).onclick=()=>jg(false);
+    $("#fn",host).onclick=()=>{fIdx=(fIdx+1)%deck.length;drawTopic();};
+    $("#frst",host).onclick=()=>{fIdx=0;fSc=0;fStr=0;drawTopic();};
+  }
+}
+$("#btgl").onclick=()=>{const c=$("#rlay").classList.toggle("col");$("#btgl").textContent=c?"📂 Mở mục lục 5 chuyên đề":"📂 Thu gọn mục lục";};
+$("#rsrch").oninput=e=>{rSrch=e.target.value;drawTree();drawTopic();};
+
+/* ===== 6. MODULE 2: 15 SEEDED EXAMS (90 MIN · 10,0 POINTS) ===== */
+function mkMC(r,id,lvl,code,ch,stem,cor,wr,exp){
+  const u=[cor];for(const w of wr){if(w!==cor&&!u.includes(w))u.push(w);if(u.length===4)break;}
+  const opts=shf(r,u);return{id,lvl,code,ch,stem,opts,ans:opts.indexOf(cor),exp};
+}
+
+function genBioExam(id){
+  const r=rng32(20260909+id*6997);
+  /* 8 MC questions (4.0 pts = 8 × 0.5đ) */
+  const q1=(()=>{
+    const t=pk(r,[8,10,12,14,38,40]);
+    const zone=t<20?"khoảng chống chịu dưới (sinh trưởng bị ức chế)":"khoảng chống chịu trên (sinh trưởng bị ức chế)";
+    return mkMC(r,1,"Hiểu","NT3","CĐ01",`Cá rô phi VN có giới hạn nhiệt 5,6°C – 42°C (thuận lợi 20°C – 35°C). Ở ${t}°C, cá đang ở:`,zone,["khoảng thuận lợi nhất","ngoài giới hạn sinh thái (chết ngay)","điểm cực thuận sinh sản"],`${t}°C nằm trong giới hạn sống nhưng ngoài khoảng thuận lợi 20°C – 35°C ⇒ ${zone}.`);
+  })();
+  const q2=(()=>{
+    const e1=pk(r,[10000,20000,50000,100000,200000]),e3=e1/100;
+    return mkMC(r,2,"VD","NT4","CĐ02",`Trong chuỗi: Lúa → Sâu → Ếch → Rắn, năng lượng ở Lúa là ${e1.toLocaleString("vi-VN")} kcal (hiệu suất 10%/bậc). Năng lượng tích lũy ở Ếch (bậc 3) là:`,`${e3.toLocaleString("vi-VN")} kcal`,[`${(e1/10).toLocaleString("vi-VN")} kcal`,`${(e1/1000).toLocaleString("vi-VN")} kcal`,`${(e1*0.9).toLocaleString("vi-VN")} kcal`],`Lúa (${e1.toLocaleString("vi-VN")}) → Sâu (${(e1/10).toLocaleString("vi-VN")}) → Ếch (${e3.toLocaleString("vi-VN")} kcal).`);
+  })();
+  const q3=(()=>{
+    const pA=pk(r,[15,18,20,22,30,32,35]),pG=50-pA;
+    return mkMC(r,3,"Hiểu","NT3","CĐ03",`Một phân tử ADN mạch kép có tỉ lệ nuclêôtit loại A chiếm ${pA}%. Tỉ lệ nuclêôtit loại G là:`,`${pG}%`,[`${pA}%`,`${100-pA}%`,`${100-2*pA}%`,`${pG+10}%`],`Theo nguyên tắc bổ sung: A + G = 50% ⇒ G = 50% − ${pA}% = ${pG}%.`);
+  })();
+  const q4=(()=>{
+    const L=pk(r,[3060,3400,4080,5100,6120]),N=Math.round(2*L/3.4);
+    return mkMC(r,4,"VD","NT4","CĐ03",`Một gen có chiều dài L = ${L} Å. Tổng số nuclêôtit (N) của gen là:`,`${N} nuclêôtit`,[`${N/2} nuclêôtit`,`${N*2} nuclêôtit`,`${N+200} nuclêôtit`],`L = (N/2)·3,4 ⇒ N = (2·${L}) : 3,4 = ${N} nuclêôtit.`);
+  })();
+  const q5=(()=>{
+    const n2=pk(r,[8,14,16,24,46]);
+    return mkMC(r,5,"Hiểu","NT3","CĐ04",`Một tế bào của loài có bộ NST 2n = ${n2} đang ở kì giữa của nguyên phân. Số crômatit trong tế bào là:`,`${2*n2} crômatit`,[`${n2} crômatit`,`${n2/2} crômatit`,`0 crômatit`],`Kì giữa nguyên phân có ${n2} NST kép ⇒ 2 · ${n2} = ${2*n2} crômatit.`);
+  })();
+  const q6=(()=>{
+    const n2=pk(r,[8,10,12,14,16]),k=pk(r,[3,4,5]),cc=n2*(Math.pow(2,k)-1);
+    return mkMC(r,6,"VD","NT4","CĐ04",`Một tế bào (2n = ${n2}) nguyên phân liên tiếp ${k} lần. Số NST đơn môi trường cung cấp là:`,`${cc} NST đơn`,[`${n2*Math.pow(2,k)} NST đơn`,`${n2*k} NST đơn`,`${n2*(Math.pow(2,k)-2)} NST đơn`],`NST cung cấp = 2n·(2ᵏ − 1) = ${n2}·(${Math.pow(2,k)} − 1) = ${cc} NST đơn.`);
+  })();
+  const q7=(()=>{
+    const bank=[
+      ["Phép lai P: AaBb × AaBb (phân li độc lập, trội hoàn toàn) cho số loại kiểu gen và kiểu hình ở F₁ là:","9 kiểu gen và 4 kiểu hình","4 kiểu gen và 4 kiểu hình","16 kiểu gen và 4 kiểu hình","9 kiểu gen và 9 kiểu hình","Mỗi cặp dị hợp cho 3 KG, 2 KH ⇒ 2 cặp cho 3·3 = 9 KG và 2·2 = 4 KH."],
+      ["Phép lai P: AaBb × Aabb (phân li độc lập, trội hoàn toàn) cho tỉ lệ kiểu hình lặn cả 2 tính trạng (aabb) là:","1/8 (12,5%)","1/16 (6,25%)","1/4 (25%)","3/8 (37,5%)","P(aa) = 1/4; P(bb) = 1/2 ⇒ P(aabb) = (1/4)·(1/2) = 1/8."],
+      ["Để kiểm tra một cây đậu hạt vàng (trội) là thuần chủng hay dị hợp, Mendel dùng phép lai phân tích với cây:","hạt xanh (aa)","hạt vàng dị hợp (Aa)","hạt vàng thuần chủng (AA)","bất kì cây hạt vàng nào","Lai phân tích là lai với cơ thể mang tính trạng lặn (aa)."]
+    ];
+    const it=bank[(id-1)%bank.length];
+    return mkMC(r,7,"VD","NT4","CĐ05",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+  })();
+  const q8=(()=>{
+    const bank=[
+      ["Một đột biến điểm làm chiều dài gen không đổi nhưng tăng 1 liên kết Hiđrô. Dạng đột biến là:","Thay thế 1 cặp A–T bằng 1 cặp G–X","Thay thế 1 cặp G–X bằng 1 cặp A–T","Thêm 1 cặp A–T","Mất 1 cặp G–X","Thay A–T (2 lk H) bằng G–X (3 lk H) giữ nguyên L và tăng H thêm 1."],
+      ["Ở người, bố mẹ bình thường sinh con bị bệnh bạch tạng (NST thường). Xác suất sinh con tiếp theo bị bệnh là:","1/4 (25%)","1/2 (50%)","3/4 (75%)","1/8 (12,5%)","Bố mẹ đều Aa × Aa → tỉ lệ con aa bị bệnh là 1/4 = 25%."],
+      ["Cơ thể có kiểu gen AaBbDd giảm phân bình thường (các gen phân li độc lập) tạo tối đa bao nhiêu loại giao tử?","8 loại giao tử","6 loại giao tử","4 loại giao tử","16 loại giao tử","Số loại giao tử = 2ⁿ = 2³ = 8 loại."]
+    ];
+    const it=bank[(id-1)%bank.length];
+    return mkMC(r,8,"VDC","NT6 · NT7","CĐ03–05",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+  })();
+
+  /* 4 Essay problems (6.0 pts = 1.5 + 1.5 + 1.5 + 1.5) */
+  const L2=pk(r,[3060,3400,4080,5100]),N2=Math.round(2*L2/3.4),pA2=pk(r,[20,25,30]),A2=Math.round(N2*pA2/100),G2=N2/2-A2,H2=2*A2+3*G2;
+  const a3=pk(r,[2,3,4,5]),n3=pk(r,[8,14,16,24]),k3=pk(r,[3,4,5]),tb3=a3*Math.pow(2,k3),cc3=a3*n3*(Math.pow(2,k3)-1),tt3=tb3*4;
+  const e1Val=pk(r,[50000,100000,200000,400000]);
+
+  return{
+    id,code:`SH9-DE${p2(id)}`,
+    mc:[q1,q2,q3,q4,q5,q6,q7,q8],
+    essay:[
+      {n:1,pts:1.5,t:"Bài 1 (1,50đ) — Sinh thái học & Lưới thức ăn (Hiểu – VD · NT4, NT6)",ps:[
+        {k:"a",p:.75,q:`Trong hệ sinh thái ruộng lúa có các loài: Lúa, Sâu ăn lá, Chuột, Ếch, Rắn, Diều hâu. Hãy viết ít nhất 3 chuỗi thức ăn hoàn chỉnh và xác định sinh vật sản xuất, sinh vật tiêu thụ bậc 2.`,s:["Chuỗi 1: Lúa → Sâu ăn lá → Ếch → Rắn → Diều hâu.","Chuỗi 2: Lúa → Chuột → Rắn → Diều hâu; Chuỗi 3: Lúa → Chuột → Diều hâu.","SV sản xuất: Lúa; SV tiêu thụ bậc 2: Ếch (chuỗi 1), Rắn (chuỗi 2), Diều hâu (chuỗi 3)."]},
+        {k:"b",p:.75,q:`Nếu tổng năng lượng của Lúa là ${e1Val.toLocaleString("vi-VN")} kcal và hiệu suất sinh thái mỗi bậc là 10%, tính năng lượng tích lũy ở Rắn trong chuỗi (Lúa → Chuột → Rắn). Giải thích vì sao nên bảo vệ rắn và ếch trên đồng ruộng.`,s:[`Năng lượng Chuột = ${(e1Val/10).toLocaleString("vi-VN")} kcal ⇒ Năng lượng Rắn = ${(e1Val/100).toLocaleString("vi-VN")} kcal.`,`Rắn và ếch là thiên địch khống chế chuột và sâu hại, giữ cân bằng sinh học và bảo vệ mùa màng.`]}
+      ]},
+      {n:2,pts:1.5,t:"Bài 2 (1,50đ) — Bài toán phân tử ADN & Đột biến gen (VD – VDC · NT4, NT7)",ps:[
+        {k:"a",p:.75,q:`Một gen có chiều dài L = ${L2} Å, trong đó nuclêôtit loại A chiếm ${pA2}% tổng số nuclêôtit. Tính tổng số nuclêôtit (N), số lượng từng loại A, T, G, X và số liên kết Hiđrô (H) của gen.`,s:[`N = (2 · ${L2}) : 3,4 = ${N2} (nuclêôtit).`,`A = T = ${pA2}% · ${N2} = ${A2} nu; G = X = ${N2/2} − ${A2} = ${G2} nu.`,`H = 2A + 3G = 2·${A2} + 3·${G2} = ${H2} liên kết Hiđrô.`]},
+        {k:"b",p:.75,q:`Nếu gen trên bị đột biến mất 1 cặp G–X, chiều dài và số liên kết Hiđrô của gen đột biến thay đổi như thế nào? Tính giá trị L' và H' sau đột biến.`,s:[`Mất 1 cặp G–X làm chiều dài giảm 3,4 Å và số liên kết Hiđrô giảm 3.`,`L' = ${L2} − 3,4 = ${(L2-3.4).toFixed(1)} Å; H' = ${H2} − 3 = ${H2-3} liên kết Hiđrô.`]}
+      ]},
+      {n:3,pts:1.5,t:"Bài 3 (1,50đ) — Nguyên phân, Giảm phân & Thụ tinh (VD · NT4, NT6)",ps:[
+        {k:"a",p:.75,q:`Có ${a3} tế bào sinh dục sơ khai đực của loài (2n = ${n3}) nguyên phân liên tiếp ${k3} lần. Tính số tế bào con tạo thành và số NST đơn môi trường nội bào cần cung cấp.`,s:[`Số tế bào con tạo thành = ${a3} · 2^${k3} = ${tb3} tế bào.`,`Số NST đơn môi trường cung cấp = ${a3} · ${n3} · (2^${k3} − 1) = ${cc3} NST đơn.`]},
+        {k:"b",p:.75,q:`Toàn bộ các tế bào con trên đều trở thành tế bào sinh tinh và giảm phân bình thường. Tính số tinh trùng tạo thành và số NST trong tất cả các tinh trùng đó.`,s:[`Số tinh trùng = ${tb3} · 4 = ${tt3} tinh trùng (mỗi tinh trùng có n = ${n3/2} NST).`,`Tổng số NST trong các tinh trùng = ${tt3} · ${n3/2} = ${tt3*(n3/2)} NST.`]}
+      ]},
+      {n:4,pts:1.5,t:"Bài 4 (1,50đ) — Quy luật Mendel & Di truyền học Người (VDC · NT4, NT7)",ps:[
+        {k:"a",p:.75,q:`Ở đậu Hà Lan, thân cao (A) trội hoàn toàn so với thân thấp (a); hoa đỏ (B) trội hoàn toàn so với hoa trắng (b). Hai cặp gen phân li độc lập. Xác định tỉ lệ kiểu hình thân cao, hoa trắng (A_bb) ở đời con F₁ của phép lai AaBb × Aabb.`,s:["Tách từng cặp: Aa × Aa → 3/4 A_ : 1/4 aa; Bb × bb → 1/2 B_ : 1/2 bb.","Tỉ lệ thân cao, hoa trắng (A_bb) = (3/4) · (1/2) = 3/8 = 37,5%."]},
+        {k:"b",p:.75,q:`Một cặp vợ chồng đều bình thường sinh con đầu lòng mắc bệnh di truyền do 1 gen trên NST thường quy định. Biện luận xác định tính trạng trội/lặn, kiểu gen bố mẹ và tính xác suất sinh con thứ hai bình thường.`,s:["Bố mẹ bình thường sinh con bị bệnh ⇒ bệnh do gen LẶN (a) quy định, bình thường (A) là trội.","Kiểu gen bố mẹ đều dị hợp: Aa × Aa → đời con: 1 AA : 2 Aa : 1 aa.","Xác suất sinh con thứ hai bình thường (A_) = 3/4 = 75%."]}
+      ]}
+    ]
+  };
+}
+
+let curId=S.p.le||1,curF="all",curEx=null,tInt=null,tRun=false;
+if(curId<1||curId>15)curId=1;
+const getSt=id=>(S.e[id]||(S.e[id]={a:{},t:5400,sub:false,sc:null,es:{}}));
+const fClk=s=>`${p2(Math.floor(Math.max(0,s)/60))}:${p2(Math.max(0,s)%60)}`;
+const sumTL=st=>Object.values((st&&st.es)||{}).reduce((x,y)=>x+ +y,0);
+
+function updProg(){
+  let d=0;for(let i=1;i<=15;i++)if(S.e[i]&&S.e[i].sub)d++;
+  $("#hprog").textContent=`Đã nộp: ${d}/15`;
+  $("#pbarFill").style.width=`${Math.round(d/15*100)}%`;
+  $("#pbarText").textContent=`${d}/15 đã nộp`;
+}
+function drawGrid(){
+  let h="";
+  for(let i=1;i<=15;i++){
+    const st=S.e[i],dn=!!(st&&st.sub),dr=!!(st&&!dn&&(Object.keys(st.a||{}).length||st.t<5400));
+    if(curF==="todo"&&dn||curF==="done"&&!dn)continue;
+    const tl=sumTL(st),lb=dn?`${st.sc.toFixed(1)}đ${tl>0?"+"+tl.toFixed(1):""}`:(dr?"Nháp":"90'");
+    h+=`<button type="button" class="ex${i===curId?" cur":""}${dn?" done":""}${dr?" drf":""}" data-ex="${i}">Đề ${p2(i)}<span>${lb}</span></button>`;
+  }
+  const g=$("#egrid");g.innerHTML=h||`<p class="mu" style="grid-column:1/-1;margin:4px 0">Không có đề nào trong mục lọc này.</p>`;
+  $$(".ex",g).forEach(b=>b.onclick=()=>selEx(+b.dataset.ex));updProg();
+}
+function stopT(){clearInterval(tInt);tInt=null;tRun=false;const b=$("#btim");if(b)b.textContent="▶ Bắt đầu";}
+function togT(){
+  if(tRun){stopT();save();return;}
+  const st=getSt(curId);if(st.t<=0)st.t=5400;tRun=true;
+  const b=$("#btim");if(b)b.textContent="⏸ Tạm dừng";
+  let tk=0;
+  tInt=setInterval(()=>{
+    st.t=Math.max(0,st.t-1);tk++;
+    const tv=$("#tval");if(tv){tv.textContent=fClk(st.t);tv.classList.toggle("low",st.t<=300);}
+    if(tk%5===0)save();
+    if(st.t===0){stopT();save();toast("⏰ Hết 90 phút! Hãy nộp bài để chấm điểm.");}
+  },1000);
+}
+function mkSync(id){
+  const st=getSt(id),ex=curEx&&curEx.id===id?curEx:genBioExam(id),wr=[];
+  ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push("C"+(i+1));});
+  const sc=st.sc!=null?st.sc.toFixed(2):"0.00",tl=sumTL(st);
+  return`SH9-DE${p2(id)}-${sc}D${tl>0?"-TL"+tl.toFixed(2):""}${wr.length?"-SAI:"+wr.join(","):"-FULL"}`;
+}
+function selEx(id){stopT();curId=id;S.p.le=id;save();curEx=genBioExam(id);drawGrid();drawEx();}
+
+function drawEx(){
+  const ex=curEx,st=getSt(ex.id),host=$("#ehost"),L=["A","B","C","D"];
+  const wr=[];if(st.sub)ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push(i);});
+  const tl=sumTL(st);
+  let h=`<div class="ehead">
+    <div>
+      <div class="row"><span class="bg bg-p">${ex.code}</span><span class="bg">90' · Hiểu 40% · VD 40% · VDC 20%</span><span class="bg bg-ok no-p">💾 Tự lưu nháp</span></div>
+      <h2 style="margin:6px 0 2px;font-size:1.2em">ĐỀ LUYỆN THI CHUYÊN &amp; HSG SINH HỌC 9 — ĐỀ SỐ ${p2(ex.id)}</h2>
+      <small class="mu">Môn KHTN 9 · Mạch Vật sống · Chuẩn CT GDPT 2018 &amp; SGK Kết nối tri thức</small>
+    </div>
+    <div class="tbox no-p"><span>⏱</span><span class="tval${st.t<=300?" low":""}" id="tval">${fClk(st.t)}</span><button type="button" class="btn bs bp" id="btim">▶ Bắt đầu</button><button type="button" class="btn bs" id="brst" title="Làm lại">↻</button></div>
+  </div>`;
+  if(st.sub){
+    const sc=mkSync(ex.id);
+    h+=`<div class="rban no-p"><div><strong>Kết quả Đề ${p2(ex.id)}:</strong> TN <strong>${st.sc.toFixed(2)}/4,00đ</strong> (${8-wr.length}/8 đúng)<span id="tlSum">${tl>0?` · TL tự chấm: <strong>${tl.toFixed(2)}/6,00đ</strong> · <strong>Tổng: ${(st.sc+tl).toFixed(2)}/10đ</strong>`:""}</span><div class="row" style="margin-top:6px"><span class="mu" style="font-size:.85em">Mã báo cáo:</span><span class="scode" id="scv">${sc}</span><button type="button" class="btn bs" id="bcp">📋 Sao chép</button></div></div><div>${wr.length?`<button type="button" class="btn ba" id="bdrl">🎯 Luyện lại ${wr.length} câu sai</button>`:`<span class="bg bg-ok" style="padding:6px 12px">🏆 8/8 Trắc nghiệm!</span>`}</div></div>`;
+  }
+  h+=`<div class="phdr"><span>PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (4,0 điểm)</span><span>8 câu · 0,50đ/câu</span></div>`;
+  ex.mc.forEach((q,i)=>{
+    const ch=st.a[i];
+    h+=`<article class="qc${st.sub?(ch===q.ans?" ok":" er"):""}" id="q-${i}">
+      <div class="row" style="margin-bottom:6px"><span class="bg bg-p">Câu ${q.id}</span><span class="bg">${q.lvl}</span><span class="bg bg-wn">${q.code}</span><span class="bg">${q.ch}</span></div>
+      <p style="margin:0 0 9px;font-weight:600">${q.stem}</p>
+      <div class="opts">${q.opts.map((o,oi)=>`<button type="button" class="opt${ch===oi?" sel":""}${st.sub?(oi===q.ans?" ok":(ch===oi?" er":"")):""}" data-q="${i}" data-o="${oi}" ${st.sub?"disabled":""}><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div>
+      ${st.sub?`<div class="exp"><strong>${ch===q.ans?"✅ Chính xác!":"❌ Chưa đúng — Đáp án "+L[q.ans]+"."}</strong> ${q.exp}</div>`:""}
+    </article>`;
+  });
+  if(!st.sub)h+=`<div class="row btw no-p" style="margin:12px 0 18px"><span class="mu">Đã chọn: <strong id="mcnt">${Object.keys(st.a).length}</strong>/8 câu</span><button type="button" class="btn bp" id="bsub">✔ Nộp bài &amp; Chấm Trắc nghiệm</button></div>`;
+
+  h+=`<div class="phdr"><span>PHẦN II. TỰ LUẬN CHUYÊN SÂU (6,0 điểm)</span><span class="row"><span style="font-size:.88em">4 bài · Tự chấm bước 0,25đ</span><button type="button" class="btn bs no-p" id="ballsol">👁 Hiện tất cả đáp án</button></span></div>`;
+  ex.essay.forEach((b,bi)=>{
+    const cv=st.es&&st.es[bi]!=null?st.es[bi]:0;
+    h+=`<article class="qc"><div class="row btw" style="margin-bottom:8px"><strong>${b.t}</strong><button type="button" class="btn bs no-p" data-sol="${bi}">👁 Xem đáp án</button></div>${b.ps.map(p=>`<p style="margin:5px 0"><strong>${p.k}) </strong><em>(${p.p.toFixed(2).replace(".",",")}đ)</em> ${p.q}</p>`).join("")}<div class="sol" id="sol-${bi}">${b.ps.map(p=>`<div style="margin-bottom:8px"><strong>Hướng dẫn ${p.k}) (${p.p.toFixed(2).replace(".",",")}đ):</strong>${p.s.map(s=>`<div class="step">${s}</div>`).join("")}</div>`).join("")}<div class="rub no-p"><label>Tự chấm Bài ${b.n}: <input type="range" min="0" max="${b.pts}" step="0.25" value="${cv}" data-rb="${bi}"><strong id="rv-${bi}">${(+cv).toFixed(2)}</strong> / ${b.pts.toFixed(2)}đ</label></div></div></article>`;
+  });
+  host.innerHTML=h;
+
+  $("#btim").onclick=togT;
+  $("#brst").onclick=()=>{if(!confirm(`Làm lại Đề ${p2(ex.id)}?`))return;stopT();S.e[ex.id]={a:{},t:5400,sub:false,sc:null,es:{}};save();drawGrid();drawEx();};
+  $$(".opt",host).forEach(b=>b.onclick=()=>{
+    const qi=+b.dataset.q,oi=+b.dataset.o;st.a[qi]=oi;save();
+    $$(".opt",$(`#q-${qi}`,host)).forEach(x=>x.classList.toggle("sel",+x.dataset.o===oi));
+    const c=$("#mcnt");if(c)c.textContent=Object.keys(st.a).length;drawGrid();
+  });
+  const sb=$("#bsub");if(sb)sb.onclick=()=>{stopT();let ok=0;ex.mc.forEach((q,i)=>{if(st.a[i]===q.ans)ok++;});st.sub=true;st.sc=ok*.5;save();drawGrid();drawEx();toast(`Đề ${p2(ex.id)}: ${ok}/8 đúng (${st.sc.toFixed(2)}/4,00đ)`);};
+  $$("[data-sol]",host).forEach(b=>b.onclick=()=>{const p=$(`#sol-${b.dataset.sol}`,host),o=p.classList.toggle("on");b.textContent=o?"🙈 Ẩn đáp án":"👁 Xem đáp án";});
+  let allO=false;const ball=$("#ballsol",host);if(ball)ball.onclick=()=>{allO=!allO;$$(".sol",host).forEach(p=>p.classList.toggle("on",allO));$$("[data-sol]",host).forEach(b=>b.textContent=allO?"🙈 Ẩn đáp án":"👁 Xem đáp án");ball.textContent=allO?"🙈 Ẩn tất cả đáp án":"👁 Hiện tất cả đáp án";};
+  $$("[data-rb]",host).forEach(inp=>inp.oninput=()=>{
+    const bi=+inp.dataset.rb;st.es[bi]=+inp.value;$(`#rv-${bi}`,host).textContent=(+inp.value).toFixed(2);save();drawGrid();
+    const sc=$("#scv");if(sc)sc.textContent=mkSync(ex.id);
+    const tlEl=$("#tlSum");if(tlEl&&st.sub){const ntl=sumTL(st);tlEl.innerHTML=ntl>0?` · TL tự chấm: <strong>${ntl.toFixed(2)}/6,00đ</strong> · <strong>Tổng: ${(st.sc+ntl).toFixed(2)}/10đ</strong>`:"";}
+  });
+  const cp=$("#bcp");if(cp)cp.onclick=()=>{const c=mkSync(ex.id);copyOffline(c,ok=>toast(ok?"✅ Đã sao chép mã: "+c:"Mã: "+c));};
+  const dr=$("#bdrl");if(dr)dr.onclick=()=>{
+    let vId=ex.id,varM=false;
+    const drawD=()=>{
+      const src=varM?genBioExam(((vId)%15)+1):ex;
+      const its=wr.map(qi=>src.mc[qi]);
+      let mh=`<div class="row btw" style="margin-bottom:10px"><span class="bg bg-wn">Luyện ${wr.length} câu sai · Đề ${p2(ex.id)}</span><button type="button" class="btn bs bp" id="bdv">${varM?"🎲 Đổi biến thể mới":"✨ Sinh biến thể tương tự"}</button></div>`;
+      its.forEach((q,di)=>{mh+=`<div class="qc" id="dq-${di}"><div class="row" style="margin-bottom:5px"><span class="bg bg-p">Câu ${q.id}</span><span class="bg">${q.ch}</span>${varM?'<span class="bg bg-wn">Biến thể</span>':""}</div><p style="margin:0 0 8px;font-weight:600">${q.stem}</p><div class="opts">${q.opts.map((o,oi)=>`<button type="button" class="opt" data-dq="${di}" data-do="${oi}"><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div><div class="exp" id="de-${di}" style="display:none"></div></div>`;});
+      modal(`🎯 Luyện câu sai — Đề ${p2(ex.id)}`,mh);
+      $("#bdv").onclick=()=>{varM=true;vId++;drawD();};
+      $$("[data-dq]",$("#mbod")).forEach(b=>b.onclick=()=>{
+        const di=+b.dataset.dq,oi=+b.dataset.do,q=its[di];
+        $$(".opt",$(`#dq-${di}`)).forEach(x=>{const i=+x.dataset.do;x.classList.remove("ok","er");if(i===q.ans)x.classList.add("ok");else if(i===oi)x.classList.add("er");});
+        const e=$(`#de-${di}`);e.style.display="block";e.innerHTML=`<strong>${oi===q.ans?"✅ Đã khắc phục!":"❌ Vẫn nhầm — Đáp án "+L[q.ans]+"."}</strong> ${q.exp}`;
+      });
+    };
+    drawD();
+  };
+}
+
+$("#bimp").onclick=()=>{
+  modal("📥 Tra cứu Mã Báo Cáo (Sinh học 9)",`<p class="mu" style="margin-top:0">Dán mã học sinh gửi (VD: <code class="mono">SH9-DE01-3.50D-TL5.25-SAI:C4</code>) để xem nhanh điểm và mở đúng đề.</p><div class="row" style="margin-bottom:10px"><input id="syin" class="sin mono" placeholder="SH9-DE01-3.50D-TL5.25-SAI:C4"><button type="button" class="btn bp" id="syp">Giải mã</button></div><div id="syout"></div>`);
+  const run=()=>{
+    const m=$("#syin").value.trim().toUpperCase().match(/^SH9-DE(\d{2})-(\d+(?:\.\d+)?)D(?:-TL(\d+(?:\.\d+)?))?-(FULL|SAI:[C0-9,]+)$/);
+    if(!m||+m[1]<1||+m[1]>15){$("#syout").innerHTML=`<div class="trap">Mã chưa đúng định dạng (VD: <code>SH9-DE01-3.50D-TL5.25-SAI:C4</code>).</div>`;return;}
+    const de=+m[1],tn=+m[2],tl=m[3]?+m[3]:null;
+    $("#syout").innerHTML=`<div class="qc ok"><strong>Đề số ${p2(de)}</strong> · Trắc nghiệm: <strong>${tn.toFixed(2)}/4,00đ</strong>${tl!==null?` · Tự luận: <strong>${tl.toFixed(2)}/6,00đ</strong> · <strong>Tổng: ${(tn+tl).toFixed(2)}/10đ</strong>`:""}<br>Câu sai: <strong>${m[4]==="FULL"?"Không sai câu nào (8/8)!":m[4].replace("SAI:","")}</strong><div style="margin-top:8px"><button type="button" class="btn bs bp" id="opde">Mở Đề ${p2(de)}</button></div></div>`;
+    $("#opde").onclick=()=>{closeM();selEx(de);};
+  };
+  $("#syp").onclick=run;$("#syin").addEventListener("keydown",e=>{if(e.key==="Enter")run();});
+};
+$("#bprt").onclick=()=>window.print();
+$$(".fb").forEach(b=>b.onclick=()=>{$$(".fb").forEach(x=>x.classList.remove("on"));b.classList.add("on");curF=b.dataset.f;drawGrid();});
+
+/* ===== 7. MODULE 3: ZERO-G 2D PHYSICS ENGINE ===== */
+const ZG={di:0,bs:[],raf:null,run:false,pau:false,sc:0,cb:1,tot:10,cl:0,ts:0,dr:null,sl:null};
+const drawZTh=()=>{const h=$("#zthm");h.innerHTML=ZG_DECKS.map((d,i)=>`<button type="button" class="fb${i===ZG.di?" on":""}" data-z="${i}">${d.n} (${d.c.length})</button>`).join("");$$("[data-z]",h).forEach(b=>b.onclick=()=>{ZG.di=+b.dataset.z;drawZTh();initZG();});};
+const updZH=()=>{$("#zsc").textContent=`Điểm: ${ZG.sc}`;$("#zcb").textContent=`Combo: x${ZG.cb}`;$("#zlf").textContent=`Còn: ${ZG.tot-ZG.cl}/${ZG.tot}`;$("#zpau").textContent=ZG.pau?"▶ Tiếp tục":"⏸ Tạm dừng";};
+const zFb=(m,c="")=>{const f=$("#zfb");f.className="zfb"+(c?" "+c:"");f.innerHTML=m;};
+
+function initZG(){
+  const ch=$("#zch");$$(".zc,.zdone",ch).forEach(e=>e.remove());
+  ZG.bs=[];ZG.dr=null;ZG.sl=null;ZG.sc=0;ZG.cb=1;ZG.cl=0;ZG.pau=false;
+  const dk=ZG_DECKS[ZG.di].c;ZG.tot=dk.length;
+  const W=ch.clientWidth||760,H=(ch.clientHeight||520)-102,cw=window.innerWidth<=640?164:210,chH=64;
+  dk.forEach((it,i)=>{
+    const el=document.createElement("div");el.className="zc";el.textContent=it[0];ch.appendChild(el);
+    const cols=Math.max(2,Math.floor((W-24)/(cw+10))),col=i%cols,row=Math.floor(i/cols);
+    const x=Math.min(Math.max(10,14+col*(cw+10)+(row%2)*12),Math.max(12,W-cw-10));
+    const y=Math.min(Math.max(10,14+row*(chH+12)),Math.max(12,H-chH-8));
+    const ang=(i*1.37+.5)%(Math.PI*2),spd=34+(i%3)*11;
+    const b={el,tx:it[0],ok:it[1],ex:it[2],x,y,w:el.offsetWidth||cw,h:el.offsetHeight||chH,vx:Math.cos(ang)*spd,vy:Math.sin(ang)*spd,al:true,px:0,py:0,ox:0,oy:0,lx:0,ly:0};
+    el.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0)`;
+    bindPtr(b);ZG.bs.push(b);
+  });
+  updZH();zFb(`<strong>${ZG_DECKS[ZG.di].n}</strong>: 10 thẻ lơ lửng Zero-G (g = 0). Kéo thả vào <strong>Cổng ĐÚNG</strong> hoặc <strong>Cổng BẪY (SAI)</strong>!`);
+}
+function hitPortal(b){
+  const r=$("#zch").getBoundingClientRect(),cx=r.left+b.x+b.w/2,cy=r.top+b.y+b.h/2;
+  const hit=id=>{const p=$(id).getBoundingClientRect();return cx>=p.left-14&&cx<=p.right+14&&cy>=p.top-14&&cy<=p.bottom+14;};
+  return hit("#pt")?true:(hit("#pf")?false:null);
+}
+function judgeZG(b,chTrue){
+  if(!b||!b.al)return;
+  if(b.ok===chTrue){
+    b.al=false;b.el.remove();if(ZG.sl===b)ZG.sl=null;
+    const gain=100*ZG.cb;ZG.cl++;ZG.sc+=gain;ZG.cb=Math.min(5,ZG.cb+1);updZH();
+    zFb(`✅ <strong>Chính xác (+${gain}đ)!</strong> "${b.tx}" → ${b.ex}`,"ok");
+    if(ZG.cl===ZG.tot){
+      const nextIdx=(ZG.di+1)%ZG_DECKS.length;
+      const ov=document.createElement("div");ov.className="zdone";
+      ov.innerHTML=`<h3>🏆 Quét sạch 10/10 thẻ (${ZG.sc} điểm)!</h3><div class="row"><button type="button" class="btn bp" id="znxt">🚀 Sang ${ZG_DECKS[nextIdx].n} →</button><button type="button" class="btn" id="zrep">↻ Chơi lại</button></div>`;
+      $("#zch").appendChild(ov);
+      $("#znxt",ov).onclick=()=>{ZG.di=nextIdx;drawZTh();initZG();};$("#zrep",ov).onclick=()=>initZG();
+      toast("🏆 Hoàn thành bộ Zero-G!");
+    }
+  }else{
+    ZG.cb=1;ZG.sc=Math.max(0,ZG.sc-30);
+    b.y=Math.max(20,($("#zch").clientHeight||500)-220);b.vx=(Math.random()<.5?-1:1)*95;b.vy=-120;
+    updZH();zFb(`❌ <strong>Bị cổng đẩy ngược (-30đ)!</strong> "${b.tx}" — ${b.ex}`,"er");
+  }
+}
+function bindPtr(b){
+  const el=b.el;
+  el.addEventListener("pointerdown",e=>{
+    if(!b.al)return;e.preventDefault();try{el.setPointerCapture(e.pointerId);}catch{}
+    ZG.dr=b;ZG.bs.forEach(x=>x.el.classList.remove("sel"));ZG.sl=b;el.classList.add("sel","drag");
+    const r=$("#zch").getBoundingClientRect();b.ox=e.clientX-r.left-b.x;b.oy=e.clientY-r.top-b.y;b.px=e.clientX;b.py=e.clientY;b.lx=b.ly=0;
+  });
+  el.addEventListener("pointermove",e=>{
+    if(ZG.dr!==b||!b.al)return;const r=$("#zch").getBoundingClientRect();
+    b.x=Math.max(4,Math.min(r.width-b.w-4,e.clientX-r.left-b.ox));b.y=Math.max(4,Math.min(r.height-b.h-4,e.clientY-r.top-b.oy));
+    b.lx=(e.clientX-b.px)*14;b.ly=(e.clientY-b.py)*14;b.px=e.clientX;b.py=e.clientY;
+    el.style.transform=`translate3d(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px,0)`;
+    const hp=hitPortal(b);$("#pt").classList.toggle("hot",hp===true);$("#pf").classList.toggle("hot",hp===false);
+  });
+  const rel=()=>{
+    if(ZG.dr!==b)return;ZG.dr=null;el.classList.remove("drag");$("#pt").classList.remove("hot");$("#pf").classList.remove("hot");
+    const hp=hitPortal(b);if(hp!==null){judgeZG(b,hp);return;}
+    if(Math.hypot(b.lx,b.ly)>12){b.vx=Math.max(-130,Math.min(130,b.lx));b.vy=Math.max(-130,Math.min(130,b.ly));}
+  };
+  el.addEventListener("pointerup",rel);el.addEventListener("pointercancel",rel);
+}
+function stepZG(ts){
+  if(!ZG.run)return;
+  const dt=Math.min(.033,(ts-(ZG.ts||ts))/1000);ZG.ts=ts;
+  if(!ZG.pau&&dt>0){
+    const ch=$("#zch"),W=ch.clientWidth||760,H=ch.clientHeight||520,al=ZG.bs.filter(b=>b.al);
+    for(const b of al){
+      if(b===ZG.dr)continue;b.x+=b.vx*dt;b.y+=b.vy*dt;
+      if(b.x<=6){b.x=6;b.vx=Math.abs(b.vx);}else if(b.x+b.w>=W-6){b.x=Math.max(6,W-b.w-6);b.vx=-Math.abs(b.vx);}
+      if(b.y<=6){b.y=6;b.vy=Math.abs(b.vy);}else if(b.y+b.h>=H-98){b.y=Math.max(6,H-b.h-98);b.vy=-Math.abs(b.vy);}
+    }
+    for(let i=0;i<al.length;i++){
+      const a=al[i];if(a===ZG.dr)continue;
+      for(let j=i+1;j<al.length;j++){
+        const b=al[j];if(b===ZG.dr)continue;
+        const ox=Math.min(a.x+a.w,b.x+b.w)-Math.max(a.x,b.x),oy=Math.min(a.y+a.h,b.y+b.h)-Math.max(a.y,b.y);
+        if(ox>0&&oy>0){
+          if(ox<oy){const s=a.x<b.x?-1:1;a.x+=s*ox*.5;b.x-=s*ox*.5;[a.vx,b.vx]=[b.vx,a.vx];}
+          else{const s=a.y<b.y?-1:1;a.y+=s*oy*.5;b.y-=s*oy*.5;[a.vy,b.vy]=[b.vy,a.vy];}
+        }
+      }
+    }
+    for(const b of al)if(b!==ZG.dr)b.el.style.transform=`translate3d(${b.x.toFixed(1)}px,${b.y.toFixed(1)}px,0)`;
+  }
+  ZG.raf=requestAnimationFrame(stepZG);
+}
+const startZG=()=>{if(ZG.run)return;if(!ZG.bs.length){drawZTh();initZG();}ZG.run=true;ZG.ts=performance.now();ZG.raf=requestAnimationFrame(stepZG);};
+const stopZG=()=>{ZG.run=false;if(ZG.raf){cancelAnimationFrame(ZG.raf);ZG.raf=null;}};
+$("#zpau").onclick=()=>{ZG.pau=!ZG.pau;updZH();};$("#zrst").onclick=()=>initZG();
+$("#zst").onclick=()=>{if(!ZG.sl||!ZG.sl.al)toast("Chạm chọn 1 thẻ trong khoang trước!");else judgeZG(ZG.sl,true);};
+$("#zsf").onclick=()=>{if(!ZG.sl||!ZG.sl.al)toast("Chạm chọn 1 thẻ trong khoang trước!");else judgeZG(ZG.sl,false);};
+
+/* ===== 8. NAVIGATION & PREFERENCES ===== */
+function go(v){
+  $$(".view").forEach(x=>x.classList.toggle("on",x.id==="v-"+v));
+  $$(".nb").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="zerog")startZG();else stopZG();
+  if(v==="exams"&&!curEx)selEx(curId);
+}
+$$(".nb").forEach(b=>b.onclick=()=>go(b.dataset.v));
+
+const applyP=()=>{
+  document.documentElement.classList.toggle("tv",!!S.p.tv);
+  document.documentElement.classList.toggle("dark",!!S.p.dk);
+  $("#btv").classList.toggle("on",!!S.p.tv);$("#bdk").textContent=S.p.dk?"☀️":"🌙";
+};
+$("#btv").onclick=()=>{S.p.tv=!S.p.tv;save();applyP();toast(S.p.tv?"Đã bật cỡ chữ Smart Tivi (20px)":"Đã tắt chế độ Smart Tivi (16px)");};
+$("#bdk").onclick=()=>{S.p.dk=!S.p.dk;save();applyP();};
+
+window.__SH9__={genBioExam,TOPICS,ZG_DECKS};
+applyP();drawTree();drawTopic();updProg();
+})();
+</script>
+</body>
+</html>
