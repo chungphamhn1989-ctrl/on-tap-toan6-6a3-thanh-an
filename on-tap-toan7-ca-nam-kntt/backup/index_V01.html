@@ -1,0 +1,2221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<meta name="description" content="Ôn Tập Toán 7 Cả Năm (Tập 1 & Tập 2 · 10 Chương) — SGK Kết nối tri thức với cuộc sống. 30 đề thi thử chuẩn ma trận, 10 phòng thí nghiệm SVG tương tác và Trạm Săn Bẫy Zero-G chạy Offline 100%. Biên soạn: Thầy Nguyễn Tiến Túc – THCS Thành An, Ninh Bình.">
+<title>Ôn Tập Toán 7 Cả Năm · SGK KNTT — THCS Thành An</title>
+<style>
+/* =========================================================================
+   DESIGN SYSTEM — WARM ACADEMIC PAPER & DEEP INDIGO/TEAL (100% ZERO-CDN)
+   Optimized for 65" Smart TV, Windows Laptop & Mobile (Light + Dark Mode)
+   ========================================================================= */
+:root{
+  --bg:#f6f5f0;
+  --sf:#ffffff;
+  --s2:#eef3f8;
+  --s3:#e2ebf4;
+  --in:#14213d;
+  --mu:#4a5a75;
+  --bd:#d5dfe9;
+  --bd2:#b7c7d9;
+  --p:#0f766e;
+  --pd:#0b5d57;
+  --pl:#e6f6f4;
+  --pb:#99ded6;
+  --ac:#d97706;
+  --ad:#b45309;
+  --al:#fef3c7;
+  --dg:#c81e1e;
+  --dl:#fde8e8;
+  --ok:#15803d;
+  --ol:#dcfce7;
+  --nv:#102542;
+  --nv2:#1b3a63;
+  --bl:#1d4ed8;
+  --bll:#dbeafe;
+  --sh:0 2px 10px rgba(20,33,61,.07),0 1px 2px rgba(20,33,61,.04);
+  --sh2:0 12px 32px rgba(15,23,42,.22);
+  --fs:16px;
+}
+html.dark{
+  --bg:#0d1523;
+  --sf:#162033;
+  --s2:#1f2c44;
+  --s3:#283956;
+  --in:#eef3f9;
+  --mu:#a3b5ce;
+  --bd:#2d3f5e;
+  --bd2:#41587d;
+  --p:#2dd4bf;
+  --pd:#14b8a6;
+  --pl:#11363d;
+  --pb:#1e5d66;
+  --ac:#f59e0b;
+  --ad:#fbbf24;
+  --al:#3b2d12;
+  --dg:#f87171;
+  --dl:#3c1d24;
+  --ok:#4ade80;
+  --ol:#133625;
+  --nv:#09101d;
+  --nv2:#132038;
+  --bl:#60a5fa;
+  --bll:#172b4d;
+  --sh:0 3px 16px rgba(0,0,0,.38);
+  --sh2:0 16px 40px rgba(0,0,0,.55);
+}
+html.tv{--fs:20px}
+*,*::before,*::after{box-sizing:border-box}
+html,body{
+  margin:0;padding:0;
+  background:var(--bg);color:var(--in);
+  font:400 var(--fs)/1.58 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  transition:background-color .2s ease,color .2s ease;
+}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+
+/* TOPBAR */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 100%);
+  color:#fff;
+  border-bottom:3px solid var(--ac);
+  box-shadow:0 3px 14px rgba(0,0,0,.22);
+}
+.topbar-in{
+  max-width:1280px;margin:0 auto;padding:9px 14px;
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:9px;margin-right:auto;min-width:0}
+.bmark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(145deg,#14b8a6,#0f766e);
+  color:#fff;display:grid;place-items:center;
+  font-weight:900;font-size:1em;letter-spacing:-.02em;flex-shrink:0;
+  box-shadow:0 3px 10px rgba(15,118,110,.4);
+}
+html.dark .bmark{color:#07151b}
+.brand h1{
+  margin:0;font-size:.98em;line-height:1.22;font-weight:800;letter-spacing:-.01em;
+  text-wrap:balance;
+}
+.brand small{display:block;font-size:.72em;color:#c3d7f0;margin-top:1px}
+.nav{display:flex;gap:5px;flex-wrap:wrap}
+.nb{
+  border:1px solid rgba(255,255,255,.2);
+  background:rgba(255,255,255,.08);
+  color:#e8f1fc;padding:6px 11px;border-radius:8px;
+  font-weight:700;font-size:.84em;white-space:nowrap;
+  transition:background-color .15s,border-color .15s,transform .12s;
+}
+.nb:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.nb.on{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 12px rgba(15,118,110,.35)}
+html.dark .nb.on,html.dark .bp,html.dark .ex.cur,html.dark .tc-b.on,html.dark .st-b.on,html.dark .opt.sel .ok-k{color:#07141d}
+.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ib{
+  border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.09);color:#fff;
+  padding:6px 10px;border-radius:8px;font-size:.83em;font-weight:700;
+  transition:background-color .15s,border-color .15s;
+}
+.ib:hover{background:rgba(255,255,255,.2)}
+.ib.on{background:var(--ac);border-color:var(--ac);color:#111}
+.pp{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);
+  padding:5px 11px;border-radius:99px;font-size:.8em;font-weight:700;
+  color:#d9faf4;white-space:nowrap;
+}
+
+/* LAYOUT & COMMON UI */
+.view{display:none;padding:18px 0 40px}.view.on{display:block}
+.card{
+  background:var(--sf);border:1px solid var(--bd);
+  border-radius:14px;padding:18px;box-shadow:var(--sh);
+}
+.hero{
+  background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 60%,#0f5c5b 100%);
+  color:#fff;border-radius:16px;padding:18px 20px;margin-bottom:16px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  box-shadow:var(--sh);
+}
+.hero h2{margin:0 0 4px;font-size:1.22em;line-height:1.28;text-wrap:balance}
+.hero p{margin:0;color:#d6e6f7;font-size:.88em;max-width:740px}
+.hero-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.htag{
+  font-size:.76em;font-weight:700;padding:3px 9px;border-radius:99px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fef3c7;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  padding:7px 13px;border-radius:9px;border:1px solid var(--bd2);
+  background:var(--sf);color:var(--in);font-weight:700;font-size:.86em;
+  transition:background-color .14s,border-color .14s,transform .1s;
+}
+.btn:hover{background:var(--s2);border-color:var(--p)}
+.btn:active{transform:translateY(1px)}
+.bp{background:var(--p);border-color:var(--p);color:#fff}
+.bp:hover{background:var(--pd);border-color:var(--pd);color:#fff}
+.ba{background:var(--ac);border-color:var(--ac);color:#fff}
+.ba:hover{background:var(--ad);border-color:var(--ad);color:#fff}
+.bdg{background:var(--dg);border-color:var(--dg);color:#fff}
+.bdg:hover{opacity:.92}
+.bsm{padding:5px 10px;font-size:.8em;border-radius:8px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sp{justify-content:space-between}
+.mt{margin-top:12px}
+.muted{color:var(--mu);font-size:.88em}
+.badge{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:2px 8px;border-radius:99px;font-size:.75em;font-weight:800;
+  background:var(--pl);color:var(--p);border:1px solid var(--pb);
+}
+.badge-hk2{background:var(--bll);color:var(--bl);border-color:var(--bl)}
+.badge-nb{background:var(--ol);color:var(--ok);border-color:var(--ok)}
+.badge-th{background:var(--al);color:var(--ad);border-color:var(--ac)}
+.badge-vd{background:var(--dl);color:var(--dg);border-color:var(--dg)}
+
+/* EXAM MODULE */
+.ex-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.flt{display:flex;gap:5px;flex-wrap:wrap}
+.fb{
+  border:1px solid var(--bd);background:var(--s2);color:var(--mu);
+  padding:5px 11px;border-radius:99px;font-size:.8em;font-weight:700;
+}
+.fb.on{background:var(--p);border-color:var(--p);color:#fff}
+html.dark .fb.on{color:#07141d}
+.ex-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));
+  gap:7px;margin-bottom:14px;
+}
+.ex{
+  border:1.5px solid var(--bd);background:var(--sf);border-radius:10px;
+  padding:7px 6px;text-align:center;transition:all .14s;position:relative;
+}
+.ex:hover{border-color:var(--p);transform:translateY(-1px)}
+.ex b{display:block;font-size:.86em}
+.ex small{display:block;font-size:.71em;color:var(--mu);margin-top:2px}
+.ex.hk2{border-top:3px solid var(--bl)}
+.ex.hk1{border-top:3px solid var(--p)}
+.ex.cur{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 12px rgba(15,118,110,.3)}
+.ex.cur small{color:inherit;opacity:.9}
+.ex.done{background:var(--ol);border-color:var(--ok)}
+.ex.done.cur{background:var(--p);border-color:var(--p);color:#fff}
+.ex.draft{background:var(--al);border-color:var(--ac)}
+
+.ex-head{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding-bottom:12px;border-bottom:2px solid var(--bd);margin-bottom:14px;
+}
+.timer{
+  font-variant-numeric:tabular-nums;font-weight:900;font-size:1.15em;
+  padding:5px 12px;border-radius:10px;background:var(--s2);border:1.5px solid var(--bd2);
+}
+.timer.warn{background:var(--dl);border-color:var(--dg);color:var(--dg);animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.65}}
+
+.sec-title{
+  margin:18px 0 10px;padding:8px 12px;border-radius:10px;
+  background:var(--s2);border-left:4px solid var(--p);
+  font-size:1.02em;font-weight:800;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;
+}
+.q-item{
+  border:1px solid var(--bd);border-radius:12px;padding:13px 15px;margin-bottom:11px;
+  background:var(--sf);
+}
+.q-item.ok{border-color:var(--ok);background:var(--ol)}
+.q-item.bad{border-color:var(--dg);background:var(--dl)}
+.q-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:8px}
+.q-txt{font-weight:600;line-height:1.52}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+@media(max-width:680px){.opts{grid-template-columns:1fr}}
+.opt{
+  display:flex;align-items:center;gap:9px;text-align:left;
+  padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd);
+  background:var(--sf);transition:all .12s;
+}
+.opt:hover{border-color:var(--p);background:var(--pl)}
+.ok-k{
+  width:26px;height:26px;border-radius:7px;background:var(--s2);
+  display:grid;place-items:center;font-weight:800;font-size:.84em;flex-shrink:0;
+}
+.opt.sel{border-color:var(--p);background:var(--pl)}
+.opt.sel .ok-k{background:var(--p);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--ol)}
+.opt.right .ok-k{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--dg);background:var(--dl)}
+.opt.wrong .ok-k{background:var(--dg);color:#fff}
+.exp-box{
+  margin-top:9px;padding:9px 12px;border-radius:9px;
+  background:var(--s2);border-left:3px solid var(--p);font-size:.88em;
+}
+.tl-item{
+  border:1px solid var(--bd);border-radius:12px;padding:14px 16px;margin-bottom:13px;
+  background:var(--sf);
+}
+.tl-sol{
+  margin-top:10px;padding:12px 14px;border-radius:10px;
+  background:var(--s2);border-left:4px solid var(--ac);font-size:.9em;display:none;
+}
+.tl-sol.open{display:block}
+.tl-grade{
+  margin-top:10px;padding:8px 12px;border-radius:9px;background:var(--pl);
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.86em;font-weight:700;
+}
+.tl-grade input[type=range]{flex:1;min-width:140px;accent-color:var(--p)}
+.svg-wrap{
+  margin:10px 0;padding:10px;border-radius:11px;
+  background:var(--s2);border:1px solid var(--bd);
+  display:flex;justify-content:center;align-items:center;overflow-x:auto;
+}
+.svg-wrap svg{max-width:100%;height:auto;display:block}
+
+.res-box{
+  margin-top:14px;padding:16px;border-radius:14px;
+  background:linear-gradient(135deg,var(--pl) 0%,var(--s2) 100%);
+  border:2px solid var(--p);
+}
+.code-pill{
+  font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  background:var(--sf);border:1.5px solid var(--bd2);border-radius:9px;
+  padding:8px 12px;font-weight:800;font-size:.92em;word-break:break-all;
+  margin:8px 0;display:inline-block;
+}
+
+/* CHAPTERS MODULE */
+.ch-lay{display:grid;grid-template-columns:285px minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.ch-lay{grid-template-columns:1fr}}
+.ch-side{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow-y:auto;padding:14px}
+@media(max-width:900px){.ch-side{position:static;max-height:none}}
+.srch{
+  width:100%;padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd2);
+  background:var(--s2);margin-bottom:10px;font-size:.88em;
+}
+.term-hd{
+  font-size:.76em;font-weight:900;text-transform:uppercase;letter-spacing:.05em;
+  color:var(--mu);padding:6px 8px;margin:8px 0 4px;border-radius:7px;background:var(--s2);
+  display:flex;justify-content:space-between;align-items:center;cursor:pointer;
+}
+.ch-btn{
+  width:100%;text-align:left;padding:8px 10px;margin-bottom:4px;
+  border:1px solid transparent;border-radius:9px;background:transparent;
+  display:flex;align-items:flex-start;gap:8px;font-size:.85em;font-weight:600;
+}
+.ch-btn:hover{background:var(--s2);border-color:var(--bd)}
+.ch-btn.on{background:var(--pl);border-color:var(--p);color:var(--p);font-weight:800}
+.ch-num{
+  font-size:.74em;font-weight:900;padding:2px 6px;border-radius:6px;
+  background:var(--s3);color:var(--in);flex-shrink:0;margin-top:1px;
+}
+.ch-btn.on .ch-num{background:var(--p);color:#fff}
+html.dark .ch-btn.on .ch-num{color:#07141d}
+.st-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 14px;border-bottom:2px solid var(--bd);padding-bottom:10px}
+.st-b{
+  padding:7px 13px;border-radius:9px;border:1px solid var(--bd);
+  background:var(--s2);font-weight:700;font-size:.86em;
+}
+.st-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.dial{
+  display:grid;gap:8px;padding:13px 15px;border-radius:12px;
+  background:var(--s2);border-left:4px solid var(--ac);margin-bottom:14px;font-size:.92em;
+}
+.dial-line b{color:var(--p)}
+.dial-line.bi b{color:var(--ad)}
+.k-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:11px;margin-bottom:14px}
+.k-card{
+  padding:13px 14px;border-radius:11px;background:var(--s2);border:1px solid var(--bd);
+}
+.k-card h4{margin:0 0 6px;font-size:.95em;color:var(--p)}
+.k-card ul{margin:0;padding-left:18px;font-size:.88em}
+.k-card li{margin-bottom:4px}
+.trap-box{
+  padding:13px 15px;border-radius:12px;background:var(--dl);
+  border:1.5px solid var(--dg);margin-bottom:14px;font-size:.9em;
+}
+.trap-box h4{margin:0 0 5px;color:var(--dg)}
+.lab-box{
+  padding:15px;border-radius:13px;background:var(--sf);
+  border:2px solid var(--p);margin-bottom:14px;
+}
+.lab-box h4{margin:0 0 8px;color:var(--p);font-size:1em}
+.lab-ctrl{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:.86em;font-weight:700}
+.lab-ctrl label{display:flex;align-items:center;gap:6px;background:var(--s2);padding:5px 10px;border-radius:8px;border:1px solid var(--bd)}
+.lab-ctrl input[type=range]{width:110px;accent-color:var(--p)}
+.lab-out{
+  padding:9px 12px;border-radius:9px;background:var(--pl);
+  font-weight:700;font-size:.88em;margin-top:8px;
+}
+.hl{background:#fde047;color:#111;padding:0 2px;border-radius:3px}
+
+/* FLASHCARD 3D */
+.fc-stage{perspective:1000px;max-width:560px;margin:14px auto}
+.fc-card{
+  position:relative;min-height:220px;transform-style:preserve-3d;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1);cursor:pointer;
+}
+.fc-card.flip{transform:rotateY(180deg)}
+.fc-face{
+  position:absolute;inset:0;backface-visibility:hidden;
+  border-radius:16px;padding:22px;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;text-align:center;
+  border:2px solid var(--p);background:var(--sf);box-shadow:var(--sh);
+}
+.fc-back{transform:rotateY(180deg);background:var(--pl)}
+.fc-q{font-size:1.08em;font-weight:800;line-height:1.45}
+
+/* ZERO-G MODULE */
+.zg-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.zg-decks{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tc-b{
+  padding:6px 11px;border-radius:9px;border:1px solid var(--bd);
+  background:var(--s2);font-size:.82em;font-weight:700;
+}
+.tc-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.zg-arena{
+  position:relative;height:470px;border-radius:16px;overflow:hidden;
+  background:radial-gradient(circle at 20% 25%,rgba(45,212,191,.16),transparent 42%),
+             radial-gradient(circle at 82% 20%,rgba(245,158,11,.14),transparent 40%),
+             linear-gradient(180deg,#0b172a 0%,#122542 100%);
+  border:2px solid var(--bd2);touch-action:none;user-select:none;
+}
+.zg-card{
+  position:absolute;width:215px;padding:10px 12px;border-radius:12px;
+  background:rgba(255,255,255,.95);color:#102542;
+  border:2px solid #94a3b8;box-shadow:0 8px 20px rgba(0,0,0,.35);
+  font-size:.82em;font-weight:700;line-height:1.38;cursor:grab;
+  transition:border-color .15s,box-shadow .15s;
+}
+html.dark .zg-card{background:#1b2a44;color:#f1f5f9;border-color:#475569}
+.zg-card.sel{border-color:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.45),0 10px 24px rgba(0,0,0,.45);z-index:10}
+.zg-card.drag{cursor:grabbing;z-index:20;transform:scale(1.04)}
+.zg-gates{
+  position:absolute;left:12px;right:12px;bottom:12px;
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;pointer-events:none;
+}
+.zg-gate{
+  padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:.86em;
+  border:2px dashed rgba(255,255,255,.45);color:#fff;transition:all .15s;
+}
+.zg-gate.g-ok{background:rgba(21,128,61,.38);border-color:#4ade80}
+.zg-gate.g-bad{background:rgba(200,30,30,.38);border-color:#f87171}
+.zg-gate.hot{transform:scale(1.03);box-shadow:0 0 24px rgba(255,255,255,.55);background:rgba(255,255,255,.25)}
+.zg-fb{
+  margin-top:10px;padding:10px 14px;border-radius:10px;
+  background:var(--s2);border-left:4px solid var(--p);font-weight:700;font-size:.9em;min-height:46px;
+}
+.zg-fb.ok{background:var(--ol);border-color:var(--ok);color:var(--ok)}
+.zg-fb.bad{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+
+/* MODAL & TOAST */
+.modal-bg{
+  position:fixed;inset:0;background:rgba(9,16,29,.68);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:16px;
+}
+.modal-bg.open{display:flex}
+.modal{
+  background:var(--sf);color:var(--in);border:1.5px solid var(--bd2);
+  border-radius:16px;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;
+  padding:20px;box-shadow:var(--sh2);
+}
+.toast{
+  position:fixed;right:18px;bottom:18px;z-index:99;
+  background:var(--nv);color:#fff;padding:10px 16px;border-radius:10px;
+  border-left:4px solid var(--ac);box-shadow:var(--sh2);font-weight:700;font-size:.88em;
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:all .22s;
+}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* FOOTER */
+footer{
+  margin-top:24px;padding:18px 16px;text-align:center;
+  border-top:2px solid var(--bd);background:var(--sf);color:var(--mu);font-size:.84em;
+}
+footer b{color:var(--in)}
+
+/* PRINT A4 */
+@media print{
+  .no-p,.topbar,footer,.ex-bar,.ex-grid,.res-box .no-p{display:none!important}
+  body{background:#fff!important;color:#000!important;font-size:12pt!important}
+  .view{display:none!important}.view#v-exam{display:block!important;padding:0!important}
+  .card,.q-item,.tl-item{box-shadow:none!important;border-color:#999!important;break-inside:avoid}
+  .tl-sol{display:none!important}
+}
+@media(max-width:640px){
+  .topbar-in{padding:8px 10px}
+  .brand h1{font-size:.9em}
+  .nb{padding:5px 9px;font-size:.79em}
+  .zg-arena{height:430px}
+  .zg-card{width:176px;font-size:.76em}
+}
+</style>
+</head>
+<body>
+<header class="topbar no-p">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="bmark" aria-hidden="true">T7</div>
+      <div>
+        <h1>Ôn Tập Toán 7 Cả Năm · SGK KNTT</h1>
+        <small>Thầy Nguyễn Tiến Túc · THCS Thành An, Ninh Bình</small>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Phân hệ chính">
+      <button class="nb on" data-v="exam">📝 30 Đề Thi Thử</button>
+      <button class="nb" data-v="chap">📚 Ôn 10 Chương SGK</button>
+      <button class="nb" data-v="zerog">🚀 Săn Bẫy Zero-G</button>
+    </nav>
+    <div class="tools">
+      <span class="pp" id="prog-pill">Đã nộp: 0/30</span>
+      <button class="ib" id="btn-tv" title="Chế độ Smart Tivi (20px)">📺 Tivi</button>
+      <button class="ib" id="btn-dark" title="Đổi giao diện Sáng / Tối">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- PHÂN HỆ 1: 30 ĐỀ THI THỬ -->
+  <section class="view on" id="v-exam">
+    <div class="hero no-p">
+      <div>
+        <h2>Bộ 30 Đề Thi Thử Toán 7 Cả Năm (HK1 &amp; HK2 · 90 Phút)</h2>
+        <p>Đồng hành cùng <b>Thầy Túc Thông Thái &amp; Bi Tò Mò</b>. Đề 01–15 ôn trọng tâm Học kì I (Ch.I–V), Đề 16–30 ôn Học kì II &amp; Tổng hợp Cả năm (Ch.VI–X).</p>
+        <div class="hero-tags">
+          <span class="htag">3,0đ Trắc nghiệm (12 câu)</span>
+          <span class="htag">7,0đ Tự luận (5 bài + SVG)</span>
+          <span class="htag">Chạy Offline 100%</span>
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn ba" id="btn-open-decode">📥 Tra cứu mã báo cáo</button>
+        <button class="btn" id="btn-print">🖨️ In đề A4</button>
+      </div>
+    </div>
+
+    <div class="card no-p" style="margin-bottom:14px">
+      <div class="ex-bar">
+        <div class="flt" id="ex-filters">
+          <button class="fb on" data-f="all">Tất cả 30 đề</button>
+          <button class="fb" data-f="hk1">15 Đề HK1</button>
+          <button class="fb" data-f="hk2">15 Đề HK2</button>
+          <button class="fb" data-f="todo">Chưa làm</button>
+          <button class="fb" data-f="done">Đã nộp</button>
+        </div>
+        <span class="muted" id="ex-stat">Chọn mã đề để bắt đầu làm bài</span>
+      </div>
+      <div class="ex-grid" id="ex-grid"></div>
+    </div>
+
+    <div class="card" id="ex-paper"></div>
+  </section>
+
+  <!-- PHÂN HỆ 2: ÔN 10 CHƯƠNG SGK -->
+  <section class="view" id="v-chap">
+    <div class="hero no-p">
+      <div>
+        <h2>Ôn Tập 10 Chương Toán 7 · SGK Kết Nối Tri Thức</h2>
+        <p>Đầy đủ Tập 1 (Chương I–V) và Tập 2 (Chương VI–X) với 10 Phòng thí nghiệm SVG tương tác trực tiếp, bài tập 3 cấp độ và thẻ lật 3D.</p>
+      </div>
+    </div>
+    <div class="ch-lay">
+      <aside class="card ch-side no-p">
+        <input type="search" class="srch" id="ch-search" placeholder="🔍 Tìm công thức, định lí, từ khóa..." aria-label="Tìm kiếm trong 10 chương">
+        <div id="ch-tree"></div>
+      </aside>
+      <div class="card" id="ch-main"></div>
+    </div>
+  </section>
+
+  <!-- PHÂN HỆ 3: TRẠM SĂN BẪY ZERO-G -->
+  <section class="view" id="v-zerog">
+    <div class="hero no-p">
+      <div>
+        <h2>Trạm Săn Bẫy Phi Trọng Lực (Zero-G · g = 0)</h2>
+        <p>Kéo thả hoặc bấm nút để phân loại 50 mệnh đề Toán 7 vào đúng cổng! Đúng cổng nhận <b>+100 × Combo</b>, sai cổng bị đẩy bật lại.</p>
+      </div>
+      <div class="row">
+        <button class="btn ba" id="zg-pause">⏸ Tạm dừng</button>
+        <button class="btn" id="zg-reset">↻ Chơi lại</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="zg-decks" id="zg-decks"></div>
+      <div class="zg-bar">
+        <div class="row">
+          <span class="badge" id="zg-score">Điểm: 0</span>
+          <span class="badge badge-th" id="zg-combo">Combo: x1</span>
+          <span class="badge badge-nb" id="zg-left">Còn lại: 10 thẻ</span>
+        </div>
+        <span class="muted">Chọn 1 thẻ rồi kéo xuống cổng hoặc dùng 2 nút bên dưới</span>
+      </div>
+      <div class="zg-arena" id="zg-arena">
+        <div class="zg-gates">
+          <div class="zg-gate g-ok" id="gate-ok">✅ CỔNG CHUẨN XÁC (ĐÚNG)</div>
+          <div class="zg-gate g-bad" id="gate-bad">⚠️ CỔNG CẢM BẪY (SAI)</div>
+        </div>
+      </div>
+      <div class="row sp mt">
+        <button class="btn bp" id="zg-send-ok" style="flex:1">✅ Đưa thẻ chọn vào CỔNG ĐÚNG</button>
+        <button class="btn bdg" id="zg-send-bad" style="flex:1">⚠️ Đưa thẻ chọn vào CỔNG BẪY (SAI)</button>
+      </div>
+      <div class="zg-fb" id="zg-fb">🚀 Sẵn sàng! Chạm hoặc kéo một thẻ mệnh đề đang trôi để phân loại.</div>
+    </div>
+  </section>
+</main>
+
+<footer class="no-p">
+  <div><b>Ôn Tập Toán 7 Cả Năm · SGK Kết nối tri thức với cuộc sống</b> — Chạy Offline 100% (Zero-CDN)</div>
+  <div style="margin-top:4px">Biên soạn &amp; Trao tặng: <b>Thầy giáo Nguyễn Tiến Túc</b> — Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình</div>
+</footer>
+
+<!-- MODAL: LUYỆN CÂU SAI -->
+<div class="modal-bg no-p" id="m-drill" role="dialog" aria-modal="true" aria-labelledby="m-drill-t">
+  <div class="modal">
+    <div class="row sp" style="margin-bottom:10px">
+      <h3 id="m-drill-t" style="margin:0">🎯 Luyện Lại Câu Sai Có Mục Tiêu</h3>
+      <button class="btn bsm" data-close="m-drill">✕ Đóng</button>
+    </div>
+    <div id="m-drill-body"></div>
+  </div>
+</div>
+
+<!-- MODAL: TRA CỨU MÃ BÁO CÁO -->
+<div class="modal-bg no-p" id="m-decode" role="dialog" aria-modal="true" aria-labelledby="m-dec-t">
+  <div class="modal">
+    <div class="row sp" style="margin-bottom:10px">
+      <h3 id="m-dec-t" style="margin:0">📥 Tra Cứu Mã Báo Cáo Zalo (Offline)</h3>
+      <button class="btn bsm" data-close="m-decode">✕ Đóng</button>
+    </div>
+    <p class="muted" style="margin-top:0">Dán mã học sinh gửi (VD: <code>T7-DE01-2.75D-TL6.00-SAI:C4,C9</code>) để giải mã ngay điểm số và mở đúng đề thi.</p>
+    <div class="row">
+      <input type="text" id="dec-in" class="srch" style="margin:0;flex:1" placeholder="Dán mã báo cáo vào đây...">
+      <button class="btn bp" id="dec-go">Giải mã</button>
+    </div>
+    <div id="dec-out" class="mt"></div>
+  </div>
+</div>
+
+<div class="toast no-p" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(()=>{
+"use strict";
+/* =========================================================================
+   PART 1: SEEDED PRNG, MATH HELPERS & DYNAMIC EXAM SVGs (DARK-MODE SAFE)
+   ========================================================================= */
+function mulberry32(a){
+  return function(){
+    a|=0;a=a+0x6D2B79F5|0;
+    let t=Math.imul(a^a>>>15,1|a);
+    t=t+Math.imul(t^t>>>7,61|t)^t;
+    return((t^t>>>14)>>>0)/4294967296;
+  };
+}
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){let t=a%b;a=b;b=t;}return a||1;};
+const fmtFrac=(n,d)=>{
+  if(d<0){n=-n;d=-d;}
+  const g=gcd(n,d);n/=g;d/=g;
+  return d===1?String(n):`${n}/${d}`;
+};
+const pick=(r,arr)=>arr[Math.floor(r()*arr.length)];
+const rInt=(r,lo,hi)=>lo+Math.floor(r()*(hi-lo+1));
+function shuffle(r,arr){
+  const a=arr.slice();
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(r()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+function makeMC(r,ch,lvl,q,ansStr,wrongs,exp){
+  const uniq=[ansStr];
+  for(const w of wrongs){
+    const s=String(w);
+    if(s && !uniq.includes(s)) uniq.push(s);
+    if(uniq.length===4) break;
+  }
+  let guard=1;
+  while(uniq.length<4){
+    const cand=String(guard++);
+    if(!uniq.includes(cand)) uniq.push(cand);
+  }
+  const opts=shuffle(r,uniq);
+  return {ch,lvl,q,opts,ans:opts.indexOf(ansStr),exp};
+}
+function escHtml(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+
+/* Exam SVG Generators (use CSS vars for automatic Light/Dark contrast) */
+function svgPieChart(pcts,labels){
+  const cols=["#0f766e","#d97706","#2563eb","#dc2626"];
+  let ang=-90,paths="",legs="";
+  const cx=115,cy=105,R=82;
+  pcts.forEach((p,i)=>{
+    const sweep=p*3.6;
+    const a1=ang*Math.PI/180,a2=(ang+sweep)*Math.PI/180;
+    const x1=cx+R*Math.cos(a1),y1=cy+R*Math.sin(a1);
+    const x2=cx+R*Math.cos(a2),y2=cy+R*Math.sin(a2);
+    const la=sweep>180?1:0;
+    const mid=(ang+sweep/2)*Math.PI/180;
+    const tx=cx+R*0.62*Math.cos(mid),ty=cy+R*0.62*Math.sin(mid);
+    paths+=`<path d="M${cx},${cy} L${x1.toFixed(1)},${y1.toFixed(1)} A${R},${R} 0 ${la},1 ${x2.toFixed(1)},${y2.toFixed(1)} Z" fill="${cols[i]}" stroke="var(--sf)" stroke-width="2"/>`;
+    if(p>=10) paths+=`<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" fill="#fff" font-size="12" font-weight="800" text-anchor="middle" dominant-baseline="middle">${p}%</text>`;
+    legs+=`<rect x="225" y="${35+i*36}" width="14" height="14" rx="3" fill="${cols[i]}"/>`
+         +`<text x="247" y="${46+i*36}" fill="var(--in)" font-size="13" font-weight="700">${labels[i]} (${p}%)</text>`;
+    ang+=sweep;
+  });
+  return `<svg viewBox="0 0 400 210" width="400" height="210" role="img" aria-label="Biểu đồ hình quạt tròn">${paths}${legs}</svg>`;
+}
+
+function svgParallelAngles(ang){
+  const rad=ang*Math.PI/180;
+  const dx=110/Math.tan(rad);
+  const x1=180-dx*0.65,y1=25,x2=180+dx*0.85,y2=175;
+  return `<svg viewBox="0 0 380 200" width="380" height="200" role="img" aria-label="Hai đường thẳng song song bị cắt bởi cát tuyến">
+    <line x1="30" y1="65" x2="350" y2="65" stroke="var(--p)" stroke-width="2.6"/>
+    <line x1="30" y1="140" x2="350" y2="140" stroke="var(--p)" stroke-width="2.6"/>
+    <line x1="${x1.toFixed(1)}" y1="${y1}" x2="${x2.toFixed(1)}" y2="${y2}" stroke="var(--ac)" stroke-width="2.4"/>
+    <text x="336" y="57" fill="var(--p)" font-size="14" font-weight="800">a</text>
+    <text x="336" y="132" fill="var(--p)" font-size="14" font-weight="800">b</text>
+    <text x="150" y="57" fill="var(--in)" font-size="13" font-weight="800">A₁ = ${ang}°</text>
+    <text x="195" y="158" fill="var(--in)" font-size="13" font-weight="800">B₁ = ?</text>
+    <text x="135" y="158" fill="var(--mu)" font-size="12" font-weight="700">B₂</text>
+    <circle cx="${(180-dx*0.28).toFixed(1)}" cy="65" r="3.5" fill="var(--dg)"/>
+    <circle cx="${(180+dx*0.42).toFixed(1)}" cy="140" r="3.5" fill="var(--dg)"/>
+    <text x="18" y="190" fill="var(--mu)" font-size="12" font-weight="700">Cho a // b, góc A₁ = ${ang}°</text>
+  </svg>`;
+}
+
+function svgIsoTriangle(ab,bc,labelTop="A",labelL="B",labelR="C"){
+  return `<svg viewBox="0 0 340 200" width="340" height="200" role="img" aria-label="Tam giác cân và tia phân giác">
+    <polygon points="170,22 65,168 275,168" fill="var(--pl)" stroke="var(--p)" stroke-width="2.6"/>
+    <line x1="170" y1="22" x2="170" y2="168" stroke="var(--ac)" stroke-width="2.2" stroke-dasharray="6,4"/>
+    <rect x="170" y="156" width="12" height="12" fill="none" stroke="var(--ac)" stroke-width="1.8"/>
+    <text x="170" y="16" fill="var(--in)" font-size="14" font-weight="800" text-anchor="middle">${labelTop}</text>
+    <text x="52" y="176" fill="var(--in)" font-size="14" font-weight="800">${labelL}</text>
+    <text x="282" y="176" fill="var(--in)" font-size="14" font-weight="800">${labelR}</text>
+    <text x="170" y="186" fill="var(--ac)" font-size="14" font-weight="800" text-anchor="middle">H</text>
+    <text x="95" y="96" fill="var(--p)" font-size="12" font-weight="700">${ab} cm</text>
+    <text x="224" y="96" fill="var(--p)" font-size="12" font-weight="700">${ab} cm</text>
+    <text x="218" y="184" fill="var(--mu)" font-size="12" font-weight="700">BC = ${bc} cm</text>
+  </svg>`;
+}
+
+function svgPrismBox(a,b,h){
+  return `<svg viewBox="0 0 360 200" width="360" height="200" role="img" aria-label="Hình hộp chữ nhật">
+    <polygon points="65,75 215,75 215,165 65,165" fill="var(--pl)" stroke="var(--p)" stroke-width="2.4"/>
+    <polygon points="65,75 115,38 265,38 215,75" fill="var(--bll)" stroke="var(--p)" stroke-width="2.2"/>
+    <polygon points="215,75 265,38 265,128 215,165" fill="var(--s3)" stroke="var(--p)" stroke-width="2.2"/>
+    <line x1="115" y1="38" x2="115" y2="128" stroke="var(--mu)" stroke-width="1.6" stroke-dasharray="5,4"/>
+    <line x1="115" y1="128" x2="65" y2="165" stroke="var(--mu)" stroke-width="1.6" stroke-dasharray="5,4"/>
+    <line x1="115" y1="128" x2="265" y2="128" stroke="var(--mu)" stroke-width="1.6" stroke-dasharray="5,4"/>
+    <text x="140" y="184" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">a = ${a} cm</text>
+    <text x="262" y="156" fill="var(--ac)" font-size="13" font-weight="800">b = ${b} cm</text>
+    <text x="275" y="88" fill="var(--dg)" font-size="13" font-weight="800">h = ${h} cm</text>
+  </svg>`;
+}
+
+/* =========================================================================
+   PART 2: 30-EXAM SEEDED GENERATOR (DE01–DE15 HK1 | DE16–DE30 HK2/TỔNG HỢP)
+   ========================================================================= */
+function genHK1Question(r,idx){
+  if(idx===0){
+    const d=pick(r,[3,4,5,6,7,8]);
+    const n=rInt(r,1,d-1);
+    const ans=`-${n}/${d}`;
+    return makeMC(r,"Ch.I","NB",
+      `Số đối của số hữu tỉ ${n}/${d} là:`,
+      ans,[`${d}/${n}`,`-${d}/${n}`,`${n}/${d}`],
+      `Hai số hữu tỉ đối nhau có tổng bằng 0, nên số đối của ${n}/${d} là -${n}/${d}.`);
+  }
+  if(idx===1){
+    const base=pick(r,[2,3,5]);
+    const m=rInt(r,2,4),k=rInt(r,2,3);
+    const ans=`${base}^${m+k}`;
+    return makeMC(r,"Ch.I","NB",
+      `Kết quả phép tính ${base}^${m} · ${base}^${k} viết dưới dạng một lũy thừa là:`,
+      ans,[`${base}^${m*k}`,`${base*2}^${m+k}`,`${base}^${Math.abs(m-k)||1}`],
+      `Khi nhân hai lũy thừa cùng cơ số, ta giữ nguyên cơ số và cộng hai số mũ: ${base}^${m} · ${base}^${k} = ${base}^(${m}+${k}) = ${base}^${m+k}.`);
+  }
+  if(idx===2){
+    const irrs=["√2","√3","√5","√7","√11"];
+    const x=pick(r,irrs);
+    return makeMC(r,"Ch.II","NB",
+      `Trong các số sau đây, số nào là số vô tỉ?`,
+      x,["-3/4","0,25","√9"],
+      `${x} là số thập phân vô hạn không tuần hoàn nên là số vô tỉ; còn -3/4, 0,25 và √9 = 3 đều là số hữu tỉ.`);
+  }
+  if(idx===3){
+    const k=rInt(r,4,15);
+    const sq=k*k;
+    return makeMC(r,"Ch.II","NB",
+      `Căn bậc hai số học của ${sq} là:`,
+      String(k),[`-${k}`,`±${k}`,String(sq/2)],
+      `Căn bậc hai số học của số không âm a là số KHÔNG ÂM x sao cho x² = a. Vì ${k} > 0 và ${k}² = ${sq} nên √${sq} = ${k}.`);
+  }
+  if(idx===4){
+    const n=rInt(r,2,9),d=pick(r,[3,5,7]);
+    const ans=fmtFrac(n,d);
+    return makeMC(r,"Ch.II","TH",
+      `Giá trị của biểu thức |-${ans}| là:`,
+      ans,[`-${ans}`,fmtFrac(d,n),`0`],
+      `Giá trị tuyệt đối của một số thực âm bằng số đối của nó: |-${ans}| = ${ans} > 0.`);
+  }
+  if(idx===5){
+    const a=rInt(r,35,140);
+    const b=180-a;
+    return makeMC(r,"Ch.III","NB",
+      `Cho hai góc xOy và yOz kề bù. Biết góc xOy = ${a}°, số đo góc yOz là:`,
+      `${b}°`,[`${a}°`,`${Math.abs(90-a)||15}°`,`${180+a}°`],
+      `Hai góc kề bù có tổng số đo bằng 180°, suy ra góc yOz = 180° - ${a}° = ${b}°.`);
+  }
+  if(idx===6){
+    const a=rInt(r,40,135);
+    return makeMC(r,"Ch.III","TH",
+      `Đường thẳng c cắt hai đường thẳng song song a và b tạo ra một góc so le trong bằng ${a}°. Góc so le trong còn lại có số đo là:`,
+      `${a}°`,[`${180-a}°`,`${90}°`,`${Math.round(a/2)}°`],
+      `Nếu một đường thẳng cắt hai đường thẳng song song thì hai góc so le trong bằng nhau, nên góc còn lại cũng bằng ${a}°.`);
+  }
+  if(idx===7){
+    const half=rInt(r,22,74);
+    const full=half*2;
+    return makeMC(r,"Ch.III","NB",
+      `Tia Oz là tia phân giác của góc xOy = ${full}°. Số đo góc xOz là:`,
+      `${half}°`,[`${full}°`,`${180-full}°`,`${half+10}°`],
+      `Tia phân giác chia góc thành hai góc bằng nhau: góc xOz = ${full}° : 2 = ${half}°.`);
+  }
+  if(idx===8){
+    const a=rInt(r,35,75),b=rInt(r,40,75);
+    const c=180-a-b;
+    return makeMC(r,"Ch.IV","TH",
+      `Tam giác ABC có góc A = ${a}°, góc B = ${b}°. Số đo góc C là:`,
+      `${c}°`,[`${a+b}°`,`${Math.abs(a-b)+20}°`,`${90-a>0?90-a:c+15}°`],
+      `Tổng ba góc trong một tam giác bằng 180° nên góc C = 180° - (${a}° + ${b}°) = ${c}°.`);
+  }
+  if(idx===9){
+    const bank=[
+      ["Nếu ba cạnh của tam giác này bằng ba cạnh của tam giác kia thì hai tam giác đó bằng nhau theo trường hợp:","c.c.c",["c.g.c","g.c.g","g.g.g"],"Ba cạnh tương ứng bằng nhau là trường hợp cạnh – cạnh – cạnh (c.c.c)."],
+      ["Nếu hai cạnh và góc xen giữa của tam giác này bằng hai cạnh và góc xen giữa của tam giác kia thì hai tam giác bằng nhau theo trường hợp:","c.g.c",["c.c.c","g.c.g","cạnh huyền – góc nhọn"],"Hai cạnh và góc xen giữa tương ứng bằng nhau là trường hợp c.g.c."],
+      ["Nếu một cạnh và hai góc kề của tam giác này bằng một cạnh và hai góc kề của tam giác kia thì hai tam giác bằng nhau theo trường hợp:","g.c.g",["c.c.c","c.g.c","g.g.g"],"Một cạnh và hai góc kề tương ứng bằng nhau là trường hợp g.c.g."]
+    ];
+    const [q,a,ws,e]=pick(r,bank);
+    return makeMC(r,"Ch.IV","NB",q,a,ws,e);
+  }
+  if(idx===10){
+    const top=pick(r,[40,50,60,70,80,100]);
+    const base=(180-top)/2;
+    return makeMC(r,"Ch.IV","TH",
+      `Tam giác ABC cân tại A có góc ở đỉnh A = ${top}°. Số đo góc ở đáy B là:`,
+      `${base}°`,[`${top}°`,`${180-top}°`,`${top/2}°`],
+      `Trong tam giác cân tại A, góc B = góc C = (180° - góc A)/2 = (180° - ${top}°)/2 = ${base}°.`);
+  }
+  const p1=pick(r,[20,25,30,35]),p2=pick(r,[15,20,25]),p3=pick(r,[20,25]);
+  const p4=100-p1-p2-p3;
+  return makeMC(r,"Ch.V","TH",
+    `Biểu đồ hình quạt tròn biểu diễn tỉ lệ học sinh lớp 7 tham gia 4 CLB: Toán (${p1}%), Tin học (${p2}%), Văn nghệ (${p3}%), Thể thao. Tỉ lệ phần trăm học sinh tham gia CLB Thể thao là:`,
+    `${p4}%`,[`${p4+5}%`,`${p4-5}%`,`${p1+p2}%`],
+    `Tổng tỉ lệ các hình quạt tròn luôn bằng 100%, nên CLB Thể thao chiếm 100% - (${p1}% + ${p2}% + ${p3}%) = ${p4}%.`);
+}
+
+function genHK2Question(r,idx){
+  if(idx===0){
+    const a=rInt(r,2,6),b=rInt(r,3,7),k=rInt(r,2,5);
+    const c=a*k,d=b*k;
+    return makeMC(r,"Ch.VI","NB",
+      `Tìm x biết tỉ lệ thức x / ${b} = ${c} / ${d}:`,
+      `x = ${a}`,[`x = ${a+k}`,`x = ${b}`,`x = ${c-b}`],
+      `Từ tỉ lệ thức x/${b} = ${c}/${d} suy ra x = (${b} · ${c}) / ${d} = ${b*c}/${d} = ${a}.`);
+  }
+  if(idx===1){
+    const p=rInt(r,2,5),q=rInt(r,3,7),k=rInt(r,2,5);
+    const s=(p+q)*k;
+    return makeMC(r,"Ch.VI","TH",
+      `Biết x/${p} = y/${q} và x + y = ${s}. Giá trị của x và y lần lượt là:`,
+      `x = ${p*k}; y = ${q*k}`,[`x = ${q*k}; y = ${p*k}`,`x = ${p*k+1}; y = ${q*k-1}`,`x = ${p}; y = ${q}`],
+      `Áp dụng tính chất dãy tỉ số bằng nhau: x/${p} = y/${q} = (x+y)/(${p}+${q}) = ${s}/${p+q} = ${k} ⇒ x = ${p*k}, y = ${q*k}.`);
+  }
+  if(idx===2){
+    const k=rInt(r,2,7),x1=rInt(r,3,8);
+    return makeMC(r,"Ch.VI","NB",
+      `Đại lượng y tỉ lệ thuận với đại lượng x theo hệ số tỉ lệ k = ${k}. Khi x = ${x1} thì y bằng:`,
+      String(k*x1),[String(k+x1),String(Math.abs(k-x1)||1),fmtFrac(x1,k)],
+      `Vì y tỉ lệ thuận với x theo hệ số k = ${k} nên y = ${k}x = ${k} · ${x1} = ${k*x1}.`);
+  }
+  if(idx===3){
+    const a=pick(r,[24,30,36,48,60]);
+    const x1=pick(r,[3,4,6]);
+    const y1=a/x1;
+    return makeMC(r,"Ch.VI","TH",
+      `Đại lượng y tỉ lệ nghịch với x theo hệ số tỉ lệ a = ${a}. Khi x = ${x1} thì giá trị của y là:`,
+      String(y1),[String(a*x1),String(a-x1),String(y1+2)],
+      `Vì y tỉ lệ nghịch với x theo hệ số a = ${a} nên y = a/x = ${a}/${x1} = ${y1}.`);
+  }
+  if(idx===4){
+    const a=rInt(r,2,7),b=rInt(r,2,8),c=rInt(r,1,9);
+    const deg=pick(r,[3,4,5]);
+    return makeMC(r,"Ch.VII","NB",
+      `Bậc của đa thức một biến P(x) = ${a}x^${deg} - ${b}x² + ${c} là:`,
+      String(deg),[String(a),String(c),String(deg+2)],
+      `Bậc của đa thức một biến (đã thu gọn) là số mũ lớn nhất của biến x trong đa thức đó, bằng ${deg}.`);
+  }
+  if(idx===5){
+    const a=rInt(r,2,5),x0=rInt(r,2,6);
+    const b=a*x0;
+    return makeMC(r,"Ch.VII","TH",
+      `Nghiệm của đa thức Q(x) = ${a}x - ${b} là:`,
+      `x = ${x0}`,[`x = -${x0}`,`x = ${b}`,`x = ${a}`],
+      `Cho Q(x) = 0 ⇔ ${a}x - ${b} = 0 ⇔ ${a}x = ${b} ⇔ x = ${x0}.`);
+  }
+  if(idx===6){
+    const bank=[
+      ["Gieo một con xúc xắc cân đối 6 mặt. Biến cố \"Số chấm xuất hiện lớn hơn 6\" là:","Biến cố không thể",["Biến cố chắc chắn","Biến cố ngẫu nhiên","Biến cố có xác suất bằng 1"],"Xúc xắc chỉ có mặt 1 đến 6 chấm nên không thể ra số lớn hơn 6."],
+      ["Gieo một con xúc xắc cân đối 6 mặt. Biến cố \"Số chấm xuất hiện nhỏ hơn 7\" là:","Biến cố chắc chắn",["Biến cố không thể","Biến cố ngẫu nhiên","Biến cố có xác suất bằng 0"],"Mọi mặt từ 1 đến 6 đều nhỏ hơn 7 nên biến cố này luôn xảy ra."],
+      ["Rút ngẫu nhiên 1 thẻ từ hộp gồm 5 thẻ đánh số 1, 2, 3, 4, 5. Biến cố \"Rút được thẻ số chẵn\" là:","Biến cố ngẫu nhiên",["Biến cố chắc chắn","Biến cố không thể","Biến cố có xác suất bằng 1"],"Có thể rút được thẻ chẵn (2, 4) hoặc thẻ lẻ (1, 3, 5) nên đây là biến cố ngẫu nhiên."]
+    ];
+    const [q,a,ws,e]=pick(r,bank);
+    return makeMC(r,"Ch.VIII","NB",q,a,ws,e);
+  }
+  if(idx===7){
+    const n=pick(r,[6,8,10,12]);
+    const k=rInt(r,2,n-2);
+    const ans=fmtFrac(k,n);
+    return makeMC(r,"Ch.VIII","TH",
+      `Một hộp có ${n} quả bóng cùng kích thước, trong đó có ${k} quả bóng màu xanh. Lấy ngẫu nhiên 1 quả bóng, xác suất lấy được bóng màu xanh là:`,
+      ans,[fmtFrac(n-k,n+1),fmtFrac(1,n),fmtFrac(k,n+2)],
+      `Số kết quả thuận lợi là ${k}, tổng số kết quả đồng khả năng là ${n}, nên P = ${k}/${n} = ${ans}.`);
+  }
+  if(idx===8){
+    const a=rInt(r,5,7),b=a+2,c=b+2;
+    return makeMC(r,"Ch.IX","NB",
+      `Cho tam giác ABC có AB = ${a} cm, BC = ${b} cm, AC = ${c} cm. Góc lớn nhất của tam giác ABC là:`,
+      "Góc B",["Góc A","Góc C","Ba góc bằng nhau"],
+      `Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn. Cạnh lớn nhất là AC = ${c} cm ⇒ góc đối diện là góc B lớn nhất.`);
+  }
+  if(idx===9){
+    const a=rInt(r,4,7),b=rInt(r,5,8);
+    const okC=a+b-2;
+    const bad1=a+b+1,bad2=a+b,bad3=Math.abs(a-b);
+    return makeMC(r,"Ch.IX","TH",
+      `Bộ ba độ dài nào sau đây có thể là độ dài ba cạnh của một tam giác?`,
+      `${a} cm; ${b} cm; ${okC} cm`,
+      [`${a} cm; ${b} cm; ${bad1} cm`,`${a} cm; ${b} cm; ${bad2} cm`,`${a} cm; ${b} cm; ${bad3||1} cm`],
+      `Theo bất đẳng thức tam giác: |${a} - ${b}| < c < ${a} + ${b} ⇔ ${Math.abs(a-b)} < c < ${a+b}. Chỉ có ${okC} thỏa mãn.`);
+  }
+  if(idx===10){
+    const am=pick(r,[9,12,15,18]);
+    const ag=(am*2)/3;
+    return makeMC(r,"Ch.IX","TH",
+      `Cho tam giác ABC có đường trung tuyến AM = ${am} cm và trọng tâm G. Độ dài đoạn thẳng AG là:`,
+      `${ag} cm`,[`${am/3} cm`,`${am/2} cm`,`${am-2} cm`],
+      `Trọng tâm cách mỗi đỉnh một khoảng bằng 2/3 độ dài đường trung tuyến đi qua đỉnh ấy: AG = (2/3)·${am} = ${ag} cm.`);
+  }
+  const a=rInt(r,4,8),b=rInt(r,3,6),h=rInt(r,5,9);
+  const vol=a*b*h;
+  const sxq=2*(a+b)*h;
+  return makeMC(r,"Ch.X","TH",
+    `Một hình hộp chữ nhật có chiều dài ${a} cm, chiều rộng ${b} cm và chiều cao ${h} cm. Thể tích của hình hộp chữ nhật đó là:`,
+    `${vol} cm³`,[`${sxq} cm³`,`${a*b+h} cm³`,`${vol+a*b} cm³`],
+    `Thể tích hình hộp chữ nhật V = a · b · h = ${a} · ${b} · ${h} = ${vol} cm³.`);
+}
+
+function genExam(id){
+  const r=mulberry32(20260707+id*7919);
+  const isHK1=id<=15;
+  const code=`T7-DE${String(id).padStart(2,"0")}`;
+  const title=isHK1
+    ?`Đề Thi Thử Số ${String(id).padStart(2,"0")} · Học Kì I (Ch.I–V)`
+    :`Đề Thi Thử Số ${String(id).padStart(2,"0")} · Học Kì II & Cả Năm (Ch.VI–X)`;
+  const mc=[];
+  for(let i=0;i<12;i++) mc.push(isHK1?genHK1Question(r,i):genHK2Question(r,i));
+
+  let tl=[];
+  if(isHK1){
+    // Bài 1 (1,5đ): Tính hợp lí số hữu tỉ & căn bậc hai
+    const d1=pick(r,[5,7,9]),n1=rInt(r,2,d1-1),n2=d1-n1;
+    const f=pick(r,[3,4,5]);
+    const sq1=pick(r,[16,25,36,49]),sq2=pick(r,[4,9,16]);
+    const r1=Math.sqrt(sq1),r2=Math.sqrt(sq2);
+    const valB=r1+2*r2-3;
+    // Bài 2 (1,25đ): Tìm x
+    const a2=rInt(r,2,5),x2=rInt(r,2,6),b2=rInt(r,1,7),c2=a2*x2+b2;
+    const m2=rInt(r,2,7),k2=rInt(r,3,8);
+    // Bài 3 (1,25đ): Biểu đồ quạt tròn
+    const tot=pick(r,[120,160,200,240]);
+    const p1=pick(r,[25,30,35]),p2=25,p3=20,p4=100-p1-p2-p3;
+    const labels=["Bóng đá","Cầu lông","Bơi lội","Cờ vua"];
+    // Bài 4 (2,0đ): Hình học song song & tam giác cân
+    const ang=pick(r,[55,60,65,70,75,110,120]);
+    const ab=rInt(r,8,14),bc=pick(r,[6,8,10,12]);
+    // Bài 5 (1,0đ): Giá trị nhỏ nhất
+    const h5=rInt(r,2,9),minV=rInt(r,3,12);
+    tl=[
+      {
+        pts:1.5,
+        title:`Bài 1 (1,5 điểm) — Tính hợp lí giá trị biểu thức:`,
+        body:`a) A = (${n1}/${d1}) · ${f} + (${n2}/${d1}) · ${f}   (0,75đ)<br>b) B = √${sq1} + 2·√${sq2} - |-3|   (0,75đ)`,
+        svg:"",
+        sol:`<b>a)</b> Đặt thừa số chung ${f}: A = ${f} · (${n1}/${d1} + ${n2}/${d1}) = ${f} · (${d1}/${d1}) = ${f} · 1 = <b>${f}</b>.<br><b>b)</b> Ta có √${sq1} = ${r1}, √${sq2} = ${r2}, |-3| = 3.<br>Suy ra B = ${r1} + 2·${r2} - 3 = ${r1} + ${2*r2} - 3 = <b>${valB}</b>.`
+      },
+      {
+        pts:1.25,
+        title:`Bài 2 (1,25 điểm) — Tìm số thực x, biết:`,
+        body:`a) ${a2}x + ${b2} = ${c2}   (0,5đ)<br>b) |x - ${m2}| = ${k2}   (0,75đ)`,
+        svg:"",
+        sol:`<b>a)</b> ${a2}x = ${c2} - ${b2} = ${c2-b2} ⇒ x = ${c2-b2} : ${a2} = <b>${x2}</b>.<br><b>b)</b> |x - ${m2}| = ${k2} suy ra hai trường hợp:<br>• TH1: x - ${m2} = ${k2} ⇒ x = <b>${m2+k2}</b>.<br>• TH2: x - ${m2} = -${k2} ⇒ x = <b>${m2-k2}</b>.<br>Vậy x ∈ {${m2-k2}; ${m2+k2}}.`
+      },
+      {
+        pts:1.25,
+        title:`Bài 3 (1,25 điểm) — Biểu đồ hình quạt tròn:`,
+        body:`Khảo sát môn thể thao yêu thích của ${tot} học sinh khối 7 Trường THCS Thành An được cho bởi biểu đồ hình quạt tròn bên dưới.<br>a) Môn thể thao nào được nhiều học sinh yêu thích nhất?   (0,5đ)<br>b) Tính số học sinh yêu thích môn Bóng đá và môn Cờ vua.   (0,75đ)`,
+        svg:svgPieChart([p1,p2,p3,p4],labels),
+        sol:`<b>a)</b> So sánh các tỉ lệ (${p1}%, ${p2}%, ${p3}%, ${p4}%), môn được yêu thích nhất là <b>${labels[[p1,p2,p3,p4].indexOf(Math.max(p1,p2,p3,p4))]}</b>.<br><b>b)</b> Số HS thích Bóng đá: ${tot} · ${p1}% = <b>${(tot*p1)/100}</b> học sinh.<br>Số HS thích Cờ vua: ${tot} · ${p4}% = <b>${(tot*p4)/100}</b> học sinh.`
+      },
+      {
+        pts:2.0,
+        title:`Bài 4 (2,0 điểm) — Hình học phẳng (Song song & Tam giác bằng nhau):`,
+        body:`a) Cho hai đường thẳng song song a // b như hình vẽ, biết góc A₁ = ${ang}°. Tính số đo góc B₁ (đồng vị với A₁) và góc B₂ (kề bù với B₁).   (0,75đ)<br>b) Cho tam giác ABC cân tại A (AB = AC = ${ab} cm, BC = ${bc} cm). Kẻ tia phân giác AH của góc A (H ∈ BC). Chứng minh △ABH = △ACH và tính độ dài đoạn thẳng BH.   (1,25đ)`,
+        svg:svgParallelAngles(ang)+svgIsoTriangle(ab,bc),
+        sol:`<b>a)</b> Vì a // b nên góc B₁ = góc A₁ = <b>${ang}°</b> (hai góc đồng vị).<br>Góc B₂ kề bù với góc B₁ nên B₂ = 180° - ${ang}° = <b>${180-ang}°</b>.<br><b>b)</b> Xét △ABH và △ACH có: AB = AC (gt); góc BAH = góc CAH (AH là phân giác); AH cạnh chung.<br>⇒ <b>△ABH = △ACH (c.g.c)</b>.<br>⇒ BH = CH = BC : 2 = ${bc} : 2 = <b>${bc/2} cm</b>.`
+      },
+      {
+        pts:1.0,
+        title:`Bài 5 (1,0 điểm) — Vận dụng nâng cao:`,
+        body:`Tìm giá trị nhỏ nhất của biểu thức M = |x - ${h5}| + ${minV} với x ∈ ℝ.`,
+        svg:"",
+        sol:`Với mọi x ∈ ℝ, ta luôn có |x - ${h5}| ≥ 0.<br>Suy ra M = |x - ${h5}| + ${minV} ≥ ${minV}.<br>Dấu "=" xảy ra khi x - ${h5} = 0 ⇔ x = ${h5}.<br>Vậy giá trị nhỏ nhất của M là <b>${minV}</b> khi <b>x = ${h5}</b>.`
+      }
+    ];
+  } else {
+    // HK2 & Tổng hợp
+    const r1=rInt(r,2,4),r2=rInt(r,3,5),r3=rInt(r,4,6),k1=rInt(r,4,8);
+    const totalTrees=(r1+r2+r3)*k1;
+    // Bài 2: Đa thức một biến
+    const a2=rInt(r,2,5),b2=rInt(r,2,6),c2=rInt(r,1,6);
+    const d2=rInt(r,1,4),e2=rInt(r,1,5),f2=rInt(r,1,5);
+    const rootK=rInt(r,1,3);
+    // Bài 3: Xác suất
+    const red=rInt(r,3,6),blue=rInt(r,2,5),yel=rInt(r,2,4);
+    const allB=red+blue+yel;
+    // Bài 4: Tam giác
+    const ab=rInt(r,9,15),bc=pick(r,[6,8,10,12]);
+    // Bài 5: Hình hộp chữ nhật
+    const la=rInt(r,6,12),lb=rInt(r,4,8),lh=rInt(r,5,10);
+    const sxq=2*(la+lb)*lh,vol=la*lb*lh;
+    tl=[
+      {
+        pts:1.5,
+        title:`Bài 1 (1,5 điểm) — Dãy tỉ số bằng nhau (Toán thực tế):`,
+        body:`Ba lớp 7A, 7B, 7C Trường THCS Thành An tham gia trồng cây đầu xuân, tổng số cây trồng được là ${totalTrees} cây. Biết số cây của ba lớp lần lượt tỉ lệ với ${r1}; ${r2}; ${r3}. Tính số cây mỗi lớp đã trồng.`,
+        svg:"",
+        sol:`Gọi số cây trồng được của ba lớp 7A, 7B, 7C lần lượt là x, y, z (cây; x, y, z ∈ ℕ*).<br>Theo đề bài ta có: x/${r1} = y/${r2} = z/${r3} và x + y + z = ${totalTrees}.<br>Áp dụng tính chất dãy tỉ số bằng nhau:<br>x/${r1} = y/${r2} = z/${r3} = (x+y+z)/(${r1}+${r2}+${r3}) = ${totalTrees}/${r1+r2+r3} = ${k1}.<br>⇒ x = <b>${r1*k1}</b>; y = <b>${r2*k1}</b>; z = <b>${r3*k1}</b> (cây).`
+      },
+      {
+        pts:1.5,
+        title:`Bài 2 (1,5 điểm) — Đa thức một biến:`,
+        body:`Cho hai đa thức: P(x) = ${a2}x² + ${b2}x + ${c2} và Q(x) = ${d2}x² - ${e2}x + ${f2}.<br>a) Tính P(x) + Q(x) và P(x) - Q(x).   (1,0đ)<br>b) Tính giá trị của đa thức H(x) = P(x) + Q(x) tại x = ${rootK}.   (0,5đ)`,
+        svg:"",
+        sol:`<b>a)</b> P(x) + Q(x) = (${a2}+${d2})x² + (${b2}-${e2})x + (${c2}+${f2}) = <b>${a2+d2}x² ${b2-e2>=0?"+ "+(b2-e2):"- "+(e2-b2)}x + ${c2+f2}</b>.<br>P(x) - Q(x) = (${a2}-${d2})x² + (${b2}+${e2})x + (${c2}-${f2}) = <b>${a2-d2}x² + ${b2+e2}x ${c2-f2>=0?"+ "+(c2-f2):"- "+(f2-c2)}</b>.<br><b>b)</b> Thay x = ${rootK} vào H(x): H(${rootK}) = ${a2+d2}·${rootK}² + (${b2-e2})·${rootK} + ${c2+f2} = <b>${(a2+d2)*rootK*rootK+(b2-e2)*rootK+(c2+f2)}</b>.`
+      },
+      {
+        pts:1.0,
+        title:`Bài 3 (1,0 điểm) — Biến cố và Xác suất:`,
+        body:`Trong một hộp kín có ${red} viên bi đỏ, ${blue} viên bi xanh và ${yel} viên bi vàng cùng kích thước. Lấy ngẫu nhiên 1 viên bi. Tính xác suất của các biến cố:<br>a) A: "Lấy được viên bi màu đỏ".   (0,5đ)<br>b) B: "Lấy được viên bi không phải màu vàng".   (0,5đ)`,
+        svg:"",
+        sol:`Tổng số viên bi trong hộp là: ${red} + ${blue} + ${yel} = ${allB} (viên bi).<br><b>a)</b> Xác suất của biến cố A: P(A) = ${red}/${allB} = <b>${fmtFrac(red,allB)}</b>.<br><b>b)</b> Số bi không phải màu vàng là ${red} + ${blue} = ${red+blue}.<br>Xác suất của biến cố B: P(B) = ${red+blue}/${allB} = <b>${fmtFrac(red+blue,allB)}</b>.`
+      },
+      {
+        pts:2.0,
+        title:`Bài 4 (2,0 điểm) — Quan hệ giữa các yếu tố trong tam giác:`,
+        body:`Cho tam giác ABC cân tại A có AB = AC = ${ab} cm, BC = ${bc} cm. Kẻ đường cao AH (H ∈ BC).<br>a) Chứng minh △ABH = △ACH và H là trung điểm của BC.   (1,25đ)<br>b) So sánh độ dài đường vuông góc AH và đường xiên AB; chứng minh AH < AB.   (0,75đ)`,
+        svg:svgIsoTriangle(ab,bc),
+        sol:`<b>a)</b> Xét hai tam giác vuông △ABH và △ACH (vuông tại H) có: AB = AC (gt), AH cạnh chung.<br>⇒ <b>△ABH = △ACH (cạnh huyền – cạnh góc vuông)</b> ⇒ BH = CH = ${bc/2} cm (H là trung điểm BC).<br><b>b)</b> Trong tam giác vuông ABH, cạnh huyền AB đối diện với góc vuông H = 90° nên là cạnh lớn nhất (hoặc theo quan hệ đường vuông góc và đường xiên từ A đến BC) ⇒ <b>AH < AB</b>.`
+      },
+      {
+        pts:1.0,
+        title:`Bài 5 (1,0 điểm) — Hình khối trong thực tiễn:`,
+        body:`Một bể cá cảnh dạng hình hộp chữ nhật có kích thước chiều dài a = ${la} cm, chiều rộng b = ${lb} cm và chiều cao h = ${lh} cm (xem hình vẽ).<br>a) Tính diện tích xung quanh của bể cá.   (0,5đ)<br>b) Tính thể tích của bể cá đó.   (0,5đ)`,
+        svg:svgPrismBox(la,lb,lh),
+        sol:`<b>a)</b> Diện tích xung quanh: S_xq = 2·(a + b)·h = 2·(${la} + ${lb})·${lh} = <b>${sxq} cm²</b>.<br><b>b)</b> Thể tích bể cá: V = a · b · h = ${la} · ${lb} · ${lh} = <b>${vol} cm³</b>.`
+      }
+    ];
+  }
+  return {id,code,isHK1,title,mc,tl};
+}
+
+function genVariant(examId,qIdx,salt){
+  const r=mulberry32(20269999+examId*131+qIdx*37+salt*997);
+  return examId<=15?genHK1Question(r,qIdx):genHK2Question(r,qIdx);
+}
+/* =========================================================================
+   PART 3: 10 CHAPTERS SGK KNTT (TẬP 1 & TẬP 2), 50 FLASHCARDS & 10 SVG LABS
+   ========================================================================= */
+const CHS=[
+  {
+    id:1,term:1,code:"Ch.I",name:"Số hữu tỉ",
+    bi:"Thầy ơi, em thấy -3/4 nằm bên trái số 0, vậy có phải (-3/4) > (-1/2) vì 3 > 1 không ạ?",
+    thay:"Coi chừng sập bẫy nhé Bi! Trên trục số nằm ngang, số nào ở bên TRÁI thì NHỎ HƠN. Ta có -3/4 = -0,75 đứng bên trái -1/2 = -0,5 nên -3/4 < -1/2!",
+    cards:[
+      {t:"Khái niệm & Thứ tự trong ℚ",items:["Số hữu tỉ viết được dưới dạng phân số a/b (a, b ∈ ℤ, b ≠ 0).","Trên trục số, nếu a < b thì điểm a nằm bên trái điểm b.","Số hữu tỉ dương > 0; số hữu tỉ âm < 0; số 0 không âm không dương."]},
+      {t:"Phép tính & Lũy thừa số hữu tỉ",items:["xᵐ · xⁿ = xᵐ⁺ⁿ ; xᵐ : xⁿ = xᵐ⁻ⁿ (x ≠ 0, m ≥ n).","(xᵐ)ⁿ = xᵐ·ⁿ ; (x·y)ⁿ = xⁿ·yⁿ ; x⁰ = 1 (x ≠ 0).","Thứ tự thực hiện: Ngoặc ( ) → [ ] → { } ; Lũy thừa → Nhân/Chia → Cộng/Trừ."]}
+    ],
+    trap:"Lỗi kinh điển: Viết (-2)² = -4 (sai! Phải là +4 vì dấu trừ nằm TRONG ngoặc), trong khi -2² = -4. Và khi bỏ ngoặc có dấu trừ đằng trước, phải đổi dấu TẤT CẢ các số hạng bên trong.",
+    labTitle:"🧪 Phòng thí nghiệm Ch.I: Trục số hữu tỉ & Cộng hai phân số cùng mẫu",
+    exs:[
+      {lvl:"NB",q:"Kết quả của phép tính (-2/3) + (5/3) là:",opts:["1","7/3","-1","3/6"],ans:0,hint:"Cộng hai tử số và giữ nguyên mẫu chung là 3.",exp:"(-2 + 5)/3 = 3/3 = 1."},
+      {lvl:"TH",q:"Giá trị của biểu thức (1/2)³ · 8 bằng:",opts:["1","4","2","1/2"],ans:0,hint:"Tính (1/2)³ = 1/8 trước rồi nhân với 8.",exp:"(1/2)³ · 8 = (1/8) · 8 = 1."},
+      {lvl:"VD",q:"Tìm x biết: (2/3)x - 1/3 = 1",opts:["x = 2","x = 1","x = 4/3","x = 3/2"],ans:0,hint:"Chuyển -1/3 sang vế phải thành +1/3 rồi chia cho 2/3.",exp:"(2/3)x = 1 + 1/3 = 4/3 ⇒ x = (4/3) : (2/3) = 2."}
+    ],
+    fc:[
+      {q:"Mọi số nguyên đều là số hữu tỉ.",ok:true,exp:"Đúng! Vì mọi số nguyên a đều viết được dạng a/1 ∈ ℚ."},
+      {q:"(-3)² và -3² có giá trị bằng nhau.",ok:false,exp:"Bẫy! (-3)² = 9 còn -3² = -(3²) = -9."},
+      {q:"Với x ≠ 0, ta luôn có x⁰ = 1.",ok:true,exp:"Đúng! Quy ước lũy thừa bậc 0 của số khác 0 luôn bằng 1."},
+      {q:"Khi chuyển một số hạng từ vế này sang vế kia của đẳng thức, ta giữ nguyên dấu.",ok:false,exp:"Bẫy! Quy tắc chuyển vế bắt buộc phải ĐỔI DẤU số hạng đó."},
+      {q:"(x²)³ = x⁵ với mọi số hữu tỉ x.",ok:false,exp:"Bẫy! Lũy thừa của lũy thừa phải NHÂN số mũ: (x²)³ = x⁶."}
+    ]
+  },
+  {
+    id:2,term:1,code:"Ch.II",name:"Số thực",
+    bi:"Thầy Túc ơi, √25 = ±5 đúng không ạ? Vì (-5)² cũng bằng 25 mà!",
+    thay:"Bẫy cực kỳ phổ biến! Khi viết kí hiệu √25 là nói tới CĂN BẬC HAI SỐ HỌC — bắt buộc phải KHÔNG ÂM, nên √25 = 5 thôi nhé Bi!",
+    cards:[
+      {t:"Số vô tỉ & Căn bậc hai số học",items:["Số vô tỉ là số viết được dưới dạng số thập phân vô hạn không tuần hoàn (VD: √2, √3, π).","Căn bậc hai số học của số a ≥ 0 là số x ≥ 0 sao cho x² = a, kí hiệu √a.","Tập hợp số thực ℝ gồm số hữu tỉ ℚ và số vô tỉ 𝕀."]},
+      {t:"Giá trị tuyệt đối & Làm tròn số",items:["|x| = x nếu x ≥ 0; |x| = -x nếu x < 0. Luôn có |x| ≥ 0 và |-x| = |x|.","Nếu |x| = a (a > 0) thì có HAI giá trị: x = a hoặc x = -a.","Làm tròn với độ chính xác d: làm tròn đến hàng lớn hơn hàng của d một bậc."]}
+    ],
+    trap:"Đừng nhầm: √(a²) = |a| (không phải lúc nào cũng bằng a!). Ví dụ √((-5)²) = |-5| = 5, không phải -5.",
+    labTitle:"🧪 Phòng thí nghiệm Ch.II: Kiểm chứng √(x²) và Giá trị tuyệt đối |x|",
+    exs:[
+      {lvl:"NB",q:"Căn bậc hai số học của 81 là:",opts:["9","-9","±9","40,5"],ans:0,hint:"Căn bậc hai số học luôn không âm.",exp:"Vì 9 > 0 và 9² = 81 nên √81 = 9."},
+      {lvl:"TH",q:"Giá trị của biểu thức |-2,5| + √16 là:",opts:["6,5","1,5","-6,5","18,5"],ans:0,hint:"|-2,5| = 2,5 và √16 = 4.",exp:"|-2,5| + √16 = 2,5 + 4 = 6,5."},
+      {lvl:"VD",q:"Tìm tất cả các số thực x thỏa mãn |x - 2| = 5:",opts:["x = 7 hoặc x = -3","Chỉ x = 7","x = 3 hoặc x = -7","x = 7 hoặc x = 3"],ans:0,hint:"Chia 2 trường hợp: x - 2 = 5 hoặc x - 2 = -5.",exp:"TH1: x - 2 = 5 ⇒ x = 7; TH2: x - 2 = -5 ⇒ x = -3."}
+    ],
+    fc:[
+      {q:"√16 = 4 và không bằng -4.",ok:true,exp:"Đúng! Kí hiệu √a chỉ căn bậc hai số học (luôn không âm)."},
+      {q:"Mọi số thực đều là số hữu tỉ.",ok:false,exp:"Bẫy! Số thực ℝ gồm cả số hữu tỉ và số vô tỉ (như √2, π)."},
+      {q:"Nếu |x| = -3 thì x = 3.",ok:false,exp:"Bẫy! Vì |x| ≥ 0 với mọi x ∈ ℝ nên phương trình |x| = -3 vô nghiệm."},
+      {q:"√((-7)²) = 7.",ok:true,exp:"Đúng! √((-7)²) = √49 = 7 = |-7|."},
+      {q:"Số 0,3333... = 0,(3) là số vô tỉ.",ok:false,exp:"Bẫy! Số thập phân vô hạn TUẦN HOÀN là số hữu tỉ: 0,(3) = 1/3."}
+    ]
+  },
+  {
+    id:3,term:1,code:"Ch.III",name:"Góc và đường thẳng song song",
+    bi:"Thầy ơi, hai góc có tổng bằng 180° thì chắc chắn là hai góc kề bù đúng không ạ?",
+    thay:"Chưa chắc đâu Bi! Kề bù phải đủ HAI điều kiện: vừa KỀ nhau (chung đỉnh, chung một cạnh) vừa BÙ nhau (tổng 180°). Nếu nằm ở hai chỗ khác nhau thì chỉ gọi là hai góc bù nhau thôi!",
+    cards:[
+      {t:"Các góc ở vị trí đặc biệt & Phân giác",items:["Hai góc kề bù: có tổng số đo bằng 180°.","Hai góc đối đỉnh thì bằng nhau.","Tia phân giác nằm trong góc và chia góc thành hai góc bằng nhau."]},
+      {t:"Đường thẳng song song & Tiên đề Euclid",items:["Dấu hiệu nhận biết a // b: có một cặp góc so le trong bằng nhau HOẶC một cặp góc đồng vị bằng nhau.","Tiên đề Euclid: Qua 1 điểm nằm ngoài đường thẳng a, chỉ có DUY NHẤT một đường thẳng song song với a.","Tính chất: Nếu a // b thì các góc so le trong bằng nhau, các góc đồng vị bằng nhau."]}
+    ],
+    trap:"Hai góc bằng nhau CHƯA CHẮC đối đỉnh (ví dụ 2 góc nhọn trong hai tam giác khác nhau). Cần kiểm tra mỗi cạnh của góc này là tia đối của một cạnh góc kia.",
+    labTitle:"🧪 Phòng thí nghiệm Ch.III: Kéo góc α trên 2 đường thẳng song song a // b",
+    exs:[
+      {lvl:"NB",q:"Hai góc đối đỉnh có một góc bằng 68° thì góc còn lại bằng:",opts:["68°","112°","22°","180°"],ans:0,hint:"Hai góc đối đỉnh luôn bằng nhau.",exp:"Hai góc đối đỉnh thì bằng nhau nên góc còn lại bằng 68°."},
+      {lvl:"TH",q:"Cho a // b, đường thẳng c cắt a, b tạo góc trong cùng phía A₁ = 115°. Góc trong cùng phía B₁ bằng:",opts:["65°","115°","25°","90°"],ans:0,hint:"Hai góc trong cùng phía khi a // b thì bù nhau (tổng 180°).",exp:"B₁ = 180° - 115° = 65°."},
+      {lvl:"VD",q:"Tia Oz là phân giác góc xOy. Biết góc xOz = 37°, góc kề bù với góc xOy có số đo là:",opts:["106°","74°","143°","53°"],ans:0,hint:"Tính góc xOy = 2·37° = 74° trước, sau đó lấy 180° trừ đi.",exp:"Góc xOy = 2·37° = 74° ⇒ góc kề bù = 180° - 74° = 106°."}
+    ],
+    fc:[
+      {q:"Hai góc đối đỉnh thì bằng nhau.",ok:true,exp:"Đúng! Đây là tính chất cơ bản của hai góc đối đỉnh."},
+      {q:"Hai góc bằng nhau thì luôn đối đỉnh.",ok:false,exp:"Bẫy! Hai góc bằng nhau có thể không chung đỉnh hoặc cạnh không phải tia đối."},
+      {q:"Qua một điểm nằm ngoài đường thẳng a, vẽ được vô số đường thẳng song song với a.",ok:false,exp:"Bẫy! Theo Tiên đề Euclid, chỉ có DUY NHẤT MỘT đường thẳng song song với a."},
+      {q:"Nếu c cắt a và b tạo ra hai góc đồng vị bằng nhau thì a // b.",ok:true,exp:"Đúng! Đây là dấu hiệu nhận biết hai đường thẳng song song."},
+      {q:"Hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ ba thì song song với nhau.",ok:true,exp:"Đúng! Vì tạo ra cặp góc đồng vị đều bằng 90°."}
+    ]
+  },
+  {
+    id:4,term:1,code:"Ch.IV",name:"Tam giác bằng nhau",
+    bi:"Thầy ơi, hai tam giác có 3 góc tương ứng bằng nhau (g.g.g) thì có bằng nhau không ạ?",
+    thay:"Không nhé Bi! Hãy tưởng tượng một chiếc ê-ke nhỏ và một chiếc ê-ke to của thầy trên bảng: 3 góc giống hệt nhau (90°, 60°, 30°) nhưng kích thước khác hẳn nhau!",
+    cards:[
+      {t:"Tổng 3 góc & 3 trường hợp bằng nhau",items:["Tổng ba góc của một tam giác bằng 180°; góc ngoài bằng tổng hai góc trong không kề với nó.","Ba trường hợp bằng nhau: c.c.c ; c.g.c (góc XEN GIỮA) ; g.c.g (hai góc KỀ cạnh đó).","Tam giác vuông: thêm trường hợp Cạnh huyền – góc nhọn và Cạnh huyền – cạnh góc vuông."]},
+      {t:"Tam giác cân & Đường trung trực",items:["Tam giác cân có 2 cạnh bên bằng nhau và 2 góc ở đáy bằng nhau.","Tam giác đều có 3 cạnh bằng nhau và 3 góc đều bằng 60°.","Điểm nằm trên đường trung trực của đoạn thẳng thì cách đều hai đầu mút của đoạn thẳng đó."]}
+    ],
+    trap:"Bẫy c.g.c: Góc bằng nhau BẮT BUỘC phải là góc XEN GIỮA hai cạnh đang xét (không có trường hợp c.c.g cho tam giác thường!).",
+    labTitle:"🧪 Phòng thí nghiệm Ch.IV: Khớp chồng 2 tam giác bằng nhau (c.c.c / c.g.c / g.c.g)",
+    exs:[
+      {lvl:"NB",q:"Tam giác ABC có góc A = 50°, góc B = 60°. Góc ngoài tại đỉnh C có số đo là:",opts:["110°","70°","130°","120°"],ans:0,hint:"Góc ngoài bằng tổng hai góc trong không kề với nó.",exp:"Góc ngoài tại C = góc A + góc B = 50° + 60° = 110°."},
+      {lvl:"TH",q:"Cho △ABC = △DEF biết AB = 5 cm, BC = 7 cm, DF = 6 cm. Chu vi △DEF là:",opts:["18 cm","17 cm","19 cm","16 cm"],ans:0,hint:"Các cạnh tương ứng bằng nhau: DE = AB, EF = BC.",exp:"DE = 5, EF = 7, DF = 6 ⇒ Chu vi = 5 + 7 + 6 = 18 cm."},
+      {lvl:"VD",q:"Tam giác cân có một góc bằng 60° thì tam giác đó là:",opts:["Tam giác đều","Tam giác vuông cân","Tam giác tù","Chưa xác định được"],ans:0,hint:"Thử cả 2 trường hợp góc 60° ở đỉnh hoặc ở đáy.",exp:"Dù góc 60° ở đỉnh hay ở đáy thì hai góc còn lại đều bằng 60° ⇒ Tam giác đều."}
+    ],
+    fc:[
+      {q:"Tổng ba góc trong một tam giác luôn bằng 180°.",ok:true,exp:"Đúng! Định lí tổng ba góc của tam giác."},
+      {q:"Hai tam giác có ba góc tương ứng bằng nhau thì bằng nhau (g.g.g).",ok:false,exp:"Bẫy! Chỉ có 3 góc bằng nhau thì hai tam giác chỉ đồng dạng, kích thước có thể khác nhau."},
+      {q:"Trong tam giác cân, hai góc ở đáy luôn bằng nhau.",ok:true,exp:"Đúng! Tính chất cơ bản của tam giác cân."},
+      {q:"Mọi điểm nằm trên đường trung trực của đoạn AB đều cách đều A và B.",ok:true,exp:"Đúng! Nếu M thuộc trung trực AB thì MA = MB."},
+      {q:"Hai tam giác có 2 cạnh và 1 góc bất kì bằng nhau thì luôn bằng nhau.",ok:false,exp:"Bẫy! Góc đó bắt buộc phải XEN GIỮA hai cạnh đang xét (c.g.c)."}
+    ]
+  },
+  {
+    id:5,term:1,code:"Ch.V",name:"Thu thập và biểu diễn dữ liệu",
+    bi:"Thầy ơi, em muốn so sánh sự thay đổi nhiệt độ trung bình qua 12 tháng thì nên vẽ biểu đồ hình quạt tròn hay biểu đồ đoạn thẳng ạ?",
+    thay:"Dùng BIỂU ĐỒ ĐOẠN THẲNG nhé Bi! Quạt tròn dùng để thấy tỉ lệ phần trăm (%) trong một tổng 100%, còn đoạn thẳng chuyên biểu diễn xu hướng thay đổi theo thời gian!",
+    cards:[
+      {t:"Phân loại dữ liệu & Tính đại diện",items:["Dữ liệu số (số liệu): cân nặng, điểm số, nhiệt độ...","Dữ liệu không là số: tên môn học, màu sắc yêu thích, xếp loại...","Khảo sát phải đảm bảo tính đại diện, không chỉ hỏi một nhóm thiên lệch."]},
+      {t:"Biểu đồ quạt tròn & Đoạn thẳng",items:["Biểu đồ hình quạt tròn: tổng tất cả các tỉ lệ phần trăm bằng 100% (tương ứng 360°; 1% = 3,6°).","Biểu đồ đoạn thẳng: trục ngang thường biểu diễn thời gian, trục đứng biểu diễn giá trị số liệu."]}
+    ],
+    trap:"Khi tính góc ở tâm của hình quạt tròn: nhớ công thức góc = (p% / 100%) × 360° = p × 3,6°. Đừng nhân nhầm với 180°!",
+    labTitle:"🧪 Phòng thí nghiệm Ch.V: Biểu đồ quạt tròn tương tác (Tự tính % và góc ở tâm)",
+    exs:[
+      {lvl:"NB",q:"Trong biểu đồ hình quạt tròn, một hình quạt chiếm 25% thì góc ở tâm của nó bằng:",opts:["90°","45°","25°","180°"],ans:0,hint:"Lấy 25% của 360°.",exp:"25% × 360° = 90°."},
+      {lvl:"TH",q:"Dữ liệu nào sau đây KHÔNG phải là số liệu?",opts:["Tên các câu lạc bộ trong trường","Chiều cao (cm) của học sinh","Số quyển sách đọc trong tháng","Nhiệt độ (°C) các ngày trong tuần"],ans:0,hint:"Số liệu phải biểu diễn bằng các con số đo đếm được.",exp:"Tên các câu lạc bộ là dữ liệu không phải là số."},
+      {lvl:"VD",q:"Khảo sát 200 học sinh, có 35% thích đọc truyện khoa học. Số học sinh thích đọc truyện khoa học là:",opts:["70 học sinh","35 học sinh","65 học sinh","75 học sinh"],ans:0,hint:"Tính 200 × 35%.",exp:"200 × 35 / 100 = 70 học sinh."}
+    ],
+    fc:[
+      {q:"Tổng các tỉ lệ phần trăm trong biểu đồ hình quạt tròn luôn bằng 100%.",ok:true,exp:"Đúng! Cả hình tròn biểu diễn 100% tổng thể."},
+      {q:"Biểu đồ đoạn thẳng thích hợp nhất để biểu diễn sự thay đổi của dữ liệu theo thời gian.",ok:true,exp:"Đúng! Đường gấp khúc giúp nhìn rõ xu hướng tăng/giảm theo thời gian."},
+      {q:"Hình quạt chiếm 10% có góc ở tâm bằng 10°.",ok:false,exp:"Bẫy! 10% của 360° là 36°, không phải 10°."},
+      {q:"Chỉ phỏng vấn học sinh đội tuyển Toán để kết luận sở thích của toàn trường là đảm bảo tính đại diện.",ok:false,exp:"Bẫy! Mẫu khảo sát bị thiên lệch, không đại diện cho toàn trường."},
+      {q:"Điểm kiểm tra Toán của lớp 7A là dữ liệu dạng số liệu.",ok:true,exp:"Đúng! Điểm số đo bằng số thực/số nguyên."}
+    ]
+  },
+  {
+    id:6,term:2,code:"Ch.VI",name:"Tỉ lệ thức và đại lượng tỉ lệ",
+    bi:"Thầy ơi, em thấy y = 5/x và y = 5x giống giống nhau, làm sao để không nhầm tỉ lệ thuận với tỉ lệ nghịch ạ?",
+    thay:"Nhớ câu thần chú của Thầy Túc nhé: Thuận thì THƯƠNG không đổi (y/x = k ⇒ x tăng y tăng), Nghịch thì TÍCH không đổi (x·y = a ⇒ x tăng y giảm)!",
+    cards:[
+      {t:"Tỉ lệ thức & Dãy tỉ số bằng nhau",items:["a/b = c/d ⇔ a·d = b·c (b, d ≠ 0).","Dãy tỉ số bằng nhau: a/b = c/d = (a+c)/(b+d) = (a-c)/(b-d) (với các mẫu khác 0).","Lưu ý: x, y, z tỉ lệ với 2, 3, 5 nghĩa là x/2 = y/3 = z/5."]},
+      {t:"Đại lượng tỉ lệ thuận & Tỉ lệ nghịch",items:["Tỉ lệ thuận: y = k·x (k ≠ 0) ⇒ y₁/x₁ = y₂/x₂ = k.","Tỉ lệ nghịch: y = a/x hay x·y = a (a ≠ 0) ⇒ x₁·y₁ = x₂·y₂ = a.","Ví dụ thực tế: Quãng đường cố định thì vận tốc và thời gian là hai đại lượng tỉ lệ nghịch."]}
+    ],
+    trap:"Cẩn thận khi gặp y tỉ lệ thuận với x theo hệ số k thì x tỉ lệ thuận với y theo hệ số 1/k (không phải k!). Còn tỉ lệ nghịch thì hệ số a như nhau cả hai chiều.",
+    labTitle:"🧪 Phòng thí nghiệm Ch.VI: So sánh đồ thị Tỉ lệ thuận (y = kx) và Tỉ lệ nghịch (y = a/x)",
+    exs:[
+      {lvl:"NB",q:"Từ đẳng thức 2 · 6 = 3 · 4, tỉ lệ thức nào sau đây ĐÚNG?",opts:["2/3 = 4/6","2/6 = 3/4","2/4 = 6/3","3/2 = 4/6"],ans:0,hint:"Kiểm tra tích chéo có bằng 2·6 = 3·4 = 12 hay không.",exp:"2/3 = 4/6 có tích chéo 2·6 = 3·4 = 12 (đúng)."},
+      {lvl:"TH",q:"Cho x và y tỉ lệ nghịch; khi x = 4 thì y = 9. Khi x = 6 thì y bằng:",opts:["6","13,5","12","4"],ans:0,hint:"Tính hệ số a = x·y = 4·9 = 36 trước.",exp:"a = 4·9 = 36 ⇒ khi x = 6 thì y = 36/6 = 6."},
+      {lvl:"VD",q:"4 máy cày xong một cánh đồng trong 6 giờ. Hỏi 8 máy (cùng năng suất) cày xong cánh đồng đó trong mấy giờ?",opts:["3 giờ","12 giờ","2 giờ","4 giờ"],ans:0,hint:"Số máy và thời gian là hai đại lượng tỉ lệ nghịch.",exp:"4 · 6 = 8 · t ⇒ t = 24 / 8 = 3 giờ."}
+    ],
+    fc:[
+      {q:"Nếu a/b = c/d thì a·d = b·c.",ok:true,exp:"Đúng! Tính chất cơ bản của tỉ lệ thức."},
+      {q:"Nếu y tỉ lệ thuận với x theo hệ số k = 3 thì x tỉ lệ thuận với y cũng theo hệ số 3.",ok:false,exp:"Bẫy! x tỉ lệ thuận với y theo hệ số 1/k = 1/3."},
+      {q:"Với cùng một quãng đường, vận tốc và thời gian đi là hai đại lượng tỉ lệ nghịch.",ok:true,exp:"Đúng! Vì v · t = s (không đổi)."},
+      {q:"Từ a/b = c/d luôn suy ra a/b = (a+c)/(b-d).",ok:false,exp:"Bẫy! Tử cộng thì mẫu phải CỘNG: (a+c)/(b+d)."},
+      {q:"Nếu x·y = 20 thì y tỉ lệ nghịch với x theo hệ số tỉ lệ a = 20.",ok:true,exp:"Đúng! Định nghĩa đại lượng tỉ lệ nghịch."}
+    ]
+  },
+  {
+    id:7,term:2,code:"Ch.VII",name:"Biểu thức đại số và đa thức một biến",
+    bi:"Thầy ơi, đa thức P(x) = 3x² - 3x² + 5x - 1 có bậc là 2 đúng không ạ?",
+    thay:"Sập bẫy rồi Bi ơi! Trước khi tìm bậc, PHẢI THU GỌN đa thức trước! 3x² - 3x² = 0 mất tiêu rồi, chỉ còn 5x - 1 nên bậc là 1 nhé!",
+    cards:[
+      {t:"Đa thức một biến & Bậc, Hệ số",items:["Phải THU GỌN đa thức trước khi xác định bậc và hệ số cao nhất.","Bậc của đa thức một biến khác 0 là số mũ lớn nhất của biến sau khi thu gọn.","Hệ số tự do là số hạng không chứa biến; số 0 là đa thức không có bậc."]},
+      {t:"Cộng, Trừ, Nhân, Chia & Nghiệm",items:["Cộng/trừ: nhóm các đơn thức cùng bậc và cộng/trừ hệ số.","Số a là NGHIỆM của đa thức P(x) nếu P(a) = 0.","Một đa thức khác 0 có bậc n thì có nhiều nhất n nghiệm."]}
+    ],
+    trap:"Đa thức hằng khác 0 (ví dụ P(x) = 7) có bậc là 0; còn đa thức 0 (P(x) = 0) thì KHÔNG CÓ BẬC!",
+    labTitle:"🧪 Phòng thí nghiệm Ch.VII: Máy tính giá trị P(x) = ax² + bx + c & dò nghiệm",
+    exs:[
+      {lvl:"NB",q:"Hệ số tự do của đa thức P(x) = 4x³ - 2x + 7 là:",opts:["7","4","-2","3"],ans:0,hint:"Hệ số tự do là hạng tử không chứa biến x.",exp:"Hạng tử không chứa biến là +7."},
+      {lvl:"TH",q:"Bậc của đa thức Q(x) = 2x³ + 5x² - 2x³ + 4 là:",opts:["2","3","5","0"],ans:0,hint:"Thu gọn 2x³ - 2x³ trước khi đọc bậc.",exp:"Q(x) = 5x² + 4 nên bậc của Q(x) là 2."},
+      {lvl:"VD",q:"Số nào sau đây là nghiệm của đa thức M(x) = x² - 5x + 6?",opts:["x = 2","x = 1","x = -2","x = 0"],ans:0,hint:"Thay từng giá trị vào M(x), số nào làm M(x) = 0 là nghiệm.",exp:"M(2) = 2² - 5·2 + 6 = 4 - 10 + 6 = 0 ⇒ x = 2 là nghiệm."}
+    ],
+    fc:[
+      {q:"Muốn tìm bậc của đa thức một biến, ta phải thu gọn đa thức trước.",ok:true,exp:"Đúng! Nếu không thu gọn có thể đọc nhầm bậc của hạng tử bị triệt tiêu."},
+      {q:"Đa thức P(x) = 5 có bậc là 1.",ok:false,exp:"Bẫy! Số khác 0 là đa thức bậc 0 (vì 5 = 5·x⁰)."},
+      {q:"Số a là nghiệm của đa thức P(x) khi và chỉ khi P(a) = 0.",ok:true,exp:"Đúng! Định nghĩa nghiệm của đa thức một biến."},
+      {q:"Đa thức x² + 4 có nghiệm là x = -2.",ok:false,exp:"Bẫy! Với mọi x ∈ ℝ thì x² ≥ 0 ⇒ x² + 4 ≥ 4 > 0, đa thức này vô nghiệm."},
+      {q:"Bậc của đa thức 3x⁴ - 7x² + 9 là 9.",ok:false,exp:"Bẫy! 9 là hệ số tự do, còn bậc là số mũ lớn nhất của biến = 4."}
+    ]
+  },
+  {
+    id:8,term:2,code:"Ch.VIII",name:"Biến cố và xác suất",
+    bi:"Thầy ơi, em tung đồng xu 4 lần đều ra mặt Ngửa, vậy lần thứ 5 chắc chắn phải ra mặt Sấp đúng không ạ?",
+    thay:"Đó là 'ảo giác con bạc' đấy Bi! Mỗi lần tung đồng xu cân đối là độc lập, xác suất ra Sấp hay Ngửa ở lần thứ 5 vẫn luôn là 1/2 (50%)!",
+    cards:[
+      {t:"Ba loại biến cố",items:["Biến cố CHẮC CHẮN: luôn xảy ra (xác suất P = 1).","Biến cố KHÔNG THỂ: không bao giờ xảy ra (xác suất P = 0).","Biến cố NGẪU NHIÊN: có thể xảy ra hoặc không (0 < P < 1)."]},
+      {t:"Tính xác suất đồng khả năng",items:["Nếu có n kết quả đồng khả năng và m kết quả thuận lợi cho biến cố A thì P(A) = m / n.","Xác suất luôn thỏa mãn 0 ≤ P(A) ≤ 1 (không bao giờ âm hay lớn hơn 1)."]}
+    ],
+    trap:"Khi gieo xúc xắc 6 mặt: số nguyên tố gồm {2, 3, 5} (3 kết quả, KHÔNG tính số 1!) nên xác suất ra số nguyên tố là 3/6 = 1/2.",
+    labTitle:"🧪 Phòng thí nghiệm Ch.VIII: Gieo xúc xắc 6 mặt kiểm chứng Xác suất thực nghiệm",
+    exs:[
+      {lvl:"NB",q:"Xác suất của biến cố không thể bằng:",opts:["0","1","1/2","0,5"],ans:0,hint:"Biến cố không bao giờ xảy ra có 0 kết quả thuận lợi.",exp:"Biến cố không thể có xác suất bằng 0."},
+      {lvl:"TH",q:"Gieo một con xúc xắc cân đối 6 mặt. Xác suất xuất hiện mặt có số chấm là số nguyên tố là:",opts:["1/2","2/3","1/3","1/6"],ans:0,hint:"Các số nguyên tố từ 1 đến 6 là 2, 3, 5 (số 1 không phải số nguyên tố).",exp:"Có 3 mặt thuận lợi {2; 3; 5} trên 6 mặt ⇒ P = 3/6 = 1/2."},
+      {lvl:"VD",q:"Rút ngẫu nhiên 1 thẻ từ 10 thẻ đánh số 1 đến 10. Xác suất rút được thẻ ghi số chia hết cho 3 là:",opts:["3/10","1/3","2/5","1/5"],ans:0,hint:"Liệt kê các bội của 3 trong 1..10: 3, 6, 9.",exp:"Có 3 thẻ thuận lợi {3; 6; 9} trong 10 thẻ ⇒ P = 3/10."}
+    ],
+    fc:[
+      {q:"Xác suất của mọi biến cố luôn nằm trong đoạn từ 0 đến 1.",ok:true,exp:"Đúng! 0 ≤ P(A) ≤ 1."},
+      {q:"Biến cố chắc chắn có xác suất bằng 1.",ok:true,exp:"Đúng! Mọi kết quả đều thuận lợi nên P = n/n = 1."},
+      {q:"Gieo xúc xắc 6 mặt, xác suất ra số chấm chia hết cho 2 là 1/3.",ok:false,exp:"Bẫy! Có 3 mặt chẵn {2; 4; 6} trên 6 mặt nên P = 3/6 = 1/2."},
+      {q:"Xác suất của một biến cố có thể bằng 1,2.",ok:false,exp:"Bẫy! Xác suất không bao giờ vượt quá 1 (100%)."},
+      {q:"Số 1 là số nguyên tố khi tính xác suất gieo xúc xắc.",ok:false,exp:"Bẫy! Số 1 không phải số nguyên tố; các mặt nguyên tố chỉ là 2, 3, 5."}
+    ]
+  },
+  {
+    id:9,term:2,code:"Ch.IX",name:"Quan hệ giữa các yếu tố trong tam giác",
+    bi:"Thầy ơi, em có 3 que tính dài 3 cm, 4 cm và 7 cm, ghép lại chắc thành tam giác đẹp lắm nhỉ?",
+    thay:"Thử ghép xem nào Bi: 3 + 4 = 7! Hai que ngắn nằm bẹp dí trùng khít lên que 7 cm luôn, không nhấc lên thành tam giác được đâu! Phải có tổng hai cạnh LỚN HƠN HẲN cạnh thứ ba nhé!",
+    cards:[
+      {t:"Góc – Cạnh đối diện & Đường vuông góc",items:["Trong một tam giác, góc đối diện với cạnh lớn hơn là góc lớn hơn (và ngược lại).","Trong các đường vuông góc và đường xiên kẻ từ một điểm đến một đường thẳng, đường vuông góc là NGẮN NHẤT.","Bất đẳng thức tam giác: |a - b| < c < a + b."]},
+      {t:"4 đường đồng quy trong tam giác",items:["Ba đường trung tuyến đồng quy tại TRỌNG TÂM G: AG = (2/3)AM.","Ba đường phân giác đồng quy tại 1 điểm cách đều 3 cạnh.","Ba đường trung trực đồng quy tại 1 điểm cách đều 3 đỉnh; ba đường cao đồng quy tại TRỰC TÂM."]}
+    ],
+    trap:"Nhớ phân biệt: Trọng tâm chia trung tuyến tỉ lệ 2/3 từ ĐỈNH (AG = 2/3 AM) và 1/3 từ TRUNG ĐIỂM (GM = 1/3 AM), đừng đảo ngược!",
+    labTitle:"🧪 Phòng thí nghiệm Ch.IX: Kiểm chứng Bất đẳng thức tam giác (Kéo 3 cạnh a, b, c)",
+    exs:[
+      {lvl:"NB",q:"Trong tam giác ABC có góc A = 80°, góc B = 40°, góc C = 60°. Cạnh lớn nhất của tam giác là:",opts:["BC","AB","AC","Không xác định"],ans:0,hint:"Cạnh lớn nhất đối diện với góc lớn nhất.",exp:"Góc A = 80° lớn nhất ⇒ cạnh đối diện là BC lớn nhất."},
+      {lvl:"TH",q:"Bộ ba đoạn thẳng nào KHÔNG thể lập thành một tam giác?",opts:["3 cm; 4 cm; 7 cm","4 cm; 5 cm; 6 cm","5 cm; 5 cm; 8 cm","6 cm; 8 cm; 10 cm"],ans:0,hint:"Kiểm tra tổng 2 cạnh nhỏ có lớn hơn hẳn cạnh lớn nhất không.",exp:"Vì 3 + 4 = 7 (không lớn hơn 7) nên không tạo thành tam giác."},
+      {lvl:"VD",q:"Cho △ABC có trọng tâm G và đường trung tuyến BM = 15 cm. Độ dài đoạn GM là:",opts:["5 cm","10 cm","7,5 cm","3 cm"],ans:0,hint:"GM là đoạn từ trọng tâm đến trung điểm, bằng 1/3 BM.",exp:"GM = (1/3)·BM = (1/3)·15 = 5 cm."}
+    ],
+    fc:[
+      {q:"Trong một tam giác, tổng độ dài hai cạnh bất kì luôn lớn hơn độ dài cạnh còn lại.",ok:true,exp:"Đúng! Đây là Bất đẳng thức tam giác."},
+      {q:"Ba đoạn thẳng 2 cm, 3 cm, 5 cm tạo thành một tam giác.",ok:false,exp:"Bẫy! Vì 2 + 3 = 5, không thỏa mãn 2 + 3 > 5."},
+      {q:"Đường vuông góc ngắn hơn mọi đường xiên kẻ từ cùng một điểm đến một đường thẳng.",ok:true,exp:"Đúng! Định lí quan hệ giữa đường vuông góc và đường xiên."},
+      {q:"Trọng tâm tam giác là giao điểm của ba đường cao.",ok:false,exp:"Bẫy! Giao điểm 3 đường cao là TRỰC TÂM; trọng tâm là giao điểm 3 đường trung tuyến."},
+      {q:"Giao điểm ba đường trung trực của tam giác cách đều ba đỉnh của tam giác đó.",ok:true,exp:"Đúng! Đây là tâm đường tròn ngoại tiếp tam giác."}
+    ]
+  },
+  {
+    id:10,term:2,code:"Ch.X",name:"Một số hình khối trong thực tiễn",
+    bi:"Thầy ơi, tính diện tích xung quanh hình hộp chữ nhật có cộng thêm 2 mặt đáy vào không ạ?",
+    thay:"Không nhé Bi! XUNG QUANH chỉ tính 4 mặt bên thôi: S_xq = 2·(a + b)·h (Chu vi đáy × chiều cao). Chỉ khi nào đề hỏi diện tích TOÀN PHẦN mới cộng thêm 2 mặt đáy!",
+    cards:[
+      {t:"Hình hộp chữ nhật & Hình lập phương",items:["Hình hộp chữ nhật (a, b, h): 6 mặt, 8 đỉnh, 12 cạnh. S_xq = 2(a+b)h ; V = a·b·h.","Hình lập phương cạnh a: S_xq = 4a² ; S_tp = 6a² ; V = a³.","Đổi đơn vị: 1 dm³ = 1 lít = 1000 cm³ ; 1 m³ = 1000 lít."]},
+      {t:"Hình lăng trụ đứng tam giác & tứ giác",items:["Các mặt bên là hình chữ nhật, hai đáy là hai đa giác bằng nhau và song song.","Diện tích xung quanh: S_xq = C_đáy · h.","Thể tích: V = S_đáy · h."]}
+    ],
+    trap:"Khi tính thể tích hình lăng trụ đứng TAM GIÁC, nhớ diện tích đáy tam giác vuông là (1/2)·cạnh góc vuông 1·cạnh góc vuông 2 (rất hay quên nhân 1/2!).",
+    labTitle:"🧪 Phòng thí nghiệm Ch.X: Mô phỏng Hình hộp chữ nhật (Tính S_xq, S_tp và Thể tích V)",
+    exs:[
+      {lvl:"NB",q:"Một hình lập phương có cạnh 5 cm thì thể tích của nó bằng:",opts:["125 cm³","150 cm³","100 cm³","25 cm³"],ans:0,hint:"Thể tích hình lập phương V = a³.",exp:"V = 5³ = 5 · 5 · 5 = 125 cm³."},
+      {lvl:"TH",q:"Hình lăng trụ đứng tam giác có chu vi đáy 18 cm và chiều cao 10 cm. Diện tích xung quanh của nó là:",opts:["180 cm²","90 cm²","28 cm²","360 cm²"],ans:0,hint:"S_xq = Chu vi đáy × chiều cao.",exp:"S_xq = 18 · 10 = 180 cm²."},
+      {lvl:"VD",q:"Một bể nước hình hộp chữ nhật dài 2 m, rộng 1,5 m, cao 1 m chứa đầy nước. Số lít nước trong bể là:",opts:["3000 lít","300 lít","30 lít","3 lít"],ans:0,hint:"Tính V theo m³ rồi đổi 1 m³ = 1000 lít.",exp:"V = 2 · 1,5 · 1 = 3 m³ = 3000 dm³ = 3000 lít."}
+    ],
+    fc:[
+      {q:"Hình hộp chữ nhật có 6 mặt, 8 đỉnh và 12 cạnh.",ok:true,exp:"Đúng! Đặc điểm cơ bản của hình hộp chữ nhật."},
+      {q:"Thể tích hình lăng trụ đứng bằng Chu vi đáy nhân với chiều cao.",ok:false,exp:"Bẫy! Chu vi đáy × chiều cao là Diện tích XUNG QUANH; Thể tích phải là Diện tích đáy × chiều cao."},
+      {q:"Hình lập phương cạnh a có diện tích xung quanh là 4a².",ok:true,exp:"Đúng! Gồm 4 mặt bên hình vuông cạnh a."},
+      {q:"1 dm³ nước tương đương với 1 lít nước.",ok:true,exp:"Đúng! Quy đổi cực hay dùng trong toán thực tế."},
+      {q:"Các mặt bên của hình lăng trụ đứng là các hình tam giác.",ok:false,exp:"Bẫy! Các mặt bên của hình lăng trụ đứng luôn là các HÌNH CHỮ NHẬT."}
+    ]
+  }
+];
+
+/* 5 Zero-G Decks (10 cards each = 50 cards) */
+const ZG_DECKS=[
+  {id:0,name:"Bộ 1: Số hữu tỉ & Số thực",cards:[...CHS[0].fc,...CHS[1].fc]},
+  {id:1,name:"Bộ 2: Góc, Song song & Tam giác",cards:[...CHS[2].fc,...CHS[3].fc]},
+  {id:2,name:"Bộ 3: Thống kê & Tỉ lệ thức",cards:[...CHS[4].fc,...CHS[5].fc]},
+  {id:3,name:"Bộ 4: Đa thức & Xác suất",cards:[...CHS[6].fc,...CHS[7].fc]},
+  {id:4,name:"Bộ 5: Quan hệ △ & Hình khối",cards:[...CHS[8].fc,...CHS[9].fc]}
+];
+
+/* 10 INTERACTIVE SVG LABS (1 PER CHAPTER, 100% DARK-MODE SAFE) */
+function renderLab(chId,host){
+  if(chId===1){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Tử số a: <input type="range" id="l1-a" min="-6" max="6" value="-2"><span id="l1-av">-2</span>/4</label>
+        <label>Tử số b: <input type="range" id="l1-b" min="-6" max="6" value="5"><span id="l1-bv">5</span>/4</label>
+      </div>
+      <div class="svg-wrap" id="l1-svg"></div>
+      <div class="lab-out" id="l1-out"></div>`;
+    const upd=()=>{
+      const a=+$("l1-a").value,b=+$("l1-b").value,s=a+b;
+      $("l1-av").textContent=a;$("l1-bv").textContent=b;
+      const toX=v=>210+v*24;
+      let ticks="";
+      for(let i=-8;i<=8;i++){
+        const x=toX(i);
+        ticks+=`<line x1="${x}" y1="74" x2="${x}" y2="86" stroke="var(--mu)" stroke-width="${i%4===0?2:1}"/>`;
+        if(i%4===0) ticks+=`<text x="${x}" y="102" fill="var(--in)" font-size="12" font-weight="800" text-anchor="middle">${i/4}</text>`;
+      }
+      const xa=toX(a),xs=toX(Math.max(-8,Math.min(8,s)));
+      $("l1-svg").innerHTML=`<svg viewBox="0 0 420 120" width="420" height="120">
+        <line x1="16" y1="80" x2="404" y2="80" stroke="var(--in)" stroke-width="2"/>
+        ${ticks}
+        <path d="M${xa},74 Q${(xa+xs)/2},24 ${xs},74" fill="none" stroke="var(--ac)" stroke-width="2.6" stroke-dasharray="5,3"/>
+        <circle cx="${xa}" cy="80" r="6" fill="var(--p)"/>
+        <circle cx="${xs}" cy="80" r="6" fill="var(--dg)"/>
+        <text x="${xa}" y="66" fill="var(--p)" font-size="12" font-weight="800" text-anchor="middle">${a}/4</text>
+        <text x="${xs}" y="22" fill="var(--dg)" font-size="12" font-weight="800" text-anchor="middle">Tổng = ${fmtFrac(s,4)}</text>
+      </svg>`;
+      $("l1-out").textContent=`(${fmtFrac(a,4)}) + (${fmtFrac(b,4)}) = ${s}/4 = ${fmtFrac(s,4)} (dạng thập phân: ${(s/4).toFixed(2)})`;
+    };
+    $("l1-a").oninput=$("l1-b").oninput=upd;upd();
+  } else if(chId===2){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Số thực x: <input type="range" id="l2-x" min="-9" max="9" value="-5"><span id="l2-xv">-5</span></label>
+      </div>
+      <div class="svg-wrap" id="l2-svg"></div>
+      <div class="lab-out" id="l2-out"></div>`;
+    const upd=()=>{
+      const x=+$("l2-x").value,ax=Math.abs(x),sq=x*x;
+      $("l2-xv").textContent=x;
+      const cx=210,px=cx+x*18;
+      $("l2-svg").innerHTML=`<svg viewBox="0 0 420 120" width="420" height="120">
+        <line x1="20" y1="78" x2="400" y2="78" stroke="var(--in)" stroke-width="2"/>
+        <line x1="${cx}" y1="68" x2="${cx}" y2="88" stroke="var(--in)" stroke-width="2.4"/>
+        <text x="${cx}" y="104" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">0</text>
+        <line x1="${cx}" y1="54" x2="${px}" y2="54" stroke="var(--p)" stroke-width="4"/>
+        <circle cx="${px}" cy="78" r="6" fill="var(--ac)"/>
+        <text x="${px}" y="104" fill="var(--ac)" font-size="13" font-weight="800" text-anchor="middle">x = ${x}</text>
+        <text x="${(cx+px)/2}" y="44" fill="var(--p)" font-size="13" font-weight="800" text-anchor="middle">Khoảng cách |x| = ${ax}</text>
+      </svg>`;
+      $("l2-out").textContent=`x = ${x} ⇒ x² = ${sq} ⇒ √(x²) = √${sq} = ${ax} = |${x}| (Luôn không âm!).`;
+    };
+    $("l2-x").oninput=upd;upd();
+  } else if(chId===3){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Góc α = <input type="range" id="l3-a" min="35" max="145" value="65"><span id="l3-av">65</span>°</label>
+      </div>
+      <div class="svg-wrap" id="l3-svg"></div>
+      <div class="lab-out" id="l3-out"></div>`;
+    const upd=()=>{
+      const a=+$("l3-a").value,b=180-a;
+      $("l3-av").textContent=a;
+      $("l3-svg").innerHTML=svgParallelAngles(a);
+      $("l3-out").textContent=`Khi a // b và A₁ = ${a}°: Góc đồng vị B₁ = ${a}° | Góc so le trong = ${a}° | Góc kề bù B₂ = ${b}° | Góc trong cùng phía = ${b}°.`;
+    };
+    $("l3-a").oninput=upd;upd();
+  } else if(chId===4){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Trường hợp: <select id="l4-m"><option value="c.c.c">c.c.c (3 cạnh)</option><option value="c.g.c">c.g.c (2 cạnh &amp; góc xen giữa)</option><option value="g.c.g">g.c.g (1 cạnh &amp; 2 góc kề)</option></select></label>
+        <label>Dịch chuyển khớp chồng: <input type="range" id="l4-s" min="0" max="100" value="25"><span id="l4-sv">25</span>%</label>
+      </div>
+      <div class="svg-wrap" id="l4-svg"></div>
+      <div class="lab-out" id="l4-out"></div>`;
+    const upd=()=>{
+      const m=$("l4-m").value,s=+$("l4-s").value;
+      $("l4-sv").textContent=s;
+      const dx=155*(1-s/100);
+      $("l4-svg").innerHTML=`<svg viewBox="0 0 400 180" width="400" height="180">
+        <polygon points="45,148 165,148 105,34" fill="var(--pl)" stroke="var(--p)" stroke-width="2.6"/>
+        <text x="105" y="25" fill="var(--p)" font-size="13" font-weight="800" text-anchor="middle">A</text>
+        <text x="34" y="156" fill="var(--p)" font-size="13" font-weight="800">B</text>
+        <text x="172" y="156" fill="var(--p)" font-size="13" font-weight="800">C</text>
+        <g transform="translate(${dx.toFixed(1)},0)" opacity="0.82">
+          <polygon points="45,148 165,148 105,34" fill="var(--al)" stroke="var(--ac)" stroke-width="2.4" stroke-dasharray="6,3"/>
+          <text x="105" y="108" fill="var(--ad)" font-size="12" font-weight="800" text-anchor="middle">△DEF (${m})</text>
+        </g>
+      </svg>`;
+      $("l4-out").textContent=s===100?`✅ Khớp chồng hoàn hảo 100%! Suy ra △ABC = △DEF theo trường hợp (${m}).`:`Kéo thanh trượt tới 100% để thấy △DEF trùng khít lên △ABC theo trường hợp (${m}).`;
+    };
+    $("l4-m").onchange=$("l4-s").oninput=upd;upd();
+  } else if(chId===5){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Toán: <input type="range" id="l5-1" min="10" max="50" value="30"><span id="l5-1v">30</span>%</label>
+        <label>Tin: <input type="range" id="l5-2" min="10" max="40" value="25"><span id="l5-2v">25</span>%</label>
+        <label>Văn: <input type="range" id="l5-3" min="10" max="30" value="20"><span id="l5-3v">20</span>%</label>
+      </div>
+      <div class="svg-wrap" id="l5-svg"></div>
+      <div class="lab-out" id="l5-out"></div>`;
+    const upd=()=>{
+      let p1=+$("l5-1").value,p2=+$("l5-2").value,p3=+$("l5-3").value;
+      if(p1+p2+p3>95){p3=95-p1-p2;if(p3<5){p2=90-p1;p3=5;}}
+      const p4=100-p1-p2-p3;
+      $("l5-1v").textContent=p1;$("l5-2v").textContent=p2;$("l5-3v").textContent=p3;
+      $("l5-svg").innerHTML=svgPieChart([p1,p2,p3,p4],["CLB Toán","CLB Tin học","CLB Văn học","CLB Thể thao"]);
+      $("l5-out").textContent=`Góc ở tâm tương ứng (p × 3,6°): Toán = ${(p1*3.6).toFixed(1)}° | Tin = ${(p2*3.6).toFixed(1)}° | Văn = ${(p3*3.6).toFixed(1)}° | Thể thao (${p4}%) = ${(p4*3.6).toFixed(1)}°.`;
+    };
+    $("l5-1").oninput=$("l5-2").oninput=$("l5-3").oninput=upd;upd();
+  } else if(chId===6){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Chế độ: <select id="l6-m"><option value="th">Tỉ lệ thuận (y = k·x)</option><option value="ng">Tỉ lệ nghịch (y = a/x)</option></select></label>
+        <label>Hệ số k / a: <input type="range" id="l6-k" min="1" max="12" value="6"><span id="l6-kv">6</span></label>
+      </div>
+      <div class="svg-wrap" id="l6-svg"></div>
+      <div class="lab-out" id="l6-out"></div>`;
+    const upd=()=>{
+      const m=$("l6-m").value,k=+$("l6-k").value;
+      $("l6-kv").textContent=k;
+      let pts="",dots="";
+      for(let i=1;i<=6;i++){
+        const y=m==="th"?(k*i)/3:k/i;
+        const sx=45+i*52,sy=165-Math.min(135,y*14);
+        pts+=`${sx.toFixed(1)},${sy.toFixed(1)} `;
+        dots+=`<circle cx="${sx.toFixed(1)}" cy="${sy.toFixed(1)}" r="4.5" fill="var(--ac)"/>`;
+      }
+      $("l6-svg").innerHTML=`<svg viewBox="0 0 380 190" width="380" height="190">
+        <line x1="45" y1="165" x2="365" y2="165" stroke="var(--in)" stroke-width="2"/>
+        <line x1="45" y1="165" x2="45" y2="18" stroke="var(--in)" stroke-width="2"/>
+        <text x="358" y="182" fill="var(--in)" font-size="12" font-weight="800">x</text>
+        <text x="30" y="24" fill="var(--in)" font-size="12" font-weight="800">y</text>
+        <polyline points="${pts}" fill="none" stroke="var(--p)" stroke-width="3"/>
+        ${dots}
+      </svg>`;
+      $("l6-out").textContent=m==="th"
+        ?`Tỉ lệ thuận y = ${k}x: khi x = 1 → y = ${k}; x = 2 → y = ${2*k}; x = 3 → y = ${3*k} (x tăng thì y tăng theo tỉ lệ).`
+        :`Tỉ lệ nghịch y = ${k}/x: khi x = 1 → y = ${k}; x = 2 → y = ${(k/2).toFixed(1)}; x = 3 → y = ${(k/3).toFixed(2)} (x·y = ${k} không đổi).`;
+    };
+    $("l6-m").onchange=$("l6-k").oninput=upd;upd();
+  } else if(chId===7){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Thử giá trị x = <input type="range" id="l7-x" min="-3" max="5" value="2"><span id="l7-xv">2</span></label>
+        <span class="muted">Đa thức mẫu: P(x) = x² - 3x + 2</span>
+      </div>
+      <div class="svg-wrap" id="l7-svg"></div>
+      <div class="lab-out" id="l7-out"></div>`;
+    const upd=()=>{
+      const x=+$("l7-x").value,val=x*x-3*x+2;
+      $("l7-xv").textContent=x;
+      const col=val===0?"var(--ok)":"var(--p)";
+      $("l7-svg").innerHTML=`<svg viewBox="0 0 380 120" width="380" height="120">
+        <rect x="20" y="20" width="340" height="80" rx="12" fill="var(--s2)" stroke="${col}" stroke-width="2.5"/>
+        <text x="190" y="54" fill="var(--in)" font-size="16" font-weight="800" text-anchor="middle">P(${x}) = (${x})² - 3·(${x}) + 2 = ${val}</text>
+        <text x="190" y="82" fill="${col}" font-size="14" font-weight="800" text-anchor="middle">${val===0?"🎉 ĐÂY LÀ NGHIỆM CỦA ĐA THỨC P(x)!":"Chưa bằng 0 → Không phải nghiệm (Thử x = 1 hoặc x = 2)"}</text>
+      </svg>`;
+      $("l7-out").textContent=val===0?`✅ Vì P(${x}) = 0 nên x = ${x} là một nghiệm của đa thức P(x) = x² - 3x + 2.`:`P(${x}) = ${val} ≠ 0 nên x = ${x} không phải nghiệm của P(x).`;
+    };
+    $("l7-x").oninput=upd;upd();
+  } else if(chId===8){
+    const cnt=[0,0,0,0,0,0];let total=0;
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <button class="btn bp bsm" id="l8-r1">🎲 Gieo 1 lần</button>
+        <button class="btn ba bsm" id="l8-r20">🎲 Gieo nhanh 20 lần</button>
+        <button class="btn bsm" id="l8-clr">↻ Đặt lại</button>
+      </div>
+      <div class="svg-wrap" id="l8-svg"></div>
+      <div class="lab-out" id="l8-out"></div>`;
+    const draw=()=>{
+      const maxC=Math.max(1,...cnt);
+      let bars="";
+      for(let i=0;i<6;i++){
+        const h=(cnt[i]/maxC)*110;
+        const x=35+i*56;
+        bars+=`<rect x="${x}" y="${145-h}" width="36" height="${h}" rx="5" fill="var(--p)"/>`
+             +`<text x="${x+18}" y="164" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">Mặt ${i+1}</text>`
+             +`<text x="${x+18}" y="${138-h}" fill="var(--ac)" font-size="12" font-weight="800" text-anchor="middle">${cnt[i]}</text>`;
+      }
+      $("l8-svg").innerHTML=`<svg viewBox="0 0 390 176" width="390" height="176"><line x1="20" y1="145" x2="375" y2="145" stroke="var(--in)" stroke-width="2"/>${bars}</svg>`;
+      const ev=cnt[1]+cnt[3]+cnt[5];
+      $("l8-out").textContent=total===0?"Bấm nút để gieo xúc xắc và so sánh xác suất thực nghiệm ra mặt chẵn với lí thuyết 1/2 = 50%.":`Đã gieo ${total} lần | Số lần ra mặt chẵn (2,4,6): ${ev} ⇒ Xác suất thực nghiệm ≈ ${((ev/total)*100).toFixed(1)}% (Lí thuyết: 50%).`;
+    };
+    const roll=n=>{for(let i=0;i<n;i++){cnt[Math.floor(Math.random()*6)]++;total++;}draw();};
+    $("l8-r1").onclick=()=>roll(1);$("l8-r20").onclick=()=>roll(20);
+    $("l8-clr").onclick=()=>{cnt.fill(0);total=0;draw();};draw();
+  } else if(chId===9){
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Cạnh a: <input type="range" id="l9-a" min="2" max="10" value="5"><span id="l9-av">5</span></label>
+        <label>Cạnh b: <input type="range" id="l9-b" min="2" max="10" value="6"><span id="l9-bv">6</span></label>
+        <label>Cạnh c: <input type="range" id="l9-c" min="2" max="12" value="8"><span id="l9-cv">8</span></label>
+      </div>
+      <div class="svg-wrap" id="l9-svg"></div>
+      <div class="lab-out" id="l9-out"></div>`;
+    const upd=()=>{
+      const a=+$("l9-a").value,b=+$("l9-b").value,c=+$("l9-c").value;
+      $("l9-av").textContent=a;$("l9-bv").textContent=b;$("l9-cv").textContent=c;
+      const ok=(a+b>c)&&(a+c>b)&&(b+c>a);
+      if(ok){
+        const sc=18;
+        const x0=70,y0=150,x1=x0+c*sc,y1=y0;
+        const cosA=(c*c+a*a-b*b)/(2*c*a);
+        const sinA=Math.sqrt(Math.max(0,1-cosA*cosA));
+        const x2=x0+a*sc*cosA,y2=y0-a*sc*sinA;
+        $("l9-svg").innerHTML=`<svg viewBox="0 0 360 175" width="360" height="175">
+          <polygon points="${x0},${y0} ${x1.toFixed(1)},${y1} ${x2.toFixed(1)},${y2.toFixed(1)}" fill="var(--pl)" stroke="var(--p)" stroke-width="2.6"/>
+          <text x="${((x0+x1)/2).toFixed(1)}" y="168" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">c = ${c}</text>
+          <text x="${((x0+x2)/2-14).toFixed(1)}" y="${((y0+y2)/2).toFixed(1)}" fill="var(--ac)" font-size="13" font-weight="800">a = ${a}</text>
+          <text x="${((x1+x2)/2+10).toFixed(1)}" y="${((y1+y2)/2).toFixed(1)}" fill="var(--p)" font-size="13" font-weight="800">b = ${b}</text>
+        </svg>`;
+        $("l9-out").textContent=`✅ Tạo thành tam giác hợp lệ! Vì |${a}-${b}| = ${Math.abs(a-b)} < ${c} < ${a+b}.`;
+      } else {
+        $("l9-svg").innerHTML=`<svg viewBox="0 0 360 120" width="360" height="120">
+          <rect x="20" y="20" width="320" height="80" rx="12" fill="var(--dl)" stroke="var(--dg)" stroke-width="2"/>
+          <text x="180" y="65" fill="var(--dg)" font-size="15" font-weight="800" text-anchor="middle">⚠️ KHÔNG tạo được tam giác (${a}; ${b}; ${c})!</text>
+        </svg>`;
+        $("l9-out").textContent=`❌ Vi phạm Bất đẳng thức tam giác! Tổng hai cạnh nhỏ hơn hoặc bằng cạnh còn lại.`;
+      }
+    };
+    $("l9-a").oninput=$("l9-b").oninput=$("l9-c").oninput=upd;upd();
+  } else {
+    host.innerHTML=`
+      <div class="lab-ctrl">
+        <label>Dài a: <input type="range" id="l10-a" min="3" max="12" value="8"><span id="l10-av">8</span> cm</label>
+        <label>Rộng b: <input type="range" id="l10-b" min="2" max="10" value="5"><span id="l10-bv">5</span> cm</label>
+        <label>Cao h: <input type="range" id="l10-h" min="2" max="10" value="6"><span id="l10-hv">6</span> cm</label>
+      </div>
+      <div class="svg-wrap" id="l10-svg"></div>
+      <div class="lab-out" id="l10-out"></div>`;
+    const upd=()=>{
+      const a=+$("l10-a").value,b=+$("l10-b").value,h=+$("l10-h").value;
+      $("l10-av").textContent=a;$("l10-bv").textContent=b;$("l10-hv").textContent=h;
+      $("l10-svg").innerHTML=svgPrismBox(a,b,h);
+      const sxq=2*(a+b)*h,stp=sxq+2*a*b,v=a*b*h;
+      $("l10-out").textContent=`S_xq = 2(${a}+${b})·${h} = ${sxq} cm² | S_tp = ${stp} cm² | Thể tích V = ${a}·${b}·${h} = ${v} cm³ (${(v/1000).toFixed(3)} lít).`;
+    };
+    $("l10-a").oninput=$("l10-b").oninput=$("l10-h").oninput=upd;upd();
+  }
+}
+/* =========================================================================
+   PART 4: APP STATE, EXAM/CHAPTER RENDERERS, DRILL, ZALO SYNC & ZERO-G
+   ========================================================================= */
+const $=id=>document.getElementById(id);
+const LS_KEY="toan7_kntt_thanhan_2026_v1";
+let S={
+  view:"exam",dark:false,tv:false,
+  curEx:1,exFilter:"all",exams:{},
+  curCh:1,chSub:"learn",chLvl:"all",chSearch:"",
+  termOpen:{1:true,2:true},
+  zgDeck:0
+};
+function loadS(){
+  try{
+    const raw=localStorage.getItem(LS_KEY);
+    if(raw){const p=JSON.parse(raw);Object.assign(S,p);}
+  }catch(_){}
+}
+function saveS(){
+  try{localStorage.setItem(LS_KEY,JSON.stringify(S));}catch(_){}
+}
+let toastTimer=null;
+function toast(msg){
+  const el=$("toast");el.textContent=msg;el.classList.add("show");
+  clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2800);
+}
+function copyText(txt){
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>toast("Đã sao chép mã báo cáo! Dán vào Zalo để gửi Thầy/Cô.")).catch(()=>fallbackCopy(txt));
+  } else fallbackCopy(txt);
+}
+function fallbackCopy(txt){
+  const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");toast("Đã sao chép mã báo cáo!");}catch(_){toast("Vui lòng bôi đen và bấm Ctrl+C.");}
+  document.body.removeChild(ta);
+}
+
+/* ---------- REPORT CODE ENCODE / DECODE ---------- */
+function buildReportCode(ex,st){
+  const wrong=[];
+  let mcPts=0;
+  ex.mc.forEach((q,i)=>{
+    if(st.mc[i]===q.ans) mcPts+=0.25;
+    else wrong.push("C"+(i+1));
+  });
+  const tlPts=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);
+  const tail=wrong.length?`SAI:${wrong.join(",")}`:"FULL";
+  return `${ex.code}-${mcPts.toFixed(2)}D-TL${tlPts.toFixed(2)}-${tail}`;
+}
+function parseReportCode(raw){
+  const m=String(raw||"").trim().toUpperCase().match(/^T7-DE(\d{2})-(\d+(?:\.\d+)?)D-TL(\d+(?:\.\d+)?)-(FULL|SAI:[C0-9,]+)$/);
+  if(!m) return null;
+  const id=parseInt(m[1],10);
+  if(id<1||id>30) return null;
+  const mc=parseFloat(m[2]),tl=parseFloat(m[3]);
+  const wrong=m[4]==="FULL"?[]:m[4].slice(4).split(",").filter(Boolean);
+  return {id,code:`T7-DE${m[1]}`,mc,tl,total:+(mc+tl).toFixed(2),wrong};
+}
+
+/* ---------- EXAM STATE & TIMER ---------- */
+const EX_CACHE={};
+const getEx=id=>EX_CACHE[id]||(EX_CACHE[id]=genExam(id));
+function getExState(id){
+  if(!S.exams[id]) S.exams[id]={mc:{},tl:[0,0,0,0,0],sub:false,sec:5400};
+  return S.exams[id];
+}
+let tInt=null,tRun=false;
+function stopTimer(){tRun=false;clearInterval(tInt);tInt=null;}
+function fmtTime(sec){
+  const m=Math.floor(sec/60),s=sec%60;
+  return `${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+}
+function tickTimer(){
+  const st=getExState(S.curEx);
+  if(st.sec>0){
+    st.sec--;
+    const el=$("ex-timer");
+    if(el){el.textContent="⏱ "+fmtTime(st.sec);el.classList.toggle("warn",st.sec<=300);}
+    if(st.sec%5===0) saveS();
+  } else {
+    stopTimer();
+    if(!st.sub){st.sub=true;saveS();renderExamAll();toast("⏰ Hết giờ 90 phút! Hệ thống đã tự động nộp bài.");}
+  }
+}
+
+function updateTopProgress(){
+  const done=Object.values(S.exams).filter(x=>x&&x.sub).length;
+  $("prog-pill").textContent=`Đã nộp: ${done}/30`;
+}
+
+function renderExamGrid(){
+  const g=$("ex-grid");
+  let html="",shown=0;
+  for(let i=1;i<=30;i++){
+    const st=S.exams[i];
+    const isHK1=i<=15;
+    const isDone=!!(st&&st.sub);
+    const isDraft=!!(st&&!st.sub&&(Object.keys(st.mc||{}).length>0||st.sec<5400));
+    if(S.exFilter==="hk1"&&!isHK1) continue;
+    if(S.exFilter==="hk2"&&isHK1) continue;
+    if(S.exFilter==="todo"&&isDone) continue;
+    if(S.exFilter==="done"&&!isDone) continue;
+    shown++;
+    let subTxt=isHK1?"HK1":"HK2";
+    if(isDone){
+      const ex=getEx(i);
+      const mcP=ex.mc.reduce((a,q,idx)=>a+(st.mc[idx]===q.ans?0.25:0),0);
+      const tlP=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);
+      subTxt=`${(mcP+tlP).toFixed(2)}đ`;
+    } else if(isDraft) subTxt="Đang làm";
+    const cls=`ex ${isHK1?"hk1":"hk2"} ${i===S.curEx?"cur":""} ${isDone?"done":isDraft?"draft":""}`;
+    html+=`<button class="${cls}" data-ex="${i}"><b>Đề ${String(i).padStart(2,"0")}</b><small>${subTxt}</small></button>`;
+  }
+  g.innerHTML=html||`<div class="muted">Không có đề nào khớp bộ lọc.</div>`;
+  $("ex-stat").textContent=`Đang hiển thị ${shown}/30 đề · Mã đang mở: T7-DE${String(S.curEx).padStart(2,"0")}`;
+  g.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>{
+    stopTimer();S.curEx=+b.dataset.ex;saveS();renderExamAll();
+  });
+}
+
+function renderExamPaper(){
+  const ex=getEx(S.curEx);
+  const st=getExState(S.curEx);
+  const mcP=ex.mc.reduce((a,q,idx)=>a+(st.mc[idx]===q.ans?0.25:0),0);
+  const tlP=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);
+  const wrongIdx=[];
+  ex.mc.forEach((q,i)=>{if(st.mc[i]!==q.ans) wrongIdx.push(i);});
+
+  let html=`
+    <div class="ex-head">
+      <div>
+        <span class="badge ${ex.isHK1?"":"badge-hk2"}">${ex.code} · ${ex.isHK1?"HỌC KÌ I":"HỌC KÌ II &amp; CẢ NĂM"}</span>
+        <h3 style="margin:6px 0 2px">${ex.title}</h3>
+        <div class="muted">Thời gian: 90 phút · Thang điểm 10,0 (Trắc nghiệm 3,0đ + Tự luận 7,0đ)</div>
+      </div>
+      <div class="row no-p">
+        <span class="timer ${st.sec<=300?"warn":""}" id="ex-timer">⏱ ${fmtTime(st.sec)}</span>
+        <button class="btn bp bsm" id="btn-t-toggle">${tRun?"⏸ Tạm dừng":"▶ Bắt đầu"}</button>
+        <button class="btn bsm" id="btn-ex-reset">↻ Làm lại</button>
+      </div>
+    </div>`;
+
+  if(st.sub){
+    const rCode=buildReportCode(ex,st);
+    html+=`
+      <div class="res-box">
+        <div class="row sp">
+          <div>
+            <b>🎉 KẾT QUẢ BÀI LÀM (${ex.code})</b><br>
+            <span>Trắc nghiệm: <b>${mcP.toFixed(2)} / 3,00đ</b> (${12-wrongIdx.length}/12 câu đúng) · Tự luận tự chấm: <b>${tlP.toFixed(2)} / 7,00đ</b> · Tổng: <b>${(mcP+tlP).toFixed(2)} / 10,00đ</b></span>
+          </div>
+          <div class="row no-p">
+            ${wrongIdx.length?`<button class="btn ba" id="btn-drill">🎯 Luyện lại ${wrongIdx.length} câu sai</button>`:`<span class="badge badge-nb">🏆 Trắc nghiệm 12/12!</span>`}
+          </div>
+        </div>
+        <div class="mt">
+          <div class="muted">Mã báo cáo đồng bộ gửi Zalo cho giáo viên:</div>
+          <div class="row">
+            <span class="code-pill" id="rep-code">${rCode}</span>
+            <button class="btn bp bsm no-p" id="btn-copy-code">📋 Sao chép mã Zalo</button>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  html+=`<div class="sec-title"><span>PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm — 12 câu × 0,25đ)</span><span class="muted">Chọn 1 đáp án đúng nhất</span></div>`;
+  const letters=["A","B","C","D"];
+  ex.mc.forEach((q,i)=>{
+    const chosen=st.mc[i];
+    const qCls=st.sub?(chosen===q.ans?"q-item ok":"q-item bad"):"q-item";
+    html+=`<div class="${qCls}">
+      <div class="q-top">
+        <div class="q-txt"><b>Câu ${i+1}:</b> ${escHtml(q.q)}</div>
+        <span class="badge ${q.lvl==="NB"?"badge-nb":q.lvl==="TH"?"badge-th":"badge-vd"}">${q.ch} · ${q.lvl}</span>
+      </div>
+      <div class="opts">`;
+    q.opts.forEach((op,oi)=>{
+      let oCls="opt";
+      if(st.sub){
+        if(oi===q.ans) oCls+=" right";
+        else if(oi===chosen) oCls+=" wrong";
+      } else if(oi===chosen) oCls+=" sel";
+      html+=`<button class="${oCls}" data-qi="${i}" data-oi="${oi}" ${st.sub?"disabled":""}><span class="ok-k">${letters[oi]}</span><span>${escHtml(op)}</span></button>`;
+    });
+    html+=`</div>`;
+    if(st.sub) html+=`<div class="exp-box"><b>Giải thích:</b> ${escHtml(q.exp)}</div>`;
+    html+=`</div>`;
+  });
+
+  html+=`<div class="sec-title"><span>PHẦN II. TỰ LUẬN (7,0 điểm — 5 bài)</span><span class="muted">Bấm Xem đáp án để đối chiếu &amp; kéo thanh trượt tự chấm</span></div>`;
+  ex.tl.forEach((t,i)=>{
+    const curPts=Number(st.tl[i])||0;
+    html+=`<div class="tl-item">
+      <div class="row sp">
+        <b>${t.title}</b>
+        <button class="btn bsm no-p" data-sol="${i}">👁 Xem / Ẩn lời giải</button>
+      </div>
+      <div class="mt">${t.body}</div>
+      ${t.svg?`<div class="svg-wrap">${t.svg}</div>`:""}
+      <div class="tl-sol" id="sol-${i}">${t.sol}</div>
+      <div class="tl-grade no-p">
+        <span>Tự chấm Bài ${i+1}:</span>
+        <input type="range" min="0" max="${t.pts}" step="0.25" value="${curPts}" data-tl="${i}">
+        <span id="tl-v-${i}">${curPts.toFixed(2)} / ${t.pts.toFixed(2)}đ</span>
+      </div>
+    </div>`;
+  });
+
+  if(!st.sub){
+    html+=`<div class="row sp mt no-p">
+      <span class="muted">Đã chọn ${Object.keys(st.mc).length}/12 câu trắc nghiệm.</span>
+      <button class="btn bp" id="btn-submit" style="padding:10px 22px;font-size:.96em">✅ Nộp bài &amp; Chấm điểm</button>
+    </div>`;
+  }
+
+  $("ex-paper").innerHTML=html;
+
+  // Bind events
+  $("btn-t-toggle").onclick=()=>{
+    if(tRun){stopTimer();renderExamPaper();}
+    else{tRun=true;tInt=setInterval(tickTimer,1000);renderExamPaper();}
+  };
+  $("btn-ex-reset").onclick=()=>{
+    stopTimer();
+    S.exams[S.curEx]={mc:{},tl:[0,0,0,0,0],sub:false,sec:5400};
+    saveS();renderExamAll();toast(`Đã làm mới ${ex.code}!`);
+  };
+  $("ex-paper").querySelectorAll("[data-qi]").forEach(b=>b.onclick=()=>{
+    if(st.sub) return;
+    st.mc[+b.dataset.qi]=+b.dataset.oi;
+    saveS();renderExamAll();
+  });
+  $("ex-paper").querySelectorAll("[data-sol]").forEach(b=>b.onclick=()=>{
+    $("sol-"+b.dataset.sol).classList.toggle("open");
+  });
+  $("ex-paper").querySelectorAll("[data-tl]").forEach(inp=>inp.oninput=()=>{
+    const idx=+inp.dataset.tl;
+    st.tl[idx]=parseFloat(inp.value);
+    $("tl-v-"+idx).textContent=`${st.tl[idx].toFixed(2)} / ${ex.tl[idx].pts.toFixed(2)}đ`;
+    saveS();
+    if(st.sub){
+      const rc=$("rep-code");
+      if(rc) rc.textContent=buildReportCode(ex,st);
+      renderExamGrid();
+    }
+  });
+  const subBtn=$("btn-submit");
+  if(subBtn) subBtn.onclick=()=>{
+    stopTimer();st.sub=true;saveS();renderExamAll();
+    toast(`🎉 Đã nộp ${ex.code}! Xem kết quả và mã báo cáo ở đầu đề.`);
+    window.scrollTo({top:0,behavior:"smooth"});
+  };
+  const copyBtn=$("btn-copy-code");
+  if(copyBtn) copyBtn.onclick=()=>copyText($("rep-code").textContent);
+  const drillBtn=$("btn-drill");
+  if(drillBtn) drillBtn.onclick=()=>openDrill(ex.id,wrongIdx);
+}
+
+function renderExamAll(){
+  updateTopProgress();
+  renderExamGrid();
+  renderExamPaper();
+}
+
+/* ---------- TARGETED MISTAKE DRILL MODAL ---------- */
+let drillState={examId:1,list:[],pos:0,salt:0,curQ:null,answered:false};
+function openDrill(examId,wrongIdx){
+  drillState={examId,list:wrongIdx,pos:0,salt:0,curQ:getEx(examId).mc[wrongIdx[0]],answered:false};
+  $("m-drill").classList.add("open");
+  renderDrill();
+}
+function renderDrill(){
+  const {examId,list,pos,curQ,answered}=drillState;
+  const qIdx=list[pos];
+  const letters=["A","B","C","D"];
+  let html=`
+    <div class="row sp" style="margin-bottom:10px">
+      <span class="badge">Câu sai ${pos+1}/${list.length} (Gốc: Câu ${qIdx+1} · ${curQ.ch})</span>
+      <button class="btn ba bsm" id="dr-var">✨ Sinh biến thể số liệu mới</button>
+    </div>
+    <div class="q-item">
+      <div class="q-txt" style="margin-bottom:10px">${escHtml(curQ.q)}</div>
+      <div class="opts">
+        ${curQ.opts.map((o,i)=>`<button class="opt" data-di="${i}"><span class="ok-k">${letters[i]}</span><span>${escHtml(o)}</span></button>`).join("")}
+      </div>
+      <div id="dr-fb" class="exp-box" style="display:none"></div>
+    </div>
+    <div class="row sp mt">
+      <button class="btn bsm" id="dr-prev" ${pos===0?"disabled":""}>← Câu sai trước</button>
+      <button class="btn bp bsm" id="dr-next" ${pos>=list.length-1?"disabled":""}>Câu sai tiếp →</button>
+    </div>`;
+  $("m-drill-body").innerHTML=html;
+  $("m-drill-body").querySelectorAll("[data-di]").forEach(b=>b.onclick=()=>{
+    const oi=+b.dataset.di;
+    $("m-drill-body").querySelectorAll("[data-di]").forEach((x,i)=>{
+      x.disabled=true;
+      if(i===curQ.ans) x.classList.add("right");
+      else if(i===oi) x.classList.add("wrong");
+    });
+    const fb=$("dr-fb");
+    fb.style.display="block";
+    fb.innerHTML=(oi===curQ.ans?"<b>✅ Chính xác!</b> ":"<b>❌ Chưa đúng!</b> ")+escHtml(curQ.exp);
+  });
+  $("dr-var").onclick=()=>{
+    drillState.salt++;
+    drillState.curQ=genVariant(examId,qIdx,drillState.salt);
+    renderDrill();
+    toast("✨ Đã sinh biến thể số liệu mới cùng dạng toán!");
+  };
+  $("dr-prev").onclick=()=>{if(pos>0){drillState.pos--;drillState.salt=0;drillState.curQ=getEx(examId).mc[list[drillState.pos]];renderDrill();}};
+  $("dr-next").onclick=()=>{if(pos<list.length-1){drillState.pos++;drillState.salt=0;drillState.curQ=getEx(examId).mc[list[drillState.pos]];renderDrill();}};
+}
+
+/* ---------- CHAPTERS VIEW (10 CHAPTERS · TẬP 1 & TẬP 2) ---------- */
+function hlText(txt,kw){
+  const safe=escHtml(txt);
+  if(!kw) return safe;
+  const re=new RegExp(`(${kw.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")})`,"gi");
+  return safe.replace(re,'<mark class="hl">$1</mark>');
+}
+function renderChTree(){
+  const kw=S.chSearch.trim().toLowerCase();
+  let html="";
+  [1,2].forEach(term=>{
+    const list=CHS.filter(c=>c.term===term);
+    const open=S.termOpen[term]!==false;
+    html+=`<div class="term-hd" data-term="${term}"><span>${term===1?"📘 TẬP 1 (Chương I – V)":"📗 TẬP 2 (Chương VI – X)"}</span><span>${open?"▾":"▸"}</span></div>`;
+    if(open){
+      list.forEach(c=>{
+        const blob=(c.code+" "+c.name+" "+c.trap+" "+c.cards.map(x=>x.t+" "+x.items.join(" ")).join(" ")).toLowerCase();
+        if(kw&&!blob.includes(kw)) return;
+        html+=`<button class="ch-btn ${c.id===S.curCh?"on":""}" data-ch="${c.id}"><span class="ch-num">${c.code}</span><span>${hlText(c.name,S.chSearch.trim())}</span></button>`;
+      });
+    }
+  });
+  $("ch-tree").innerHTML=html||`<div class="muted">Không tìm thấy chương khớp từ khóa.</div>`;
+  $("ch-tree").querySelectorAll("[data-term]").forEach(h=>h.onclick=()=>{
+    const t=+h.dataset.term;S.termOpen[t]=!S.termOpen[t];saveS();renderChTree();
+  });
+  $("ch-tree").querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>{
+    S.curCh=+b.dataset.ch;saveS();renderChTree();renderChMain();
+  });
+}
+
+let fcState={idx:0,flip:false,ok:0,streak:0};
+function renderChMain(){
+  const c=CHS.find(x=>x.id===S.curCh)||CHS[0];
+  const kw=S.chSearch.trim();
+  let html=`
+    <div class="row sp">
+      <div>
+        <span class="badge ${c.term===2?"badge-hk2":""}">${c.term===1?"TẬP 1":"TẬP 2"} · ${c.code}</span>
+        <h3 style="margin:5px 0 0">${hlText(c.name,kw)}</h3>
+      </div>
+    </div>
+    <div class="st-tabs">
+      <button class="st-b ${S.chSub==="learn"?"on":""}" data-sub="learn">📖 Kiến thức &amp; Mô phỏng SVG</button>
+      <button class="st-b ${S.chSub==="prac"?"on":""}" data-sub="prac">✏️ Luyện tập 3 cấp độ</button>
+      <button class="st-b ${S.chSub==="fc"?"on":""}" data-sub="fc">🃏 Lật thẻ Đúng/Sai 3D</button>
+    </div>`;
+
+  if(S.chSub==="learn"){
+    html+=`
+      <div class="dial">
+        <div class="dial-line bi"><b>🧒 Bi Tò Mò:</b> "${hlText(c.bi,kw)}"</div>
+        <div class="dial-line"><b>👨‍🏫 Thầy Túc Thông Thái:</b> "${hlText(c.thay,kw)}"</div>
+      </div>
+      <div class="k-grid">
+        ${c.cards.map(k=>`<div class="k-card"><h4>${hlText(k.t,kw)}</h4><ul>${k.items.map(it=>`<li>${hlText(it,kw)}</li>`).join("")}</ul></div>`).join("")}
+      </div>
+      <div class="trap-box"><h4>⚠️ Cảnh báo bẫy sai lầm</h4><div>${hlText(c.trap,kw)}</div></div>
+      <div class="lab-box"><h4>${c.labTitle}</h4><div id="ch-lab-host"></div></div>`;
+  } else if(S.chSub==="prac"){
+    const list=S.chLvl==="all"?c.exs:c.exs.filter(x=>x.lvl===S.chLvl);
+    const letters=["A","B","C","D"];
+    html+=`
+      <div class="flt" style="margin-bottom:12px">
+        ${["all","NB","TH","VD"].map(lv=>`<button class="fb ${S.chLvl===lv?"on":""}" data-lv="${lv}">${lv==="all"?"Tất cả":lv==="NB"?"Nhận biết":lv==="TH"?"Thông hiểu":"Vận dụng"}</button>`).join("")}
+      </div>
+      ${list.map((ex,idx)=>`
+        <div class="q-item" id="pex-${idx}">
+          <div class="q-top">
+            <div class="q-txt"><b>Bài ${idx+1}:</b> ${escHtml(ex.q)}</div>
+            <span class="badge ${ex.lvl==="NB"?"badge-nb":ex.lvl==="TH"?"badge-th":"badge-vd"}">${ex.lvl}</span>
+          </div>
+          <div class="row" style="margin-bottom:8px">
+            <button class="btn bsm" data-hint="${idx}">💡 Xem gợi ý</button>
+            <span class="muted" id="ph-${idx}" style="display:none">${escHtml(ex.hint)}</span>
+          </div>
+          <div class="opts">
+            ${ex.opts.map((o,oi)=>`<button class="opt" data-pi="${idx}" data-oi="${oi}"><span class="ok-k">${letters[oi]}</span><span>${escHtml(o)}</span></button>`).join("")}
+          </div>
+          <div class="exp-box" id="pfb-${idx}" style="display:none"></div>
+        </div>`).join("")}`;
+  } else {
+    const f=c.fc[fcState.idx%c.fc.length];
+    html+=`
+      <div class="row sp">
+        <span class="badge">Thẻ ${(fcState.idx%c.fc.length)+1}/${c.fc.length}</span>
+        <span class="badge badge-th">🔥 Chuỗi đúng: ${fcState.streak} | Tổng đúng: ${fcState.ok}</span>
+      </div>
+      <div class="fc-stage">
+        <div class="fc-card ${fcState.flip?"flip":""}" id="fc-card" title="Bấm để lật thẻ">
+          <div class="fc-face">
+            <span class="badge" style="margin-bottom:10px">MỆNH ĐỀ ĐÚNG HAY SAI?</span>
+            <div class="fc-q">${escHtml(f.q)}</div>
+            <div class="muted mt">(Chọn ĐÚNG / SAI bên dưới hoặc bấm trực tiếp vào thẻ)</div>
+          </div>
+          <div class="fc-face fc-back">
+            <span class="badge ${f.ok?"badge-nb":"badge-vd"}" style="margin-bottom:10px">${f.ok?"✅ MỆNH ĐỀ ĐÚNG":"⚠️ MỆNH ĐỀ SAI (BẪY)"}</span>
+            <div class="fc-q" style="font-size:.98em">${escHtml(f.exp)}</div>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:12px">
+        <button class="btn bp" id="fc-true">✅ Tôi chọn ĐÚNG</button>
+        <button class="btn bdg" id="fc-false">⚠️ Tôi chọn SAI</button>
+        <button class="btn" id="fc-next">Thẻ tiếp →</button>
+      </div>`;
+  }
+
+  $("ch-main").innerHTML=html;
+
+  $("ch-main").querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{
+    S.chSub=b.dataset.sub;fcState.flip=false;saveS();renderChMain();
+  });
+  if(S.chSub==="learn") renderLab(c.id,$("ch-lab-host"));
+  if(S.chSub==="prac"){
+    const list=S.chLvl==="all"?c.exs:c.exs.filter(x=>x.lvl===S.chLvl);
+    $("ch-main").querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{S.chLvl=b.dataset.lv;renderChMain();});
+    $("ch-main").querySelectorAll("[data-hint]").forEach(b=>b.onclick=()=>{
+      const h=$("ph-"+b.dataset.hint);h.style.display=h.style.display==="none"?"inline":"none";
+    });
+    $("ch-main").querySelectorAll("[data-pi]").forEach(b=>b.onclick=()=>{
+      const pi=+b.dataset.pi,oi=+b.dataset.oi,ex=list[pi];
+      const box=$("pex-"+pi);
+      box.querySelectorAll("[data-pi]").forEach((x,i)=>{
+        x.disabled=true;
+        if(i===ex.ans) x.classList.add("right");
+        else if(i===oi) x.classList.add("wrong");
+      });
+      const fb=$("pfb-"+pi);
+      fb.style.display="block";
+      fb.innerHTML=(oi===ex.ans?"<b>✅ Chuẩn xác!</b> ":"<b>❌ Chưa chính xác!</b> ")+escHtml(ex.exp);
+    });
+  }
+  if(S.chSub==="fc"){
+    const f=c.fc[fcState.idx%c.fc.length];
+    $("fc-card").onclick=()=>{fcState.flip=!fcState.flip;renderChMain();};
+    const pickAns=val=>{
+      if(val===f.ok){fcState.ok++;fcState.streak++;toast("✅ Chính xác! Combo +1");}
+      else{fcState.streak=0;toast("⚠️ Sập bẫy rồi! Xem giải thích mặt sau nhé.");}
+      fcState.flip=true;renderChMain();
+    };
+    $("fc-true").onclick=()=>pickAns(true);
+    $("fc-false").onclick=()=>pickAns(false);
+    $("fc-next").onclick=()=>{fcState.idx=(fcState.idx+1)%c.fc.length;fcState.flip=false;renderChMain();};
+  }
+}
+
+/* ---------- ZERO-G 2D PHYSICS ENGINE (g = 0) ---------- */
+let zg={raf:null,paused:false,score:0,combo:1,items:[],selId:null,drag:null};
+function renderZgDecks(){
+  $("zg-decks").innerHTML=ZG_DECKS.map(d=>`<button class="tc-b ${d.id===S.zgDeck?"on":""}" data-dk="${d.id}">${d.name}</button>`).join("");
+  $("zg-decks").querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{
+    S.zgDeck=+b.dataset.dk;saveS();initZeroG();
+  });
+}
+function updateZgHud(){
+  $("zg-score").textContent=`Điểm: ${zg.score}`;
+  $("zg-combo").textContent=`Combo: x${zg.combo}`;
+  $("zg-left").textContent=`Còn lại: ${zg.items.length} thẻ`;
+}
+function stopZeroG(){if(zg.raf){cancelAnimationFrame(zg.raf);zg.raf=null;}}
+function initZeroG(){
+  stopZeroG();
+  renderZgDecks();
+  const arena=$("zg-arena");
+  arena.querySelectorAll(".zg-card").forEach(e=>e.remove());
+  zg.paused=false;zg.score=0;zg.combo=1;zg.items=[];zg.selId=null;zg.drag=null;
+  $("zg-pause").textContent="⏸ Tạm dừng";
+  const W=arena.clientWidth||760,H=arena.clientHeight||450;
+  const deck=ZG_DECKS[S.zgDeck]||ZG_DECKS[0];
+  deck.cards.forEach((c,i)=>{
+    const el=document.createElement("div");
+    el.className="zg-card";el.textContent=c.q;
+    const x=20+(i%3)*Math.max(170,(W-240)/2.5)+Math.random()*25;
+    const y=18+Math.floor(i/3)*78+Math.random()*15;
+    const item={
+      id:i,card:c,el,
+      x:Math.min(Math.max(12,x),Math.max(20,W-225)),
+      y:Math.min(Math.max(12,y),Math.max(20,H-170)),
+      vx:(Math.random()>0.5?1:-1)*(0.45+Math.random()*0.65),
+      vy:(Math.random()>0.5?1:-1)*(0.35+Math.random()*0.55)
+    };
+    el.style.left=item.x+"px";el.style.top=item.y+"px";
+    el.onpointerdown=e=>{
+      e.preventDefault();
+      zg.selId=item.id;
+      zg.items.forEach(it=>it.el.classList.toggle("sel",it.id===item.id));
+      el.classList.add("drag");
+      el.setPointerCapture(e.pointerId);
+      const r=arena.getBoundingClientRect();
+      zg.drag={item,ox:e.clientX-r.left-item.x,oy:e.clientY-r.top-item.y};
+    };
+    el.onpointermove=e=>{
+      if(!zg.drag||zg.drag.item!==item) return;
+      const r=arena.getBoundingClientRect();
+      item.x=Math.max(6,Math.min(r.width-el.offsetWidth-6,e.clientX-r.left-zg.drag.ox));
+      item.y=Math.max(6,Math.min(r.height-el.offsetHeight-6,e.clientY-r.top-zg.drag.oy));
+      el.style.left=item.x+"px";el.style.top=item.y+"px";
+      const inZone=item.y+el.offsetHeight>r.height-78;
+      const isLeft=(item.x+el.offsetWidth/2)<r.width/2;
+      $("gate-ok").classList.toggle("hot",inZone&&isLeft);
+      $("gate-bad").classList.toggle("hot",inZone&&!isLeft);
+    };
+    const endDrag=()=>{
+      if(!zg.drag||zg.drag.item!==item) return;
+      el.classList.remove("drag");
+      const r=arena.getBoundingClientRect();
+      const inZone=item.y+el.offsetHeight>r.height-78;
+      const isLeft=(item.x+el.offsetWidth/2)<r.width/2;
+      $("gate-ok").classList.remove("hot");$("gate-bad").classList.remove("hot");
+      zg.drag=null;
+      if(inZone) judgeZeroG(item,isLeft);
+    };
+    el.onpointerup=endDrag;
+    el.onpointercancel=endDrag;
+    arena.appendChild(el);
+    zg.items.push(item);
+  });
+  if(zg.items.length){zg.selId=zg.items[0].id;zg.items[0].el.classList.add("sel");}
+  updateZgHud();
+  $("zg-fb").className="zg-fb";
+  $("zg-fb").textContent=`🚀 Đã nạp ${deck.name} (10 thẻ). Kéo thả hoặc bấm nút phân loại vào đúng cổng!`;
+  if(S.view==="zerog") loopZeroG();
+}
+
+function judgeZeroG(item,choseTrue){
+  const fb=$("zg-fb");
+  if(item.card.ok===choseTrue){
+    const gain=100*zg.combo;
+    zg.score+=gain;zg.combo=Math.min(5,zg.combo+1);
+    item.el.remove();
+    zg.items=zg.items.filter(x=>x.id!==item.id);
+    zg.selId=zg.items.length?zg.items[0].id:null;
+    if(zg.selId!==null) zg.items[0].el.classList.add("sel");
+    fb.className="zg-fb ok";
+    fb.textContent=`✅ +${gain}đ (Combo x${zg.combo})! ${item.card.exp}`;
+    if(!zg.items.length) toast("🏆 Xuất sắc! Bạn đã dọn sạch 10 thẻ trong bộ này!");
+  } else {
+    zg.score=Math.max(0,zg.score-30);zg.combo=1;
+    item.y=Math.max(20,item.y-120);
+    item.vy=-(1.4+Math.random()*0.6);
+    item.vx=(Math.random()>0.5?1:-1)*1.2;
+    fb.className="zg-fb bad";
+    fb.textContent=`⚠️ Sai cổng (-30đ, reset Combo)! ${item.card.exp}`;
+  }
+  updateZgHud();
+}
+
+function loopZeroG(){
+  if(S.view!=="zerog"){stopZeroG();return;}
+  if(!zg.paused){
+    const arena=$("zg-arena");
+    const W=arena.clientWidth||760,H=arena.clientHeight||450;
+    const maxY=H-86;
+    for(const it of zg.items){
+      if(zg.drag&&zg.drag.item===it) continue;
+      const cw=it.el.offsetWidth||200,ch=it.el.offsetHeight||68;
+      it.x+=it.vx;it.y+=it.vy;
+      if(it.x<8){it.x=8;it.vx=Math.abs(it.vx);}
+      if(it.x+cw>W-8){it.x=W-cw-8;it.vx=-Math.abs(it.vx);}
+      if(it.y<8){it.y=8;it.vy=Math.abs(it.vy);}
+      if(it.y+ch>maxY){it.y=maxY-ch;it.vy=-Math.abs(it.vy);}
+      it.el.style.left=it.x+"px";it.el.style.top=it.y+"px";
+    }
+    // Gentle card-card separation
+    for(let i=0;i<zg.items.length;i++){
+      for(let j=i+1;j<zg.items.length;j++){
+        const a=zg.items[i],b=zg.items[j];
+        if(zg.drag&&(zg.drag.item===a||zg.drag.item===b)) continue;
+        const dx=b.x-a.x,dy=b.y-a.y;
+        if(Math.abs(dx)<185&&Math.abs(dy)<62){
+          const pushX=dx>=0?0.25:-0.25,pushY=dy>=0?0.18:-0.18;
+          a.vx-=pushX;b.vx+=pushX;a.vy-=pushY;b.vy+=pushY;
+          const clamp=v=>Math.max(-1.4,Math.min(1.4,v));
+          a.vx=clamp(a.vx);b.vx=clamp(b.vx);a.vy=clamp(a.vy);b.vy=clamp(b.vy);
+        }
+      }
+    }
+  }
+  zg.raf=requestAnimationFrame(loopZeroG);
+}
+
+/* ---------- NAVIGATION & GLOBAL CONTROLS ---------- */
+function setView(v){
+  S.view=v;saveS();
+  document.querySelectorAll(".view").forEach(el=>el.classList.toggle("on",el.id==="v-"+v));
+  document.querySelectorAll(".nb").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="zerog"){
+    if(!zg.items.length) initZeroG();
+    else if(!zg.raf) loopZeroG();
+  } else {
+    stopZeroG();
+  }
+}
+
+function applyTheme(){
+  document.documentElement.classList.toggle("dark",!!S.dark);
+  document.documentElement.classList.toggle("tv",!!S.tv);
+  $("btn-dark").textContent=S.dark?"☀️":"🌙";
+  $("btn-tv").classList.toggle("on",!!S.tv);
+}
+
+function init(){
+  loadS();applyTheme();
+  document.querySelectorAll(".nb").forEach(b=>b.onclick=()=>setView(b.dataset.v));
+  $("btn-dark").onclick=()=>{S.dark=!S.dark;saveS();applyTheme();};
+  $("btn-tv").onclick=()=>{S.tv=!S.tv;saveS();applyTheme();toast(S.tv?"📺 Đã bật chế độ Smart Tivi (20px)":"Đã trở về cỡ chữ tiêu chuẩn (16px)");};
+  $("btn-print").onclick=()=>window.print();
+  $("ex-filters").querySelectorAll(".fb").forEach(b=>b.onclick=()=>{
+    S.exFilter=b.dataset.f;
+    $("ex-filters").querySelectorAll(".fb").forEach(x=>x.classList.toggle("on",x===b));
+    saveS();renderExamGrid();
+  });
+  $("ch-search").value=S.chSearch||"";
+  $("ch-search").oninput=e=>{S.chSearch=e.target.value;renderChTree();renderChMain();};
+
+  // Zero-G controls
+  $("zg-pause").onclick=()=>{
+    zg.paused=!zg.paused;
+    $("zg-pause").textContent=zg.paused?"▶ Tiếp tục":"⏸ Tạm dừng";
+  };
+  $("zg-reset").onclick=()=>initZeroG();
+  $("zg-send-ok").onclick=()=>{
+    const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];
+    if(it) judgeZeroG(it,true);
+  };
+  $("zg-send-bad").onclick=()=>{
+    const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];
+    if(it) judgeZeroG(it,false);
+  };
+
+  // Modals
+  document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).classList.remove("open"));
+  $("btn-open-decode").onclick=()=>{$("m-decode").classList.add("open");$("dec-in").focus();};
+  $("dec-go").onclick=()=>{
+    const res=parseReportCode($("dec-in").value);
+    const out=$("dec-out");
+    if(!res){
+      out.innerHTML=`<div class="trap-box">❌ Mã báo cáo không đúng định dạng! Ví dụ hợp lệ: <code>T7-DE01-2.75D-TL6.00-SAI:C4</code></div>`;
+      return;
+    }
+    out.innerHTML=`<div class="res-box">
+      <b>✅ Đã giải mã thành công: ${res.code}</b><br>
+      • Trắc nghiệm: <b>${res.mc.toFixed(2)} / 3,00đ</b> · Tự luận: <b>${res.tl.toFixed(2)} / 7,00đ</b> · Tổng: <b>${res.total.toFixed(2)} / 10,00đ</b><br>
+      • Câu trắc nghiệm sai: <b>${res.wrong.length?res.wrong.join(", "):"Không có (12/12 đúng!)"}</b>
+      <div class="mt"><button class="btn bp bsm" id="dec-jump">🚀 Mở ngay ${res.code}</button></div>
+    </div>`;
+    $("dec-jump").onclick=()=>{
+      $("m-decode").classList.remove("open");
+      stopTimer();S.curEx=res.id;saveS();setView("exam");renderExamAll();
+    };
+  };
+
+  renderExamAll();
+  renderChTree();
+  renderChMain();
+  setView(S.view||"exam");
+}
+
+window.__T7__={genExam,genVariant,CHS,ZG_DECKS,fmtFrac,parseReportCode,buildReportCode};
+init();
+})();
+</script>
+</body>
+</html>

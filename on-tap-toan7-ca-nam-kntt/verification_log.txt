@@ -1,0 +1,13 @@
+======================================================================
+BAO CAO CONG KIEM CHUNG — ON TAP TOAN 7 CA NAM (SGK KNTT)
+Thoi gian: 2026-12-09 07:28:15
+Co che dung khan cap (Ctrl + Shift + Q): ACTIVE (signal handler + hotkey spec Ctrl + Shift + Q)
+======================================================================
+[PASS] Buoc 1 (Cau truc & Offline 100%): 127.2 KB, 0 CDN ngoai, UTF-8 + localStorage chuan.
+[PASS] Buoc 2 (Toan hoc 0% sai so): 30 de x (12 TN + 5 TL = 7.0d) + bien the + 10 chuong + 50 the Zero-G + Ma Zalo (T7-DE01-0.25D-TL6.00-SAI:C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12) -> 0 loi.
+[PASS] Buoc 3 (Hien thi & Ngon ngu): UTF-8 tieng Viet chuan, text-wrap:balance chong rot tu mo coi, TV 20px, Print A4, SVG dung bien CSS Dark/Light.
+[PASS] Buoc 4 (Tuong tac cot loi): Day du Nop bai, Luyen cau sai sinh bien the, Giai ma Zalo, Lat the 3D va Tram Zero-G.
+[PASS] Buoc 5 (Goi 1 cham & Phim dung): Mo_Web_Toan7_1Cham.bat hop le (UTF-8), co che dung Ctrl + Shift + Q da kich hoat.
+======================================================================
+KET LUAN CHUNG: ALL 5 CHECKS PASSED (DAT 100%)
+======================================================================
