@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<meta name="description" content="Ôn Tập Cuối HK1 Tiếng Anh 7 · Global Success — SGK Global Success (Kết nối tri thức). 30 đề thi thử 40 câu/đề, ôn từ vựng IPA + ngữ pháp + Lab SVG và Trạm Zero-G chạy Offline 100%. Biên soạn: Thầy Nguyễn Tiến Túc – THCS Thành An, Ninh Bình.">
+<title>Ôn Tập Cuối HK1 Tiếng Anh 7 · Global Success — THCS Thành An</title>
+<style>
+:root{
+  --bg:#f6f5f0;--sf:#ffffff;--s2:#eef3f8;--s3:#e2ebf4;--in:#14213d;--mu:#4a5a75;
+  --bd:#d5dfe9;--bd2:#b7c7d9;--p:#1d4ed8;--pd:#1e40af;--pl:#eff6ff;--pb:#93c5fd;
+  --ac:#d97706;--ad:#b45309;--al:#fef3c7;--dg:#c81e1e;--dl:#fde8e8;
+  --ok:#15803d;--ol:#dcfce7;--nv:#102542;--nv2:#1b3a63;--tl:#0f766e;--tll:#e6f6f4;
+  --sh:0 2px 10px rgba(20,33,61,.07),0 1px 2px rgba(20,33,61,.04);
+  --sh2:0 12px 32px rgba(15,23,42,.22);--fs:16px;
+}
+html.dark{
+  --bg:#0d1523;--sf:#162033;--s2:#1f2c44;--s3:#283956;--in:#eef3f9;--mu:#a3b5ce;
+  --bd:#2d3f5e;--bd2:#41587d;--p:#60a5fa;--pd:#3b82f6;--pl:#172b4d;--pb:#2563eb;
+  --ac:#f59e0b;--ad:#fbbf24;--al:#3b2d12;--dg:#f87171;--dl:#3c1d24;
+  --ok:#4ade80;--ol:#133625;--nv:#09101d;--nv2:#132038;--tl:#2dd4bf;--tll:#11363d;
+  --sh:0 3px 16px rgba(0,0,0,.38);--sh2:0 16px 40px rgba(0,0,0,.55);
+}
+html.tv{--fs:20px}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--in);font:400 var(--fs)/1.58 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;transition:background-color .2s,color .2s}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+.topbar{position:sticky;top:0;z-index:40;background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 100%);color:#fff;border-bottom:3px solid var(--ac);box-shadow:0 3px 14px rgba(0,0,0,.22)}
+.topbar-in{max-width:1280px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:9px;margin-right:auto;min-width:0}
+.bmark{width:44px;height:38px;border-radius:10px;background:linear-gradient(145deg,#2563eb,#1d4ed8);color:#fff;display:grid;place-items:center;font-weight:900;font-size:.84em;flex-shrink:0;box-shadow:0 3px 10px rgba(37,99,235,.4)}
+.brand h1{margin:0;font-size:.98em;line-height:1.22;font-weight:800;text-wrap:balance}
+.brand small{display:block;font-size:.72em;color:#c3d7f0;margin-top:1px}
+.nav{display:flex;gap:5px;flex-wrap:wrap}
+.nb{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#e8f1fc;padding:6px 11px;border-radius:8px;font-weight:700;font-size:.84em;white-space:nowrap;transition:all .14s}
+.nb:hover{background:rgba(255,255,255,.18);transform:translateY(-1px)}
+.nb.on{background:var(--p);border-color:var(--p);color:#fff}
+html.dark .nb.on,html.dark .bp,html.dark .ex.cur,html.dark .tc-b.on,html.dark .st-b.on,html.dark .opt.sel .ok-k{color:#07141d}
+.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ib{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.09);color:#fff;padding:6px 10px;border-radius:8px;font-size:.83em;font-weight:700}
+.ib:hover{background:rgba(255,255,255,.2)}
+.ib.on{background:var(--ac);border-color:var(--ac);color:#111}
+.pp{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.2);padding:5px 11px;border-radius:99px;font-size:.8em;font-weight:700;color:#dbeafe;white-space:nowrap}
+.view{display:none;padding:18px 0 40px}.view.on{display:block}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:18px;box-shadow:var(--sh)}
+.hero{background:linear-gradient(135deg,var(--nv) 0%,var(--nv2) 55%,#1e40af 100%);color:#fff;border-radius:16px;padding:18px 20px;margin-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:var(--sh)}
+.hero h2{margin:0 0 4px;font-size:1.22em;line-height:1.28;text-wrap:balance}
+.hero p{margin:0;color:#dbeafe;font-size:.88em;max-width:760px}
+.hero-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.htag{font-size:.76em;font-weight:700;padding:3px 9px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fef3c7}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:7px 13px;border-radius:9px;border:1px solid var(--bd2);background:var(--sf);color:var(--in);font-weight:700;font-size:.86em;transition:all .14s}
+.btn:hover{background:var(--s2);border-color:var(--p)}
+.bp{background:var(--p);border-color:var(--p);color:#fff}.bp:hover{background:var(--pd);border-color:var(--pd);color:#fff}
+.ba{background:var(--ac);border-color:var(--ac);color:#fff}.ba:hover{background:var(--ad);border-color:var(--ad);color:#fff}
+.bdg{background:var(--dg);border-color:var(--dg);color:#fff}
+.bsm{padding:5px 10px;font-size:.8em;border-radius:8px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sp{justify-content:space-between}.mt{margin-top:12px}.muted{color:var(--mu);font-size:.88em}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:99px;font-size:.75em;font-weight:800;background:var(--pl);color:var(--p);border:1px solid var(--pb)}
+.badge-tl{background:var(--tll);color:var(--tl);border-color:var(--tl)}
+.badge-nb{background:var(--ol);color:var(--ok);border-color:var(--ok)}
+.badge-th{background:var(--al);color:var(--ad);border-color:var(--ac)}
+.badge-vd{background:var(--dl);color:var(--dg);border-color:var(--dg)}
+.ex-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.flt{display:flex;gap:5px;flex-wrap:wrap}
+.fb{border:1px solid var(--bd);background:var(--s2);color:var(--mu);padding:5px 11px;border-radius:99px;font-size:.8em;font-weight:700}
+.fb.on{background:var(--p);border-color:var(--p);color:#fff}
+html.dark .fb.on{color:#07141d}
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:7px;margin-bottom:14px}
+.ex{border:1.5px solid var(--bd);background:var(--sf);border-radius:10px;padding:7px 6px;text-align:center;transition:all .14s;border-top:3px solid var(--p)}
+.ex.hk2{border-top-color:var(--tl)}
+.ex:hover{border-color:var(--p);transform:translateY(-1px)}
+.ex b{display:block;font-size:.86em}.ex small{display:block;font-size:.71em;color:var(--mu);margin-top:2px}
+.ex.cur{background:var(--p);border-color:var(--p);color:#fff}.ex.cur small{color:inherit;opacity:.9}
+.ex.done{background:var(--ol);border-color:var(--ok)}.ex.done.cur{background:var(--p);border-color:var(--p);color:#fff}
+.ex.draft{background:var(--al);border-color:var(--ac)}
+.ex-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:2px solid var(--bd);margin-bottom:14px}
+.timer{font-variant-numeric:tabular-nums;font-weight:900;font-size:1.15em;padding:5px 12px;border-radius:10px;background:var(--s2);border:1.5px solid var(--bd2)}
+.timer.warn{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+.sec-title{margin:18px 0 10px;padding:8px 12px;border-radius:10px;background:var(--s2);border-left:4px solid var(--p);font-size:1.01em;font-weight:800;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.passage{padding:14px 16px;border-radius:12px;background:var(--s2);border:1.5px solid var(--bd2);margin-bottom:12px;line-height:1.68}
+.q-item{border:1px solid var(--bd);border-radius:12px;padding:12px 15px;margin-bottom:10px;background:var(--sf)}
+.q-item.ok{border-color:var(--ok);background:var(--ol)}.q-item.bad{border-color:var(--dg);background:var(--dl)}
+.q-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:7px}
+.q-txt{font-weight:600;line-height:1.5}.q-txt u{text-decoration-thickness:2px;text-underline-offset:3px;color:var(--dg);font-weight:800}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+@media(max-width:680px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:9px;text-align:left;padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd);background:var(--sf);transition:all .12s}
+.opt:hover{border-color:var(--p);background:var(--pl)}
+.ok-k{width:26px;height:26px;border-radius:7px;background:var(--s2);display:grid;place-items:center;font-weight:800;font-size:.84em;flex-shrink:0}
+.opt.sel{border-color:var(--p);background:var(--pl)}.opt.sel .ok-k{background:var(--p);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--ol)}.opt.right .ok-k{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--dg);background:var(--dl)}.opt.wrong .ok-k{background:var(--dg);color:#fff}
+.wr-in{width:100%;padding:9px 12px;border-radius:9px;border:1.5px solid var(--bd2);background:var(--s2);font-weight:600;margin-top:6px}
+.exp-box{margin-top:8px;padding:8px 12px;border-radius:9px;background:var(--s2);border-left:3px solid var(--p);font-size:.87em}
+.svg-wrap{margin:10px 0;padding:10px;border-radius:11px;background:var(--s2);border:1px solid var(--bd);display:flex;justify-content:center;align-items:center;overflow-x:auto}
+.svg-wrap svg{max-width:100%;height:auto;display:block}
+.res-box{margin-top:14px;padding:16px;border-radius:14px;background:linear-gradient(135deg,var(--pl) 0%,var(--s2) 100%);border:2px solid var(--p)}
+.code-pill{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--sf);border:1.5px solid var(--bd2);border-radius:9px;padding:8px 12px;font-weight:800;font-size:.9em;word-break:break-all;margin:8px 0;display:inline-block}
+.ch-lay{display:grid;grid-template-columns:285px minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.ch-lay{grid-template-columns:1fr}}
+.ch-side{position:sticky;top:76px;max-height:calc(100vh - 96px);overflow-y:auto;padding:14px}
+@media(max-width:900px){.ch-side{position:static;max-height:none}}
+.srch{width:100%;padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd2);background:var(--s2);margin-bottom:10px;font-size:.88em}
+.term-hd{font-size:.76em;font-weight:900;text-transform:uppercase;letter-spacing:.05em;color:var(--mu);padding:6px 8px;margin:8px 0 4px;border-radius:7px;background:var(--s2);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.ch-btn{width:100%;text-align:left;padding:8px 10px;margin-bottom:4px;border:1px solid transparent;border-radius:9px;background:transparent;display:flex;align-items:flex-start;gap:8px;font-size:.85em;font-weight:600}
+.ch-btn:hover{background:var(--s2);border-color:var(--bd)}.ch-btn.on{background:var(--pl);border-color:var(--p);color:var(--p);font-weight:800}
+.ch-num{font-size:.74em;font-weight:900;padding:2px 6px;border-radius:6px;background:var(--s3);color:var(--in);flex-shrink:0;margin-top:1px}
+.ch-btn.on .ch-num{background:var(--p);color:#fff}
+html.dark .ch-btn.on .ch-num{color:#07141d}
+.st-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 14px;border-bottom:2px solid var(--bd);padding-bottom:10px}
+.st-b{padding:7px 13px;border-radius:9px;border:1px solid var(--bd);background:var(--s2);font-weight:700;font-size:.86em}
+.st-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.dial{display:grid;gap:8px;padding:13px 15px;border-radius:12px;background:var(--s2);border-left:4px solid var(--ac);margin-bottom:14px;font-size:.92em}
+.dial-line b{color:var(--p)}.dial-line.bi b{color:var(--ad)}
+.v-tbl{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:.88em}
+.v-tbl th,.v-tbl td{padding:8px 10px;border:1px solid var(--bd);text-align:left}
+.v-tbl th{background:var(--s2);color:var(--p);font-weight:800}
+.ipa{font-family:"Segoe UI","DejaVu Sans",Arial,sans-serif;color:var(--tl);font-weight:700}
+.k-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:11px;margin-bottom:14px}
+.k-card{padding:13px 14px;border-radius:11px;background:var(--s2);border:1px solid var(--bd)}
+.k-card h4{margin:0 0 6px;font-size:.95em;color:var(--p)}.k-card ul{margin:0;padding-left:18px;font-size:.88em}
+.trap-box{padding:13px 15px;border-radius:12px;background:var(--dl);border:1.5px solid var(--dg);margin-bottom:14px;font-size:.9em}
+.trap-box h4{margin:0 0 5px;color:var(--dg)}
+.lab-box{padding:15px;border-radius:13px;background:var(--sf);border:2px solid var(--p);margin-bottom:14px}
+.lab-box h4{margin:0 0 8px;color:var(--p);font-size:1em}
+.lab-ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:.86em;font-weight:700}
+.lab-ctrl label{display:flex;align-items:center;gap:6px;background:var(--s2);padding:5px 10px;border-radius:8px;border:1px solid var(--bd)}
+.lab-out{padding:9px 12px;border-radius:9px;background:var(--pl);font-weight:700;font-size:.88em;margin-top:8px}
+.hl{background:#fde047;color:#111;padding:0 2px;border-radius:3px}
+.fc-stage{perspective:1000px;max-width:560px;margin:14px auto}
+.fc-card{position:relative;min-height:220px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.fc-card.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:2px solid var(--p);background:var(--sf);box-shadow:var(--sh)}
+.fc-back{transform:rotateY(180deg);background:var(--pl)}
+.fc-q{font-size:1.06em;font-weight:800;line-height:1.45}
+.zg-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.zg-decks{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tc-b{padding:6px 11px;border-radius:9px;border:1px solid var(--bd);background:var(--s2);font-size:.82em;font-weight:700}
+.tc-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.zg-arena{position:relative;height:470px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 20% 25%,rgba(59,130,246,.18),transparent 42%),radial-gradient(circle at 82% 20%,rgba(245,158,11,.14),transparent 40%),linear-gradient(180deg,#0b172a 0%,#122542 100%);border:2px solid var(--bd2);touch-action:none;user-select:none}
+.zg-card{position:absolute;width:215px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.95);color:#102542;border:2px solid #94a3b8;box-shadow:0 8px 20px rgba(0,0,0,.35);font-size:.82em;font-weight:700;line-height:1.38;cursor:grab}
+html.dark .zg-card{background:#1b2a44;color:#f1f5f9;border-color:#475569}
+.zg-card.sel{border-color:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.45),0 10px 24px rgba(0,0,0,.45);z-index:10}
+.zg-card.drag{cursor:grabbing;z-index:20;transform:scale(1.04)}
+.zg-gates{position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;pointer-events:none}
+.zg-gate{padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:.86em;border:2px dashed rgba(255,255,255,.45);color:#fff;transition:all .15s}
+.zg-gate.g-ok{background:rgba(21,128,61,.38);border-color:#4ade80}.zg-gate.g-bad{background:rgba(200,30,30,.38);border-color:#f87171}
+.zg-gate.hot{transform:scale(1.03);box-shadow:0 0 24px rgba(255,255,255,.55);background:rgba(255,255,255,.25)}
+.zg-fb{margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--s2);border-left:4px solid var(--p);font-weight:700;font-size:.9em;min-height:46px}
+.zg-fb.ok{background:var(--ol);border-color:var(--ok);color:var(--ok)}.zg-fb.bad{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+.modal-bg{position:fixed;inset:0;background:rgba(9,16,29,.68);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-bg.open{display:flex}
+.modal{background:var(--sf);color:var(--in);border:1.5px solid var(--bd2);border-radius:16px;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;padding:20px;box-shadow:var(--sh2)}
+.toast{position:fixed;right:18px;bottom:18px;z-index:99;background:var(--nv);color:#fff;padding:10px 16px;border-radius:10px;border-left:4px solid var(--ac);box-shadow:var(--sh2);font-weight:700;font-size:.88em;opacity:0;transform:translateY(14px);pointer-events:none;transition:all .22s}
+.toast.show{opacity:1;transform:translateY(0)}
+footer{margin-top:24px;padding:18px 16px;text-align:center;border-top:2px solid var(--bd);background:var(--sf);color:var(--mu);font-size:.84em}
+footer b{color:var(--in)}
+@media print{.no-p,.topbar,footer,.ex-bar,.ex-grid,.res-box .no-p{display:none!important}body{background:#fff!important;color:#000!important;font-size:11.5pt!important}.view{display:none!important}.view#v-exam{display:block!important;padding:0!important}.card,.q-item,.passage{box-shadow:none!important;border-color:#999!important;break-inside:avoid}}
+@media(max-width:640px){.topbar-in{padding:8px 10px}.brand h1{font-size:.9em}.nb{padding:5px 9px;font-size:.79em}.zg-arena{height:430px}.zg-card{width:176px;font-size:.76em}}
+</style>
+</head>
+<body>
+<header class="topbar no-p">
+  <div class="topbar-in">
+    <div class="brand">
+      <div class="bmark" aria-hidden="true">EN7·1</div>
+      <div>
+        <h1>Ôn Tập Cuối HK1 Tiếng Anh 7 · Global Success</h1>
+        <small>Thầy Nguyễn Tiến Túc · THCS Thành An, Ninh Bình</small>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Phân hệ chính">
+      <button class="nb on" data-v="exam">📝 30 Đề Thi Thử</button>
+      <button class="nb" data-v="chap">📚 Ôn 6 Units HK1</button>
+      <button class="nb" data-v="zerog">🚀 Săn Bẫy Zero-G</button>
+    </nav>
+    <div class="tools">
+      <span class="pp" id="prog-pill">Đã nộp: 0/30</span>
+      <button class="ib" id="btn-tv" title="Chế độ Smart Tivi (20px)">📺 Tivi</button>
+      <button class="ib" id="btn-dark" title="Đổi giao diện Sáng / Tối">🌙</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="view on" id="v-exam">
+    <div class="hero no-p">
+      <div>
+        <h2>Bộ 30 Đề Thi Thử Cuối HK1 Tiếng Anh 7 (Units 1–6 · 60 Phút)</h2>
+        <p>Khóa chặt từ vựng A1–A2 và ngữ pháp 6 Units Học kì I SGK Global Success cùng <b>Thầy Túc Thông Thái &amp; Bi Tò Mò</b>.</p>
+        <div class="hero-tags">
+          <span class="htag">40 Câu / Đề (60 Phút · 10,0đ)</span>
+          <span class="htag">Phonetics · Vocab · Reading · Writing</span>
+          <span class="htag">Offline 100% · Zero-CDN</span>
+        </div>
+      </div>
+      <div class="row">
+        <button class="btn ba" id="btn-open-decode">📥 Tra cứu mã báo cáo</button>
+        <button class="btn" id="btn-print">🖨️ In đề A4</button>
+      </div>
+    </div>
+    <div class="card no-p" style="margin-bottom:14px">
+      <div class="ex-bar"><div class="flt" id="ex-filters"><button class="fb on" data-f="all">Tất cả 30 đề</button><button class="fb" data-f="todo">Chưa làm</button><button class="fb" data-f="done">Đã nộp</button></div><span class="muted" id="ex-stat"></span></div>
+      <div class="ex-grid" id="ex-grid"></div>
+    </div>
+    <div class="card" id="ex-paper"></div>
+  </section>
+  <section class="view" id="v-chap">
+    <div class="hero no-p"><div><h2>Ôn Tập 6 Units Học Kì I Tiếng Anh 7 · SGK Global Success Tập 1</h2><p>Đồng hành cùng <b>Thầy Túc Thông Thái &amp; Bi Tò Mò</b>: Từ vựng chuẩn IPA kèm nút nghe 🔊, Công thức ngữ pháp, Phòng thí nghiệm SVG và Lật thẻ 3D.</p></div></div>
+    <div class="ch-lay">
+      <aside class="card ch-side no-p"><input type="search" class="srch" id="ch-search" placeholder="🔍 Tìm từ vựng, IPA, ngữ pháp..." aria-label="Tìm kiếm Units"><div id="ch-tree"></div></aside>
+      <div class="card" id="ch-main"></div>
+    </div>
+  </section>
+  <section class="view" id="v-zerog">
+    <div class="hero no-p">
+      <div><h2>Trạm Săn Bẫy Phi Trọng Lực Tiếng Anh 7 (Zero-G · g = 0)</h2><p>Kéo thả hoặc bấm nút phân loại 50 mệnh đề bẫy phát âm &amp; ngữ pháp vào đúng cổng! Đúng cổng <b>+100 × Combo</b>.</p></div>
+      <div class="row"><button class="btn ba" id="zg-pause">⏸ Tạm dừng</button><button class="btn" id="zg-reset">↻ Chơi lại</button></div>
+    </div>
+    <div class="card">
+      <div class="zg-decks" id="zg-decks"></div>
+      <div class="zg-bar"><div class="row"><span class="badge" id="zg-score">Điểm: 0</span><span class="badge badge-th" id="zg-combo">Combo: x1</span><span class="badge badge-nb" id="zg-left">Còn lại: 10 thẻ</span></div><span class="muted">Kéo thẻ xuống cổng hoặc dùng 2 nút bên dưới</span></div>
+      <div class="zg-arena" id="zg-arena"><div class="zg-gates"><div class="zg-gate g-ok" id="gate-ok">✅ CỔNG CHUẨN XÁC (ĐÚNG)</div><div class="zg-gate g-bad" id="gate-bad">⚠️ CỔNG CẢM BẪY (SAI)</div></div></div>
+      <div class="row sp mt"><button class="btn bp" id="zg-send-ok" style="flex:1">✅ Đưa thẻ chọn vào CỔNG ĐÚNG</button><button class="btn bdg" id="zg-send-bad" style="flex:1">⚠️ Đưa thẻ chọn vào CỔNG BẪY (SAI)</button></div>
+      <div class="zg-fb" id="zg-fb">🚀 Sẵn sàng! Chạm hoặc kéo một thẻ mệnh đề đang trôi.</div>
+    </div>
+  </section>
+</main>
+<footer class="no-p">
+  <div><b>Ôn Tập Cuối HK1 Tiếng Anh 7 · Global Success</b> — Chạy Offline 100% (Zero-CDN)</div>
+  <div style="margin-top:4px">Biên soạn &amp; Trao tặng: <b>Thầy giáo Nguyễn Tiến Túc</b> — Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình</div>
+</footer>
+<div class="modal-bg no-p" id="m-drill" role="dialog" aria-modal="true"><div class="modal"><div class="row sp" style="margin-bottom:10px"><h3 style="margin:0">🎯 Luyện Lại Câu Sai Có Mục Tiêu</h3><button class="btn bsm" data-close="m-drill">✕ Đóng</button></div><div id="m-drill-body"></div></div></div>
+<div class="modal-bg no-p" id="m-decode" role="dialog" aria-modal="true"><div class="modal"><div class="row sp" style="margin-bottom:10px"><h3 style="margin:0">📥 Tra Cứu Mã Báo Cáo Zalo</h3><button class="btn bsm" data-close="m-decode">✕ Đóng</button></div><p class="muted" style="margin-top:0">Dán mã học sinh gửi (VD: <code>TA7HK1-DE01-8.50D-SAI:C3,C14</code>) để giải mã điểm số và mở đúng đề thi.</p><div class="row"><input type="text" id="dec-in" class="srch" style="margin:0;flex:1" placeholder="Dán mã báo cáo..."><button class="btn bp" id="dec-go">Giải mã</button></div><div id="dec-out" class="mt"></div></div></div>
+<div class="toast no-p" id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{
+"use strict";
+const CFG = {"hk1Only": true, "codePrefix": "TA7HK1", "lsKey": "anh7_hk1_globalsuccess_thanhan_2026_v1", "seedBase": 20260772, "hookName": "__TA7HK1__"};
+const DATA = {"units": [{"id": 1, "term": 1, "code": "Unit 1", "name": "Hobbies", "ipa": "/ə/ – /ɜː/", "gram": "Present Simple & Verbs of liking + V-ing", "bi": "Thầy ơi, sau 'enjoy' mình viết 'I enjoy to collect stamps' được không ạ?", "thay": "Cẩn thận sập bẫy nhé Bi! Sau các động từ chỉ sở thích như enjoy, detest, fancy... BẮT BUỘC dùng V-ing: 'I enjoy collecting stamps'!", "vocab": [["collect stamps", "/kəˈlekt stæmps/", "sưu tầm tem"], ["build dollhouses", "/bɪld ˈdɒlhaʊsɪz/", "xây nhà búp bê"], ["horse riding", "/ˈhɔːs raɪdɪŋ/", "cưỡi ngựa"], ["gardening", "/ˈɡɑːdnɪŋ/", "làm vườn"], ["make models", "/meɪk ˈmɒdlz/", "làm mô hình"], ["jogging", "/ˈdʒɒɡɪŋ/", "chạy bộ chậm"], ["unusual", "/ʌnˈjuːʒuəl/", "khác thường, lạ"], ["patient", "/ˈpeɪʃnt/", "kiên nhẫn"]], "rules": [{"t": "Thì Hiện tại đơn (Present Simple)", "items": ["Khẳng định: S + V(s/es) (He/She/It thêm s/es; I/You/We/They giữ nguyên).", "Phủ định: S + don't / doesn't + V nguyên mẫu.", "Dùng cho thói quen, sự thật hiển nhiên và lịch trình cố định (The train leaves at 7 a.m.)."]}, {"t": "Verbs of liking / disliking + V-ing", "items": ["like / love / enjoy / fancy / hate / detest + V-ing.", "Quy tắc thêm -ing: bỏ 'e' câm (make → making), gấp đôi phụ âm cuối sau 1 nguyên âm ngắn (jog → jogging, swim → swimming)."]}], "trap": "Bẫy kinh điển Unit 1: Sau 'enjoy' và 'detest' CHỈ dùng V-ing (không dùng 'to V'). Và khi chủ ngữ là số ít (My sister / Watching TV), động từ phải chia số ít (enjoys / is).", "labTitle": "🧪 Lab Unit 1: Ghép câu Verbs of liking + V-ing & Quy tắc chính tả -ing", "exs": [{"lvl": "NB", "q": "Choose the word whose underlined part is pronounced differently: A. col<u>o</u>ur  B. b<u>ir</u>d  C. w<u>or</u>k  D. l<u>ea</u>rn", "opts": ["colour /ə/", "bird /ɜː/", "work /ɜː/", "learn /ɜː/"], "ans": 0, "hint": "Phân biệt âm /ə/ ngắn và /ɜː/ dài.", "exp": "'colour' có âm /ə/, còn bird, work, learn đều có âm /ɜː/."}, {"lvl": "TH", "q": "My brother enjoys ______ models in his free time.", "opts": ["making", "make", "to make", "makes"], "ans": 0, "hint": "Sau 'enjoy' luôn dùng V-ing.", "exp": "Cấu trúc: enjoy + V-ing; 'make' bỏ 'e' thêm '-ing' thành 'making'."}, {"lvl": "VD", "q": "The cooking class ______ at 8 a.m. every Sunday.", "opts": ["starts", "start", "starting", "is start"], "ans": 0, "hint": "Lịch trình cố định dùng Hiện tại đơn; 'The cooking class' là ngôi thứ 3 số ít.", "exp": "Chủ ngữ số ít + lịch trình cố định → dùng Hiện tại đơn thêm 's': starts."}], "fc": [{"q": "collect stamps /kəˈlekt stæmps/", "a": "sưu tầm tem — VD: I love collecting stamps. (Bẫy: không viết 'collects' sau 'love')", "ok": true}, {"q": "build dollhouses /bɪld ˈdɒlhaʊsɪz/", "a": "xây nhà búp bê — VD: Trang builds dollhouses from cardboard.", "ok": true}, {"q": "gardening /ˈɡɑːdnɪŋ/", "a": "làm vườn — VD: Gardening helps us become more patient.", "ok": true}, {"q": "horse riding /ˈhɔːs raɪdɪŋ/", "a": "cưỡi ngựa — VD: Horse riding is an unusual hobby.", "ok": true}, {"q": "patient /ˈpeɪʃnt/", "a": "kiên nhẫn (tính từ) — VD: You need to be patient when making models.", "ok": true}, {"q": "Sau 'enjoy' và 'detest' dùng V-ing.", "a": "ĐÚNG! Không bao giờ dùng 'enjoy to V'.", "ok": true}, {"q": "Từ 'make' thêm -ing viết là 'makeing'.", "a": "SAI (Bẫy)! Phải bỏ 'e' câm → 'making'.", "ok": false}, {"q": "Từ 'bird' /bɜːd/ có âm /ɜː/ dài.", "a": "ĐÚNG! Còn 'about', 'teacher' có âm /ə/ ngắn.", "ok": true}, {"q": "Lịch tàu xe cố định dùng thì Hiện tại đơn.", "a": "ĐÚNG! VD: The bus arrives at 6:30 a.m.", "ok": true}, {"q": "Chủ ngữ 'My father' đi với trợ động từ 'don't'.", "a": "SAI (Bẫy)! Ngôi thứ 3 số ít phải dùng 'doesn't + V nguyên mẫu'.", "ok": false}]}, {"id": 2, "term": 1, "code": "Unit 2", "name": "Healthy Living", "ipa": "/f/ – /v/", "gram": "Simple sentences (Câu đơn: S-V / S-V-O / S-V-O-Adv)", "bi": "Thầy ơi, từ 'laugh' và 'of' có phát âm giống nhau là /f/ hết không ạ?", "thay": "Coi chừng sập bẫy nhé Bi! 'laugh' /lɑːf/ đọc là /f/, nhưng từ 'of' /əv/ là ngoại lệ cực nổi tiếng — đọc là /v/ đấy!", "vocab": [["acne", "/ˈækni/", "mụn trứng cá"], ["chapped lips", "/tʃæpt lɪps/", "môi nứt nẻ"], ["sunburn", "/ˈsʌnbɜːn/", "cháy nắng"], ["dim light", "/dɪm laɪt/", "ánh sáng mờ"], ["lip balm", "/ˈlɪp bɑːm/", "son dưỡng môi"], ["coloured vegetables", "/ˈkʌləd ˈvedʒtəblz/", "rau củ có màu"], ["soft drinks", "/sɒft drɪŋks/", "nước ngọt có ga"], ["keep fit", "/kiːp fɪt/", "giữ dáng, khỏe mạnh"]], "rules": [{"t": "Câu đơn (Simple Sentences)", "items": ["Câu đơn chỉ gồm 1 mệnh đề độc lập (1 cụm Chủ ngữ – Vị ngữ chính).", "Các mẫu phổ biến: S + V (I read.) | S + V + O (I read science books.) | S + V + O + Adv (I read science books every weekend.)."]}, {"t": "Cặp âm /f/ và /v/", "items": ["/f/ (vô thanh): food, fat, leaf, laugh, cough, enough, photo.", "/v/ (hữu thanh): vitamin, vegetable, active, leave, of /əv/."]}], "trap": "Đừng quên: 'acne' và 'sunburn' là danh từ KHÔNG đếm được (không thêm -s). Và 'of' phát âm là /v/, khác với 'off' /f/!", "labTitle": "🧪 Lab Unit 2: Lắp ghép Câu đơn (S – V – O – Adv) chuẩn chủ đề Healthy Living", "exs": [{"lvl": "NB", "q": "Choose the word with a different sound: A. <u>f</u>ood  B. lau<u>gh</u>  C. o<u>f</u>  D. lea<u>f</u>", "opts": ["of /v/", "food /f/", "laugh /f/", "leaf /f/"], "ans": 0, "hint": "Chú ý ngoại lệ từ 'of'.", "exp": "'of' phát âm là /v/, còn food, laugh, leaf đều phát âm là /f/."}, {"lvl": "TH", "q": "Don't read in ______ light, or your eyes will get tired.", "opts": ["dim", "bright", "fresh", "healthy"], "ans": 0, "hint": "Đọc sách trong ánh sáng mờ hại mắt.", "exp": "'dim light' = ánh sáng mờ/yếu."}, {"lvl": "VD", "q": "Which sentence is a SIMPLE sentence?", "opts": ["We eat a lot of vegetables and fruit every day.", "We eat vegetables, and they drink milk.", "He has acne because he eats too much fast food.", "She was tired, so she went to bed early."], "ans": 0, "hint": "Câu đơn chỉ có 1 chủ ngữ – vị ngữ chính (tân ngữ ghép vẫn là câu đơn).", "exp": "Câu A chỉ có 1 cụm S-V ('We eat ...'); các câu B, C, D đều có 2 mệnh đề."}], "fc": [{"q": "acne /ˈækni/", "a": "mụn trứng cá (không đếm được) — VD: Wash your face to avoid acne.", "ok": true}, {"q": "chapped lips /tʃæpt lɪps/", "a": "môi nứt nẻ — VD: Use lip balm for chapped lips.", "ok": true}, {"q": "dim light /dɪm laɪt/", "a": "ánh sáng mờ — VD: Reading in dim light harms your eyes.", "ok": true}, {"q": "sunburn /ˈsʌnbɜːn/", "a": "cháy nắng — VD: Wear a hat to avoid sunburn.", "ok": true}, {"q": "soft drinks /sɒft drɪŋks/", "a": "nước ngọt có ga — VD: Avoid drinking too many soft drinks.", "ok": true}, {"q": "Từ 'of' phát âm âm cuối là /v/.", "a": "ĐÚNG! 'of' /əv/, còn 'off' /ɒf/ mới là /f/.", "ok": true}, {"q": "Từ 'laugh' có 'gh' phát âm là /v/.", "a": "SAI (Bẫy)! 'laugh' /lɑːf/ phát âm là /f/.", "ok": false}, {"q": "Câu đơn chỉ có một mệnh đề độc lập.", "a": "ĐÚNG! Có thể có chủ ngữ ghép hoặc tân ngữ ghép.", "ok": true}, {"q": "Câu 'I eat fruit, and she drinks water.' là câu đơn.", "a": "SAI (Bẫy)! Có 2 mệnh đề nối bằng ', and' → đây là câu ghép.", "ok": false}, {"q": "Đọc sách ở nơi đủ sáng giúp bảo vệ mắt.", "a": "ĐÚNG! Avoid reading in dim light.", "ok": true}]}, {"id": 3, "term": 1, "code": "Unit 3", "name": "Community Service", "ipa": "-ed: /t/ – /d/ – /ɪd/", "gram": "Past Simple (Thì Quá khứ đơn)", "bi": "Thầy ơi, em viết 'Did you went to the nursing home yesterday?' có đúng không ạ?", "thay": "Ôi sập bẫy rồi Bi! Khi đã có trợ động từ 'Did' đứng đầu thì động từ chính PHẢI TRỞ VỀ NGUYÊN MẪU: 'Did you go...?' nhé!", "vocab": [["community service", "/kəˈmjuːnəti ˈsɜːvɪs/", "hoạt động phục vụ cộng đồng"], ["donate", "/dəʊˈneɪt/", "quyên góp, hiến tặng"], ["nursing home", "/ˈnɜːsɪŋ həʊm/", "viện dưỡng lão"], ["homeless children", "/ˈhəʊmləs ˈtʃɪldrən/", "trẻ em vô gia cư"], ["pick up litter", "/pɪk ʌp ˈlɪtə/", "nhặt rác"], ["tutor", "/ˈtjuːtə/", "dạy kèm, gia sư"], ["volunteer", "/ˌvɒlənˈtɪə/", "tình nguyện viên / tình nguyện"], ["plant trees", "/plɑːnt triːz/", "trồng cây"]], "rules": [{"t": "Thì Quá khứ đơn (Past Simple)", "items": ["Khẳng định: S + V-ed / V2 (bất quy tắc: go → went, buy → bought, give → gave, teach → taught).", "Phủ định / Nghi vấn: S + didn't + V nguyên mẫu | Did + S + V nguyên mẫu?", "Dấu hiệu: yesterday, last week/month/year, ... ago, in 2022."]}, {"t": "Quy tắc phát âm đuôi -ed (3 nhóm)", "items": ["/ɪd/: động từ tận cùng bằng âm /t/, /d/ (wanted, needed, donated, planted).", "/t/: tận cùng bằng âm vô thanh /p, k, f, s, ʃ, tʃ/ (helped, cooked, watched, washed).", "/d/: các âm hữu thanh còn lại (played, cleaned, volunteered, watered)."]}], "trap": "Bẫy Quá khứ đơn: Viết 'didn't went' hoặc 'Did she donated' là SAI 100%! Sau didn't / Did luôn là V nguyên mẫu.", "labTitle": "🧪 Lab Unit 3: Phân loại 3 nhóm phát âm đuôi -ed & Động từ Quá khứ đơn", "exs": [{"lvl": "NB", "q": "Choose the word whose -ed ending is pronounced differently: A. want<u>ed</u>  B. need<u>ed</u>  C. donat<u>ed</u>  D. help<u>ed</u>", "opts": ["helped /t/", "wanted /ɪd/", "needed /ɪd/", "donated /ɪd/"], "ans": 0, "hint": "wanted, needed, donated đều tận cùng t/d → /ɪd/.", "exp": "'helped' tận cùng /p/ nên -ed đọc là /t/; 3 từ còn lại đọc là /ɪd/."}, {"lvl": "TH", "q": "Last summer, our class ______ warm clothes to children in mountainous areas.", "opts": ["donated", "donates", "donating", "donate"], "ans": 0, "hint": "Có dấu hiệu quá khứ 'Last summer'.", "exp": "Thì Quá khứ đơn: donate → donated."}, {"lvl": "VD", "q": "______ you ______ litter around the schoolyard yesterday?", "opts": ["Did / pick up", "Did / picked up", "Do / pick up", "Were / pick up"], "ans": 0, "hint": "Câu hỏi quá khứ đơn: Did + S + V nguyên mẫu.", "exp": "Sau 'Did' dùng động từ nguyên mẫu 'pick up'."}], "fc": [{"q": "donate /dəʊˈneɪt/", "a": "quyên góp — Quá khứ: donated /dəʊˈneɪtɪd/ (đuôi /ɪd/).", "ok": true}, {"q": "nursing home /ˈnɜːsɪŋ həʊm/", "a": "viện dưỡng lão — VD: We visited a nursing home last Sunday.", "ok": true}, {"q": "pick up litter /pɪk ʌp ˈlɪtə/", "a": "nhặt rác — VD: Students picked up litter in the park.", "ok": true}, {"q": "tutor /ˈtjuːtə/", "a": "dạy kèm — VD: She tutored primary students in Maths.", "ok": true}, {"q": "volunteer /ˌvɒlənˈtɪə/", "a": "tình nguyện (v/n) — Quá khứ: volunteered (đuôi /d/).", "ok": true}, {"q": "Từ 'wanted' có đuôi -ed phát âm là /t/.", "a": "SAI (Bẫy)! Tận cùng /t/ nên -ed phát âm là /ɪd/.", "ok": false}, {"q": "Từ 'watched' có đuôi -ed phát âm là /t/.", "a": "ĐÚNG! Tận cùng /tʃ/ (vô thanh) → /t/.", "ok": true}, {"q": "Sau 'didn't' phải dùng động từ nguyên mẫu.", "a": "ĐÚNG! VD: We didn't go (không viết didn't went).", "ok": true}, {"q": "Quá khứ của 'teach' là 'teached'.", "a": "SAI (Bẫy)! 'teach' bất quy tắc → 'taught'.", "ok": false}, {"q": "Từ 'played' và 'cleaned' có đuôi -ed đọc là /d/.", "a": "ĐÚNG! Đều tận cùng bằng âm hữu thanh.", "ok": true}]}, {"id": 4, "term": 1, "code": "Unit 4", "name": "Music and Arts", "ipa": "/ʃ/ – /ʒ/", "gram": "Comparisons: like, different from, (not) as...as", "bi": "Thầy ơi, em viết 'Rock music is different with folk music' có ổn không ạ?", "thay": "Bẫy siêu hay gặp trong đề thi đấy Bi! Phải là 'different FROM', tuyệt đối không dùng 'different with' nhé!", "vocab": [["water puppetry", "/ˈwɔːtə ˈpʌpɪtri/", "múa rối nước"], ["art gallery", "/ɑːt ˈɡæləri/", "phòng trưng bày nghệ thuật"], ["musical instrument", "/ˈmjuːzɪkl ˈɪnstrəmənt/", "nhạc cụ"], ["composer", "/kəmˈpəʊzə/", "nhà soạn nhạc"], ["portrait", "/ˈpɔːtrət/", "tranh chân dung"], ["exhibition", "/ˌeksɪˈbɪʃn/", "cuộc triển lãm"], ["perform", "/pəˈfɔːm/", "biểu diễn"], ["photography", "/fəˈtɒɡrəfi/", "nhiếp ảnh"]], "rules": [{"t": "Cấu trúc so sánh Unit 4", "items": ["like + N/pronoun: giống như (This painting is like a real photo.).", "different from + N/pronoun: khác với (My taste in music is different from hers.).", "(not) as + adj/adv + as: (không) ... bằng (Classical music is not as exciting as rock.)."]}, {"t": "Cặp âm /ʃ/ và /ʒ/", "items": ["/ʃ/ (vô thanh): musician, exhibition, share, sugar, machine.", "/ʒ/ (hữu thanh): television, treasure, leisure, visual, usually."]}], "trap": "Ba bẫy kinh điển Unit 4: (1) Dùng 'different with' thay vì 'different from'; (2) Dùng 'as...than' thay vì 'as...as'; (3) Quên 'television/leisure' đọc là /ʒ/ chứ không phải /ʃ/.", "labTitle": "🧪 Lab Unit 4: Thanh trượt So sánh trực quan (like / different from / as...as)", "exs": [{"lvl": "NB", "q": "Choose the word with a different sound: A. televi<u>s</u>ion  B. trea<u>s</u>ure  C. lei<u>s</u>ure  D. mu<u>s</u>ician", "opts": ["musician /ʃ/", "television /ʒ/", "treasure /ʒ/", "leisure /ʒ/"], "ans": 0, "hint": "Phân biệt /ʃ/ và /ʒ/.", "exp": "'musician' có âm /ʃ/, còn television, treasure, leisure đều có âm /ʒ/."}, {"lvl": "TH", "q": "Painting a portrait is very different ______ taking a photo.", "opts": ["from", "with", "than", "as"], "ans": 0, "hint": "Cụm cố định: different + giới từ nào?", "exp": "Cấu trúc chuẩn: be different FROM."}, {"lvl": "VD", "q": "This concert is not ______ exciting ______ the one we saw last year.", "opts": ["as / as", "as / than", "more / as", "like / as"], "ans": 0, "hint": "So sánh không bằng dùng 'not as + adj + as'.", "exp": "Cấu trúc chuẩn: not as + adj + as."}], "fc": [{"q": "water puppetry /ˈwɔːtə ˈpʌpɪtri/", "a": "múa rối nước — Nghệ thuật truyền thống Việt Nam.", "ok": true}, {"q": "art gallery /ɑːt ˈɡæləri/", "a": "phòng trưng bày nghệ thuật — VD: We visited an art gallery.", "ok": true}, {"q": "composer /kəmˈpəʊzə/", "a": "nhà soạn nhạc — VD: Van Cao was a great Vietnamese composer.", "ok": true}, {"q": "exhibition /ˌeksɪˈbɪʃn/", "a": "triển lãm (âm /ʃ/) — VD: There is a photo exhibition today.", "ok": true}, {"q": "portrait /ˈpɔːtrət/", "a": "bức chân dung — VD: He painted a portrait of his mother.", "ok": true}, {"q": "Cụm từ đúng là 'different from', không phải 'different with'.", "a": "ĐÚNG! Luôn dùng 'different from'.", "ok": true}, {"q": "Cấu trúc so sánh bằng là 'as + tính từ + than'.", "a": "SAI (Bẫy)! Phải là 'as + tính từ + as'.", "ok": false}, {"q": "Từ 'television' và 'treasure' đều chứa âm /ʒ/.", "a": "ĐÚNG! /ˈtelɪvɪʒn/, /ˈtreʒə/.", "ok": true}, {"q": "Từ 'sugar' và 'musician' chứa âm /ʃ/.", "a": "ĐÚNG! /ˈʃʊɡə/, /mjuˈzɪʃn/.", "ok": true}, {"q": "So sánh không bằng dùng 'not as + tính từ so sánh hơn + as'.", "a": "SAI (Bẫy)! Giữa 'as...as' dùng tính từ nguyên thể (not as big as).", "ok": false}]}, {"id": 5, "term": 1, "code": "Unit 5", "name": "Food and Drink", "ipa": "/ɒ/ – /ɔː/", "gram": "Quantifiers: some, a lot of, lots of, How much, How many", "bi": "Thầy ơi, em hỏi 'How many water do you drink every day?' được không ạ?", "thay": "Không nhé Bi! 'water' (nước) là danh từ KHÔNG đếm được nên phải hỏi 'How MUCH water...?' Còn đếm chai thì mới dùng 'How MANY bottles of water'!", "vocab": [["omelette", "/ˈɒmlət/", "trứng tráng"], ["spring rolls", "/sprɪŋ rəʊlz/", "nem rán / chả giò"], ["mineral water", "/ˈmɪnərəl ˈwɔːtə/", "nước khoáng"], ["ingredient", "/ɪnˈɡriːdiənt/", "nguyên liệu"], ["tablespoon", "/ˈteɪblspuːn/", "thìa canh"], ["teaspoon", "/ˈtiːspuːn/", "thìa cà phê"], ["broth", "/brɒθ/", "nước dùng (phở)"], ["boneless", "/ˈbəʊnləs/", "không xương"]], "rules": [{"t": "Lượng từ (Quantifiers)", "items": ["some: một vài / một ít (dùng cho cả đếm được số nhiều & không đếm được trong câu khẳng định/lời mời).", "a lot of / lots of: nhiều (dùng cho cả đếm được số nhiều & không đếm được).", "How many + N đếm được số nhiều (How many apples / eggs?) | How much + N không đếm được (How much sugar / milk?)."]}, {"t": "Cặp âm /ɒ/ và /ɔː/", "items": ["/ɒ/ (ngắn): hot, pot, bottle, omelette, broth, fond.", "/ɔː/ (dài): pork, fork, sauce, water, salt, morning."]}], "trap": "Bẫy hay gặp: Dùng 'How many' cho 'rice, milk, sugar, flour, water' là SAI! Nếu có đơn vị chứa (bottles of, kilos of, bowls of) thì mới dùng 'How many'.", "labTitle": "🧪 Lab Unit 5: Kệ thực phẩm phân loại Danh từ Đếm được / Không đếm được", "exs": [{"lvl": "NB", "q": "Choose the word with a different sound: A. p<u>o</u>rk  B. f<u>o</u>rk  C. s<u>au</u>ce  D. h<u>o</u>t", "opts": ["hot /ɒ/", "pork /ɔː/", "fork /ɔː/", "sauce /ɔː/"], "ans": 0, "hint": "Phân biệt /ɒ/ ngắn và /ɔː/ dài.", "exp": "'hot' đọc là /ɒ/, còn pork, fork, sauce đều đọc là /ɔː/."}, {"lvl": "TH", "q": "______ sugar do we need to make this cake?", "opts": ["How much", "How many", "How long", "How often"], "ans": 0, "hint": "'sugar' là danh từ không đếm được.", "exp": "Danh từ không đếm được dùng 'How much'."}, {"lvl": "VD", "q": "There is ______ milk in the fridge, so we can make pancakes.", "opts": ["some", "a", "an", "many"], "ans": 0, "hint": "'milk' không đếm được nên không dùng a/an/many.", "exp": "Dùng 'some' (hoặc a lot of/lots of) với danh từ không đếm được trong câu khẳng định."}], "fc": [{"q": "omelette /ˈɒmlət/", "a": "trứng tráng — VD: Beat two eggs to make an omelette.", "ok": true}, {"q": "spring rolls /sprɪŋ rəʊlz/", "a": "nem rán — Món ăn truyền thống nổi tiếng.", "ok": true}, {"q": "ingredient /ɪnˈɡriːdiənt/", "a": "nguyên liệu — VD: What are the ingredients for pho?", "ok": true}, {"q": "broth /brɒθ/", "a": "nước dùng (âm /ɒ/) — VD: Pho has delicious beef broth.", "ok": true}, {"q": "tablespoon /ˈteɪblspuːn/", "a": "thìa canh — VD: Add two tablespoons of fish sauce.", "ok": true}, {"q": "Dùng 'How many' cho danh từ 'water' và 'rice'.", "a": "SAI (Bẫy)! Water, rice không đếm được → phải dùng 'How much'.", "ok": false}, {"q": "'a lot of' và 'lots of' dùng được cho cả danh từ đếm được số nhiều và không đếm được.", "a": "ĐÚNG! VD: a lot of eggs / a lot of milk.", "ok": true}, {"q": "Từ 'pork' và 'water' đều chứa âm /ɔː/ dài.", "a": "ĐÚNG! /pɔːk/, /ˈwɔːtə/.", "ok": true}, {"q": "Có thể nói 'How many bottles of water' vì 'bottles' đếm được.", "a": "ĐÚNG! 'bottles' là danh từ đếm được số nhiều.", "ok": true}, {"q": "Dùng 'a' trước danh từ không đếm được 'flour'.", "a": "SAI (Bẫy)! Không dùng a/an trước danh từ không đếm được.", "ok": false}]}, {"id": 6, "term": 1, "code": "Unit 6", "name": "A Visit to a School", "ipa": "/tʃ/ – /dʒ/", "gram": "Prepositions of time & place: in, on, at", "bi": "Thầy ơi, em cứ hay nhầm 'in Monday' với 'on Monday', làm sao nhớ không bao giờ sai ạ?", "thay": "Nhìn Tam giác đảo ngược IN – ON – AT của Thầy Túc nhé: IN (rộng: năm, tháng, mùa, buổi) → ON (ngày, thứ) → AT (hẹp: giờ cụ thể, at noon, at night)!", "vocab": [["entrance exam", "/ˈentrəns ɪɡˈzæm/", "kỳ thi tuyển sinh"], ["school facilities", "/skuːl fəˈsɪlətiz/", "cơ sở vật chất trường học"], ["gifted students", "/ˈɡɪftɪd ˈstjuːdnts/", "học sinh năng khiếu"], ["laboratory (lab)", "/ləˈbɒrətri/", "phòng thí nghiệm"], ["projector", "/prəˈdʒektə/", "máy chiếu"], ["midterm test", "/ˈmɪdtɜːm test/", "bài kiểm tra giữa kỳ"], ["outdoor activities", "/ˈaʊtdɔː ækˈtɪvətiz/", "hoạt động ngoài trời"], ["celebrate", "/ˈselɪbreɪt/", "tổ chức kỷ niệm"]], "rules": [{"t": "Giới từ chỉ thời gian (in / on / at)", "items": ["IN: năm (in 2026), tháng (in September), mùa (in summer), buổi (in the morning/afternoon/evening).", "ON: thứ (on Monday), ngày cụ thể (on November 20th), ngày lễ có 'Day' (on Teachers' Day).", "AT: giờ cụ thể (at 7:30 a.m.), at noon, at night, at lunchtime, at break time."]}, {"t": "Giới từ chỉ nơi chốn (in / on / at) & Âm /tʃ/ – /dʒ/", "items": ["IN: bên trong không gian (in the classroom, in Ha Noi) | ON: bề mặt / tầng (on the second floor, on the wall) | AT: điểm cụ thể (at school, at the school gate).", "/tʃ/: teacher, chair, children, kitchen, question | /dʒ/: gym, jacket, orange, projector, village."]}], "trap": "Hai bẫy hay gặp nhất Unit 6: (1) 'at night' & 'at noon' dùng AT, nhưng 'in the morning/afternoon/evening' dùng IN; (2) 'on the first/second floor' dùng ON (không dùng in)!", "labTitle": "🧪 Lab Unit 6: Tam giác đảo ngược IN – ON – AT (Thời gian & Nơi chốn)", "exs": [{"lvl": "NB", "q": "Choose the word with a different sound: A. tea<u>ch</u>er  B. <u>ch</u>air  C. <u>ch</u>ildren  D. pro<u>j</u>ector", "opts": ["projector /dʒ/", "teacher /tʃ/", "chair /tʃ/", "children /tʃ/"], "ans": 0, "hint": "Phân biệt /tʃ/ và /dʒ/.", "exp": "'projector' đọc là /dʒ/, còn teacher, chair, children đọc là /tʃ/."}, {"lvl": "TH", "q": "Our school library is ______ the second floor.", "opts": ["on", "in", "at", "under"], "ans": 0, "hint": "Chỉ tầng lầu dùng giới từ nào?", "exp": "Cụm chuẩn: on the first/second floor."}, {"lvl": "VD", "q": "We have an English midterm test ______ 8:00 a.m. ______ Monday morning.", "opts": ["at / on", "in / on", "at / in", "on / at"], "ans": 0, "hint": "Giờ cụ thể dùng AT; buổi gắn với thứ trong tuần dùng ON.", "exp": "at 8:00 a.m. (giờ cụ thể) và on Monday morning (có thứ Monday)."}], "fc": [{"q": "entrance exam /ˈentrəns ɪɡˈzæm/", "a": "kỳ thi đầu vào — VD: Students pass an entrance exam.", "ok": true}, {"q": "school facilities /skuːl fəˈsɪlətiz/", "a": "cơ sở vật chất trường học — VD: modern school facilities.", "ok": true}, {"q": "projector /prəˈdʒektə/", "a": "máy chiếu (âm /dʒ/) — VD: Each classroom has a projector.", "ok": true}, {"q": "laboratory /ləˈbɒrətri/", "a": "phòng thí nghiệm — VD: We do experiments in the lab.", "ok": true}, {"q": "gifted students /ˈɡɪftɪd ˈstjuːdnts/", "a": "học sinh năng khiếu — VD: a school for gifted students.", "ok": true}, {"q": "Ta dùng 'on' cho các thứ trong tuần và ngày cụ thể (on Monday, on May 5th).", "a": "ĐÚNG! ON dùng cho ngày và thứ.", "ok": true}, {"q": "Ta nói 'in the second floor' để chỉ tầng hai.", "a": "SAI (Bẫy)! Chỉ tầng lầu phải dùng 'on the second floor'.", "ok": false}, {"q": "Ta dùng 'at night' và 'at noon' nhưng dùng 'in the morning'.", "a": "ĐÚNG! Ngoại lệ thời gian cực hay ra thi.", "ok": true}, {"q": "Từ 'gym' và 'village' đều có âm /dʒ/.", "a": "ĐÚNG! /dʒɪm/, /ˈvɪlɪdʒ/.", "ok": true}, {"q": "Ta dùng 'at' trước năm và mùa (at 2026, at summer).", "a": "SAI (Bẫy)! Năm, tháng, mùa phải dùng IN (in 2026, in summer).", "ok": false}]}], "ph1": [["Choose the word whose underlined part is pronounced differently: A. col<u>o</u>ur  B. b<u>ir</u>d  C. w<u>or</u>k  D. l<u>ea</u>rn", "colour /ə/", ["bird /ɜː/", "work /ɜː/", "learn /ɜː/"], "Unit 1 (/ə/ - /ɜː/): 'colour' đọc /ə/, các từ còn lại đọc /ɜː/."], ["Choose the word whose underlined part is pronounced differently: A. teach<u>er</u>  B. p<u>er</u>son  C. s<u>ur</u>f  D. b<u>ur</u>n", "teacher /ə/", ["person /ɜː/", "surf /ɜː/", "burn /ɜː/"], "Unit 1: 'teacher' có âm cuối /ə/, các từ kia là /ɜː/."], ["Choose the word whose underlined part is pronounced differently: A. <u>f</u>ood  B. lau<u>gh</u>  C. o<u>f</u>  D. lea<u>f</u>", "of /v/", ["food /f/", "laugh /f/", "leaf /f/"], "Unit 2 (/f/ - /v/): Ngoại lệ 'of' đọc /v/, các từ kia đọc /f/."], ["Choose the word whose underlined part is pronounced differently: A. <u>v</u>itamin  B. acti<u>v</u>e  C. <u>v</u>egetable  D. cou<u>gh</u>", "cough /f/", ["vitamin /v/", "active /v/", "vegetable /v/"], "Unit 2: 'cough' tận cùng /f/, các từ kia là /v/."], ["Choose the word whose -ed ending is pronounced differently: A. want<u>ed</u>  B. need<u>ed</u>  C. donat<u>ed</u>  D. help<u>ed</u>", "helped /t/", ["wanted /ɪd/", "needed /ɪd/", "donated /ɪd/"], "Unit 3 (-ed): 'helped' đọc /t/, các từ tận cùng t/d đọc /ɪd/."], ["Choose the word whose -ed ending is pronounced differently: A. watch<u>ed</u>  B. wash<u>ed</u>  C. cook<u>ed</u>  D. play<u>ed</u>", "played /d/", ["watched /t/", "washed /t/", "cooked /t/"], "Unit 3 (-ed): 'played' đọc /d/, 3 từ còn lại tận cùng âm vô thanh đọc /t/."], ["Choose the word whose underlined part is pronounced differently: A. televi<u>s</u>ion  B. trea<u>s</u>ure  C. lei<u>s</u>ure  D. mu<u>s</u>ician", "musician /ʃ/", ["television /ʒ/", "treasure /ʒ/", "leisure /ʒ/"], "Unit 4 (/ʃ/ - /ʒ/): 'musician' đọc /ʃ/, các từ kia đọc /ʒ/."], ["Choose the word whose underlined part is pronounced differently: A. <u>sh</u>are  B. <u>s</u>ugar  C. exhibi<u>ti</u>on  D. u<u>s</u>ually", "usually /ʒ/", ["share /ʃ/", "sugar /ʃ/", "exhibition /ʃ/"], "Unit 4: 'usually' đọc /ʒ/, các từ kia đọc /ʃ/."], ["Choose the word whose underlined part is pronounced differently: A. p<u>o</u>rk  B. f<u>o</u>rk  C. s<u>au</u>ce  D. h<u>o</u>t", "hot /ɒ/", ["pork /ɔː/", "fork /ɔː/", "sauce /ɔː/"], "Unit 5 (/ɒ/ - /ɔː/): 'hot' đọc /ɒ/ ngắn, các từ kia đọc /ɔː/ dài."], ["Choose the word whose underlined part is pronounced differently: A. b<u>o</u>ttle  B. <u>o</u>melette  C. br<u>o</u>th  D. w<u>a</u>ter", "water /ɔː/", ["bottle /ɒ/", "omelette /ɒ/", "broth /ɒ/"], "Unit 5: 'water' đọc /ɔː/, các từ kia đọc /ɒ/."], ["Choose the word whose underlined part is pronounced differently: A. tea<u>ch</u>er  B. <u>ch</u>air  C. <u>ch</u>ildren  D. pro<u>j</u>ector", "projector /dʒ/", ["teacher /tʃ/", "chair /tʃ/", "children /tʃ/"], "Unit 6 (/tʃ/ - /dʒ/): 'projector' đọc /dʒ/, các từ kia đọc /tʃ/."], ["Choose the word whose underlined part is pronounced differently: A. <u>g</u>ym  B. <u>j</u>acket  C. villa<u>g</u>e  D. kit<u>ch</u>en", "kitchen /tʃ/", ["gym /dʒ/", "jacket /dʒ/", "village /dʒ/"], "Unit 6: 'kitchen' đọc /tʃ/, các từ kia đọc /dʒ/."]], "ph2": [["Choose the word whose underlined part is pronounced differently: A. col<u>o</u>ur  B. b<u>ir</u>d  C. w<u>or</u>k  D. l<u>ea</u>rn", "colour /ə/", ["bird /ɜː/", "work /ɜː/", "learn /ɜː/"], "Unit 1 (/ə/ - /ɜː/): 'colour' đọc /ə/, các từ còn lại đọc /ɜː/."], ["Choose the word whose underlined part is pronounced differently: A. teach<u>er</u>  B. p<u>er</u>son  C. s<u>ur</u>f  D. b<u>ur</u>n", "teacher /ə/", ["person /ɜː/", "surf /ɜː/", "burn /ɜː/"], "Unit 1: 'teacher' có âm cuối /ə/, các từ kia là /ɜː/."], ["Choose the word whose underlined part is pronounced differently: A. <u>f</u>ood  B. lau<u>gh</u>  C. o<u>f</u>  D. lea<u>f</u>", "of /v/", ["food /f/", "laugh /f/", "leaf /f/"], "Unit 2 (/f/ - /v/): Ngoại lệ 'of' đọc /v/, các từ kia đọc /f/."], ["Choose the word whose underlined part is pronounced differently: A. <u>v</u>itamin  B. acti<u>v</u>e  C. <u>v</u>egetable  D. cou<u>gh</u>", "cough /f/", ["vitamin /v/", "active /v/", "vegetable /v/"], "Unit 2: 'cough' tận cùng /f/, các từ kia là /v/."], ["Choose the word whose -ed ending is pronounced differently: A. want<u>ed</u>  B. need<u>ed</u>  C. donat<u>ed</u>  D. help<u>ed</u>", "helped /t/", ["wanted /ɪd/", "needed /ɪd/", "donated /ɪd/"], "Unit 3 (-ed): 'helped' đọc /t/, các từ tận cùng t/d đọc /ɪd/."], ["Choose the word whose -ed ending is pronounced differently: A. watch<u>ed</u>  B. wash<u>ed</u>  C. cook<u>ed</u>  D. play<u>ed</u>", "played /d/", ["watched /t/", "washed /t/", "cooked /t/"], "Unit 3 (-ed): 'played' đọc /d/, 3 từ còn lại tận cùng âm vô thanh đọc /t/."], ["Choose the word whose underlined part is pronounced differently: A. televi<u>s</u>ion  B. trea<u>s</u>ure  C. lei<u>s</u>ure  D. mu<u>s</u>ician", "musician /ʃ/", ["television /ʒ/", "treasure /ʒ/", "leisure /ʒ/"], "Unit 4 (/ʃ/ - /ʒ/): 'musician' đọc /ʃ/, các từ kia đọc /ʒ/."], ["Choose the word whose underlined part is pronounced differently: A. <u>sh</u>are  B. <u>s</u>ugar  C. exhibi<u>ti</u>on  D. u<u>s</u>ually", "usually /ʒ/", ["share /ʃ/", "sugar /ʃ/", "exhibition /ʃ/"], "Unit 4: 'usually' đọc /ʒ/, các từ kia đọc /ʃ/."], ["Choose the word whose underlined part is pronounced differently: A. p<u>o</u>rk  B. f<u>o</u>rk  C. s<u>au</u>ce  D. h<u>o</u>t", "hot /ɒ/", ["pork /ɔː/", "fork /ɔː/", "sauce /ɔː/"], "Unit 5 (/ɒ/ - /ɔː/): 'hot' đọc /ɒ/ ngắn, các từ kia đọc /ɔː/ dài."], ["Choose the word whose underlined part is pronounced differently: A. b<u>o</u>ttle  B. <u>o</u>melette  C. br<u>o</u>th  D. w<u>a</u>ter", "water /ɔː/", ["bottle /ɒ/", "omelette /ɒ/", "broth /ɒ/"], "Unit 5: 'water' đọc /ɔː/, các từ kia đọc /ɒ/."], ["Choose the word whose underlined part is pronounced differently: A. tea<u>ch</u>er  B. <u>ch</u>air  C. <u>ch</u>ildren  D. pro<u>j</u>ector", "projector /dʒ/", ["teacher /tʃ/", "chair /tʃ/", "children /tʃ/"], "Unit 6 (/tʃ/ - /dʒ/): 'projector' đọc /dʒ/, các từ kia đọc /tʃ/."], ["Choose the word whose underlined part is pronounced differently: A. <u>g</u>ym  B. <u>j</u>acket  C. villa<u>g</u>e  D. kit<u>ch</u>en", "kitchen /tʃ/", ["gym /dʒ/", "jacket /dʒ/", "village /dʒ/"], "Unit 6: 'kitchen' đọc /tʃ/, các từ kia đọc /dʒ/."]], "vg1": [["U1", "My sister enjoys ______ dollhouses in her free time.", "building", ["build", "to build", "builds"], "Sau 'enjoy' luôn dùng V-ing."], ["U1", "The football match ______ at 4:30 p.m. every Saturday.", "starts", ["start", "starting", "is start"], "Lịch trình cố định + chủ ngữ số ít dùng Hiện tại đơn thêm 's'."], ["U1", "Minh loves ______ judo because it helps him stay strong.", "doing", ["playing", "going", "making"], "Cụm cố định: do judo / do yoga."], ["U2", "You should wash your face regularly to avoid ______.", "acne", ["sunburn", "flu", "backache"], "Rửa mặt thường xuyên giúp tránh mụn trứng cá (acne)."], ["U2", "Don't read in ______ light; it is bad for your eyes.", "dim", ["bright", "fresh", "clean"], "'dim light' = ánh sáng mờ."], ["U2", "Eating coloured vegetables and doing exercise help us ______.", "keep fit", ["get sunburn", "have acne", "stay up late"], "'keep fit' = giữ dáng, khỏe mạnh."], ["U3", "Last Sunday, our class ______ trees along the village road.", "planted", ["plant", "plants", "planting"], "Có 'Last Sunday' → dùng thì Quá khứ đơn: planted."], ["U3", "Did you ______ warm clothes to the charity yesterday?", "donate", ["donated", "donates", "donating"], "Sau trợ động từ 'Did' dùng động từ nguyên mẫu."], ["U3", "We ______ to the nursing home to sing for the elderly last week.", "went", ["go", "goed", "going"], "Quá khứ bất quy tắc của 'go' là 'went'."], ["U4", "Water puppetry is very different ______ modern cinema.", "from", ["with", "than", "as"], "Cấu trúc chuẩn: be different FROM."], ["U4", "Classical music is not ______ exciting ______ rock music.", "as / as", ["as / than", "more / as", "like / as"], "So sánh không bằng: not as + adj + as."], ["U4", "Van Cao was a famous Vietnamese ______.", "composer", ["painter", "photographer", "dancer"], "Văn Cao là nhạc sĩ/nhà soạn nhạc nổi tiếng (composer)."], ["U5", "______ sugar do we need to make this omelette?", "How much", ["How many", "How far", "How long"], "'sugar' không đếm được → dùng How much."], ["U5", "______ eggs are there in the fridge?", "How many", ["How much", "How often", "How old"], "'eggs' là danh từ đếm được số nhiều → dùng How many."], ["U5", "There is ______ milk in the bottle, enough for breakfast.", "some", ["a", "an", "many"], "Danh từ không đếm được 'milk' dùng 'some' trong câu khẳng định."], ["U6", "Our computer room is ______ the second floor.", "on", ["in", "at", "under"], "Chỉ tầng lầu luôn dùng giới từ 'on'."], ["U6", "The midterm test starts ______ 7:30 a.m. ______ Monday.", "at / on", ["in / on", "at / in", "on / at"], "Giờ cụ thể dùng 'at'; thứ trong tuần dùng 'on'."], ["U6", "Students do science experiments in the school ______.", "laboratory", ["canteen", "gym", "playground"], "Làm thí nghiệm khoa học trong phòng thí nghiệm (laboratory)."]], "vg2": [["U1", "My sister enjoys ______ dollhouses in her free time.", "building", ["build", "to build", "builds"], "Sau 'enjoy' luôn dùng V-ing."], ["U1", "The football match ______ at 4:30 p.m. every Saturday.", "starts", ["start", "starting", "is start"], "Lịch trình cố định + chủ ngữ số ít dùng Hiện tại đơn thêm 's'."], ["U1", "Minh loves ______ judo because it helps him stay strong.", "doing", ["playing", "going", "making"], "Cụm cố định: do judo / do yoga."], ["U2", "You should wash your face regularly to avoid ______.", "acne", ["sunburn", "flu", "backache"], "Rửa mặt thường xuyên giúp tránh mụn trứng cá (acne)."], ["U2", "Don't read in ______ light; it is bad for your eyes.", "dim", ["bright", "fresh", "clean"], "'dim light' = ánh sáng mờ."], ["U2", "Eating coloured vegetables and doing exercise help us ______.", "keep fit", ["get sunburn", "have acne", "stay up late"], "'keep fit' = giữ dáng, khỏe mạnh."], ["U3", "Last Sunday, our class ______ trees along the village road.", "planted", ["plant", "plants", "planting"], "Có 'Last Sunday' → dùng thì Quá khứ đơn: planted."], ["U3", "Did you ______ warm clothes to the charity yesterday?", "donate", ["donated", "donates", "donating"], "Sau trợ động từ 'Did' dùng động từ nguyên mẫu."], ["U3", "We ______ to the nursing home to sing for the elderly last week.", "went", ["go", "goed", "going"], "Quá khứ bất quy tắc của 'go' là 'went'."], ["U4", "Water puppetry is very different ______ modern cinema.", "from", ["with", "than", "as"], "Cấu trúc chuẩn: be different FROM."], ["U4", "Classical music is not ______ exciting ______ rock music.", "as / as", ["as / than", "more / as", "like / as"], "So sánh không bằng: not as + adj + as."], ["U4", "Van Cao was a famous Vietnamese ______.", "composer", ["painter", "photographer", "dancer"], "Văn Cao là nhạc sĩ/nhà soạn nhạc nổi tiếng (composer)."], ["U5", "______ sugar do we need to make this omelette?", "How much", ["How many", "How far", "How long"], "'sugar' không đếm được → dùng How much."], ["U5", "______ eggs are there in the fridge?", "How many", ["How much", "How often", "How old"], "'eggs' là danh từ đếm được số nhiều → dùng How many."], ["U5", "There is ______ milk in the bottle, enough for breakfast.", "some", ["a", "an", "many"], "Danh từ không đếm được 'milk' dùng 'some' trong câu khẳng định."], ["U6", "Our computer room is ______ the second floor.", "on", ["in", "at", "under"], "Chỉ tầng lầu luôn dùng giới từ 'on'."], ["U6", "The midterm test starts ______ 7:30 a.m. ______ Monday.", "at / on", ["in / on", "at / in", "on / at"], "Giờ cụ thể dùng 'at'; thứ trong tuần dùng 'on'."], ["U6", "Students do science experiments in the school ______.", "laboratory", ["canteen", "gym", "playground"], "Làm thí nghiệm khoa học trong phòng thí nghiệm (laboratory)."]], "cl1": [{"title": "Healthy Living & Hobbies at Thanh An School", "svgType": "health", "text": "Nam is a seventh-grade student. He loves (1)______ outdoor sports to keep fit. Every afternoon, he (2)______ football with his friends in the schoolyard. He also eats a lot of coloured (3)______ and drinks enough water instead of soft drinks. Last weekend, Nam and his classmates (4)______ litter around the local park to help the community. His hobby is different (5)______ his sister's because she enjoys making models at home. They always finish homework (6)______ 9 p.m.", "qs": [["playing", ["play", "plays", "played"], "Sau 'love' dùng V-ing: playing."], ["plays", ["play", "playing", "played"], "'Every afternoon' + chủ ngữ 'he' → Hiện tại đơn: plays."], ["vegetables", ["acne", "sunburn", "balm"], "Ăn nhiều rau củ có màu: coloured vegetables."], ["picked up", ["pick up", "picks up", "picking up"], "'Last weekend' → Quá khứ đơn: picked up."], ["from", ["with", "than", "as"], "Cấu trúc cố định: different FROM."], ["at", ["in", "on", "under"], "Trước giờ cụ thể (9 p.m.) dùng giới từ 'at'."]]}, {"title": "Vietnamese Traditional Food & Arts", "svgType": "food", "text": "Pho is one of the most famous dishes in Viet Nam. To make delicious pho, cooks need fresh rice noodles, beef or chicken, and tasty (1)______. You don't need (2)______ oil, so it is quite healthy. Last Sunday, my family (3)______ a water puppet show after eating pho. Water puppetry is not (4)______ noisy as a rock concert, and it shows Vietnamese village life. The show started (5)______ 7:00 p.m. Everyone enjoyed (6)______ the colourful puppets dance on the water.", "qs": [["broth", ["helmet", "projector", "pavement"], "Nước dùng phở = broth."], ["much", ["many", "a", "an"], "'oil' là danh từ không đếm được → dùng 'much'."], ["watched", ["watch", "watches", "watching"], "'Last Sunday' → Quá khứ đơn: watched."], ["as", ["than", "like", "from"], "Cấu trúc so sánh không bằng: not as + adj + as."], ["at", ["in", "on", "to"], "Trước giờ cụ thể (7:00 p.m.) dùng 'at'."], ["watching", ["watch", "to watch", "watched"], "Sau 'enjoy' dùng V-ing: watching."]]}], "cl2": [{"title": "Healthy Living & Hobbies at Thanh An School", "svgType": "health", "text": "Nam is a seventh-grade student. He loves (1)______ outdoor sports to keep fit. Every afternoon, he (2)______ football with his friends in the schoolyard. He also eats a lot of coloured (3)______ and drinks enough water instead of soft drinks. Last weekend, Nam and his classmates (4)______ litter around the local park to help the community. His hobby is different (5)______ his sister's because she enjoys making models at home. They always finish homework (6)______ 9 p.m.", "qs": [["playing", ["play", "plays", "played"], "Sau 'love' dùng V-ing: playing."], ["plays", ["play", "playing", "played"], "'Every afternoon' + chủ ngữ 'he' → Hiện tại đơn: plays."], ["vegetables", ["acne", "sunburn", "balm"], "Ăn nhiều rau củ có màu: coloured vegetables."], ["picked up", ["pick up", "picks up", "picking up"], "'Last weekend' → Quá khứ đơn: picked up."], ["from", ["with", "than", "as"], "Cấu trúc cố định: different FROM."], ["at", ["in", "on", "under"], "Trước giờ cụ thể (9 p.m.) dùng giới từ 'at'."]]}, {"title": "Vietnamese Traditional Food & Arts", "svgType": "food", "text": "Pho is one of the most famous dishes in Viet Nam. To make delicious pho, cooks need fresh rice noodles, beef or chicken, and tasty (1)______. You don't need (2)______ oil, so it is quite healthy. Last Sunday, my family (3)______ a water puppet show after eating pho. Water puppetry is not (4)______ noisy as a rock concert, and it shows Vietnamese village life. The show started (5)______ 7:00 p.m. Everyone enjoyed (6)______ the colourful puppets dance on the water.", "qs": [["broth", ["helmet", "projector", "pavement"], "Nước dùng phở = broth."], ["much", ["many", "a", "an"], "'oil' là danh từ không đếm được → dùng 'much'."], ["watched", ["watch", "watches", "watching"], "'Last Sunday' → Quá khứ đơn: watched."], ["as", ["than", "like", "from"], "Cấu trúc so sánh không bằng: not as + adj + as."], ["at", ["in", "on", "to"], "Trước giờ cụ thể (7:00 p.m.) dùng 'at'."], ["watching", ["watch", "to watch", "watched"], "Sau 'enjoy' dùng V-ing: watching."]]}], "rd1": [{"title": "A Volunteer Day at Thanh An Secondary School", "text": "Every November, Grade 7 students at Thanh An Secondary School take part in a 'Green Community Day'. Last Saturday, 40 students met at the school gate at 7:30 a.m. First, they planted 30 young trees around the playground. Next, another group collected plastic bottles and old books to donate to children in mountainous areas. At noon, everyone shared home-made spring rolls and mineral water. Although they felt a little tired, they were very happy because their small actions helped make the school cleaner and greener.", "qs": [["When do Grade 7 students join 'Green Community Day'?", "Every November", ["Every January", "Every summer", "Every Friday"], "Câu đầu bài: 'Every November, Grade 7 students ... take part in Green Community Day'."], ["Where did the 40 students meet last Saturday?", "At the school gate", ["In the library", "On the second floor", "At the park"], "Đoạn văn nêu rõ: 'met at the school gate at 7:30 a.m.'."], ["How many young trees did they plant?", "30 trees", ["40 trees", "20 trees", "7 trees"], "Bài viết nêu: 'they planted 30 young trees'."], ["Who did they donate old books to?", "Children in mountainous areas", ["Teachers at school", "Tourists", "Shopkeepers"], "Bài viết nêu: 'donate to children in mountainous areas'."], ["What did they eat and drink at noon?", "Spring rolls and mineral water", ["Pho and soft drinks", "Omelettes and milk", "Fast food and tea"], "Bài viết nêu: 'shared home-made spring rolls and mineral water'."], ["How did the students feel at the end of the day?", "A little tired but very happy", ["Bored and angry", "Sad and hungry", "Frightened"], "Câu cuối: 'felt a little tired, they were very happy'."]]}], "rd2": [{"title": "A Volunteer Day at Thanh An Secondary School", "text": "Every November, Grade 7 students at Thanh An Secondary School take part in a 'Green Community Day'. Last Saturday, 40 students met at the school gate at 7:30 a.m. First, they planted 30 young trees around the playground. Next, another group collected plastic bottles and old books to donate to children in mountainous areas. At noon, everyone shared home-made spring rolls and mineral water. Although they felt a little tired, they were very happy because their small actions helped make the school cleaner and greener.", "qs": [["When do Grade 7 students join 'Green Community Day'?", "Every November", ["Every January", "Every summer", "Every Friday"], "Câu đầu bài: 'Every November, Grade 7 students ... take part in Green Community Day'."], ["Where did the 40 students meet last Saturday?", "At the school gate", ["In the library", "On the second floor", "At the park"], "Đoạn văn nêu rõ: 'met at the school gate at 7:30 a.m.'."], ["How many young trees did they plant?", "30 trees", ["40 trees", "20 trees", "7 trees"], "Bài viết nêu: 'they planted 30 young trees'."], ["Who did they donate old books to?", "Children in mountainous areas", ["Teachers at school", "Tourists", "Shopkeepers"], "Bài viết nêu: 'donate to children in mountainous areas'."], ["What did they eat and drink at noon?", "Spring rolls and mineral water", ["Pho and soft drinks", "Omelettes and milk", "Fast food and tea"], "Bài viết nêu: 'shared home-made spring rolls and mineral water'."], ["How did the students feel at the end of the day?", "A little tired but very happy", ["Bored and angry", "Sad and hungry", "Frightened"], "Câu cuối: 'felt a little tired, they were very happy'."]]}], "er1": [["Find the mistake: 'My brother enjoys <u>to play</u> football <u>in</u> the yard <u>every</u> afternoon.'", "to play → playing", ["in → on", "every → all", "enjoys → enjoy"], "Sau 'enjoy' dùng V-ing: playing."], ["Find the mistake: 'Did you <u>went</u> to the <u>nursing home</u> <u>last</u> Sunday?'", "went → go", ["last → next", "to → in", "Did → Do"], "Sau 'Did' động từ phải ở dạng nguyên mẫu: go."], ["Find the mistake: 'Folk music is <u>different with</u> pop music <u>in</u> many <u>ways</u>.'", "different with → different from", ["in → on", "ways → way", "is → are"], "Cụm cố định: different FROM."], ["Find the mistake: '<u>How many</u> water <u>do</u> you drink <u>every</u> day?'", "How many → How much", ["do → does", "drink → drinks", "every → each"], "'water' không đếm được nên phải dùng How much."], ["Find the mistake: 'Our art room is <u>in</u> the <u>second</u> floor <u>at</u> school.'", "in → on", ["second → two", "at → under", "is → are"], "Chỉ tầng lầu dùng 'on the second floor'."], ["Find the mistake: 'She <u>don't</u> like <u>eating</u> fast food <u>at</u> night.'", "don't → doesn't", ["eating → eat", "at → in", "like → likes"], "Chủ ngữ 'She' dùng trợ động từ 'doesn't'."]], "er2": [["Find the mistake: 'My brother enjoys <u>to play</u> football <u>in</u> the yard <u>every</u> afternoon.'", "to play → playing", ["in → on", "every → all", "enjoys → enjoy"], "Sau 'enjoy' dùng V-ing: playing."], ["Find the mistake: 'Did you <u>went</u> to the <u>nursing home</u> <u>last</u> Sunday?'", "went → go", ["last → next", "to → in", "Did → Do"], "Sau 'Did' động từ phải ở dạng nguyên mẫu: go."], ["Find the mistake: 'Folk music is <u>different with</u> pop music <u>in</u> many <u>ways</u>.'", "different with → different from", ["in → on", "ways → way", "is → are"], "Cụm cố định: different FROM."], ["Find the mistake: '<u>How many</u> water <u>do</u> you drink <u>every</u> day?'", "How many → How much", ["do → does", "drink → drinks", "every → each"], "'water' không đếm được nên phải dùng How much."], ["Find the mistake: 'Our art room is <u>in</u> the <u>second</u> floor <u>at</u> school.'", "in → on", ["second → two", "at → under", "is → are"], "Chỉ tầng lầu dùng 'on the second floor'."], ["Find the mistake: 'She <u>don't</u> like <u>eating</u> fast food <u>at</u> night.'", "don't → doesn't", ["eating → eat", "at → in", "like → likes"], "Chủ ngữ 'She' dùng trợ động từ 'doesn't'."]], "rw1": [["I like collecting old stamps. → I enjoy ______________________.", ["I enjoy collecting old stamps.", "collecting old stamps"], "Cấu trúc đồng nghĩa: like + V-ing = enjoy + V-ing."], ["Rock music is louder than classical music. → Classical music is not as ______________________.", ["Classical music is not as loud as rock music.", "loud as rock music"], "So sánh không bằng: not as + adj + as."], ["My hobby is not the same as hers. → My hobby is different ______________________.", ["My hobby is different from hers.", "from hers"], "not the same as = different from."], ["What is the price of a bowl of pho? → How much ______________________?", ["How much is a bowl of pho?", "is a bowl of pho"], "Hỏi giá tiền: How much is + N số ít?"], ["She loves gardening on Sundays. → She is fond ______________________.", ["She is fond of gardening on Sundays.", "of gardening on Sundays"], "love + V-ing = be fond of + V-ing."], ["He didn't go to school because he had flu. (Viết lại dùng 'so') → He had flu, ______________________.", ["He had flu, so he didn't go to school.", "so he didn't go to school"], "Nguyên nhân → kết quả dùng ', so'."]], "rw2": [["I like collecting old stamps. → I enjoy ______________________.", ["I enjoy collecting old stamps.", "collecting old stamps"], "Cấu trúc đồng nghĩa: like + V-ing = enjoy + V-ing."], ["Rock music is louder than classical music. → Classical music is not as ______________________.", ["Classical music is not as loud as rock music.", "loud as rock music"], "So sánh không bằng: not as + adj + as."], ["My hobby is not the same as hers. → My hobby is different ______________________.", ["My hobby is different from hers.", "from hers"], "not the same as = different from."], ["What is the price of a bowl of pho? → How much ______________________?", ["How much is a bowl of pho?", "is a bowl of pho"], "Hỏi giá tiền: How much is + N số ít?"], ["She loves gardening on Sundays. → She is fond ______________________.", ["She is fond of gardening on Sundays.", "of gardening on Sundays"], "love + V-ing = be fond of + V-ing."], ["He didn't go to school because he had flu. (Viết lại dùng 'so') → He had flu, ______________________.", ["He had flu, so he didn't go to school.", "so he didn't go to school"], "Nguyên nhân → kết quả dùng ', so'."]], "ro1": [["Sắp xếp thành câu đúng: enjoys / My sister / making / dollhouses / .", ["My sister enjoys making dollhouses."], "S (My sister) + V (enjoys) + V-ing (making dollhouses)."], ["Sắp xếp thành câu đúng: donated / Last week / old books / we / .", ["Last week we donated old books.", "We donated old books last week."], "Thì Quá khứ đơn với trạng từ 'Last week'."], ["Sắp xếp thành câu đúng: is / The library / on / floor / the second / .", ["The library is on the second floor."], "Giới từ nơi chốn: on the second floor."], ["Sắp xếp thành câu đúng: milk / How much / do / need / we / ?", ["How much milk do we need?"], "Câu hỏi lượng từ không đếm được: How much + N + do + S + V?"], ["Sắp xếp thành câu đúng: dim light / should not / You / read / in / .", ["You should not read in dim light."], "Lời khuyên sống khỏe: should not + V + in dim light."], ["Sắp xếp thành câu đúng: different / Painting / is / photography / from / .", ["Painting is different from photography."], "Cấu trúc: A is different from B."]], "ro2": [["Sắp xếp thành câu đúng: enjoys / My sister / making / dollhouses / .", ["My sister enjoys making dollhouses."], "S (My sister) + V (enjoys) + V-ing (making dollhouses)."], ["Sắp xếp thành câu đúng: donated / Last week / old books / we / .", ["Last week we donated old books.", "We donated old books last week."], "Thì Quá khứ đơn với trạng từ 'Last week'."], ["Sắp xếp thành câu đúng: is / The library / on / floor / the second / .", ["The library is on the second floor."], "Giới từ nơi chốn: on the second floor."], ["Sắp xếp thành câu đúng: milk / How much / do / need / we / ?", ["How much milk do we need?"], "Câu hỏi lượng từ không đếm được: How much + N + do + S + V?"], ["Sắp xếp thành câu đúng: dim light / should not / You / read / in / .", ["You should not read in dim light."], "Lời khuyên sống khỏe: should not + V + in dim light."], ["Sắp xếp thành câu đúng: different / Painting / is / photography / from / .", ["Painting is different from photography."], "Cấu trúc: A is different from B."]], "zg": [{"id": 0, "name": "Bộ 1: Phát âm 6 Units HK1", "cards": [{"q": "Từ 'wanted' phát âm đuôi -ed là /t/.", "ok": false, "exp": "Bẫy! Tận cùng /t/ nên -ed đọc là /ɪd/."}, {"q": "Từ 'needed' và 'donated' có đuôi -ed đọc là /ɪd/.", "ok": true, "exp": "Đúng! Tận cùng /d/ và /t/ → /ɪd/."}, {"q": "Từ 'watched' và 'helped' có đuôi -ed đọc là /t/.", "ok": true, "exp": "Đúng! Tận cùng âm vô thanh → /t/."}, {"q": "Từ 'played' và 'cleaned' có đuôi -ed đọc là /d/.", "ok": true, "exp": "Đúng! Tận cùng âm hữu thanh → /d/."}, {"q": "Từ 'of' phát âm âm cuối là /v/.", "ok": true, "exp": "Đúng! Ngoại lệ 'of' /əv/, khác 'off' /ɒf/."}, {"q": "Từ 'laugh' có 'gh' phát âm là /v/.", "ok": false, "exp": "Bẫy! 'laugh' /lɑːf/ đọc là /f/."}, {"q": "Từ 'bird' và 'learn' đều chứa âm /ɜː/ dài.", "ok": true, "exp": "Đúng! Còn 'teacher', 'colour' chứa âm /ə/ ngắn."}, {"q": "Từ 'television' và 'treasure' đều chứa âm /ʒ/.", "ok": true, "exp": "Đúng! Còn 'musician', 'share' là /ʃ/."}, {"q": "Từ 'pork' và 'sauce' chứa âm /ɒ/ ngắn.", "ok": false, "exp": "Bẫy! 'pork', 'sauce' là /ɔː/ dài; 'hot', 'broth' mới là /ɒ/."}, {"q": "Từ 'projector' và 'gym' đều chứa âm /dʒ/.", "ok": true, "exp": "Đúng! Còn 'teacher', 'kitchen' là /tʃ/."}]}, {"id": 1, "name": "Bộ 2: Hiện tại đơn, V-ing & Câu đơn (U1–2)", "cards": [{"q": "Sau 'enjoy' và 'detest' dùng động từ dạng V-ing.", "ok": true, "exp": "Đúng! VD: enjoy collecting stamps."}, {"q": "Từ 'make' thêm -ing viết là 'makeing'.", "ok": false, "exp": "Bẫy! Bỏ 'e' câm → 'making'."}, {"q": "Lịch tàu xe cố định dùng thì Hiện tại đơn.", "ok": true, "exp": "Đúng! The class starts at 8 a.m."}, {"q": "Chủ ngữ 'My brother' đi với 'don't' ở câu phủ định.", "ok": false, "exp": "Bẫy! Ngôi thứ 3 số ít dùng 'doesn't + V'."}, {"q": "Câu đơn chỉ có một mệnh đề độc lập.", "ok": true, "exp": "Đúng! Có thể có S ghép hoặc O ghép."}, {"q": "Câu 'I eat fruit, and she drinks milk.' là câu đơn.", "ok": false, "exp": "Bẫy! Có 2 mệnh đề nối bằng ', and' → câu ghép."}, {"q": "'dim light' nghĩa là ánh sáng mờ, hại mắt.", "ok": true, "exp": "Đúng! Avoid reading in dim light."}, {"q": "'acne' là danh từ đếm được số nhiều.", "ok": false, "exp": "Bẫy! 'acne' không đếm được, không thêm -s."}, {"q": "Cụm từ đúng là 'do judo', không phải 'play judo'.", "ok": true, "exp": "Đúng! do judo / do yoga."}, {"q": "Từ 'swim' thêm -ing viết là 'swiming'.", "ok": false, "exp": "Bẫy! Gấp đôi phụ âm cuối → 'swimming'."}]}, {"id": 2, "name": "Bộ 3: Quá khứ đơn & Cộng đồng (U3)", "cards": [{"q": "Câu 'Did you went to the park?' là đúng ngữ pháp.", "ok": false, "exp": "Bẫy! Sau 'Did' phải dùng V nguyên mẫu 'go'."}, {"q": "Sau 'didn't' luôn dùng động từ nguyên mẫu.", "ok": true, "exp": "Đúng! We didn't stay at home."}, {"q": "Quá khứ bất quy tắc của 'teach' là 'taught'.", "ok": true, "exp": "Đúng! Không viết 'teached'."}, {"q": "Quá khứ của 'buy' là 'buyed'.", "ok": false, "exp": "Bẫy! Bất quy tắc: buy → bought."}, {"q": "Có 'yesterday' hoặc 'last week' ta chia Quá khứ đơn.", "ok": true, "exp": "Đúng! Dấu hiệu chuẩn Quá khứ đơn."}, {"q": "'nursing home' nghĩa là viện dưỡng lão.", "ok": true, "exp": "Đúng! Từ vựng trọng tâm Unit 3."}, {"q": "Quá khứ của 'give' là 'gave'.", "ok": true, "exp": "Đúng! We gave warm clothes to children."}, {"q": "Trong câu khẳng định Quá khứ đơn với 'be', 'They' đi với 'was'.", "ok": false, "exp": "Bẫy! They/We/You đi với 'were'."}, {"q": "'pick up litter' nghĩa là nhặt rác.", "ok": true, "exp": "Đúng! Hoạt động bảo vệ môi trường."}, {"q": "'Did she donated books?' là câu hỏi đúng.", "ok": false, "exp": "Bẫy! Phải là 'Did she donate books?'."}]}, {"id": 3, "name": "Bộ 4: So sánh like / different from / as...as (U4)", "cards": [{"q": "Cụm từ đúng là 'different from', không phải 'different with'.", "ok": true, "exp": "Đúng! Luôn dùng different FROM."}, {"q": "Cấu trúc so sánh không bằng là 'not as + adj + than'.", "ok": false, "exp": "Bẫy! Phải là 'not as + adj + as'."}, {"q": "Giữa 'as ... as' ta dùng tính từ nguyên thể (không thêm -er).", "ok": true, "exp": "Đúng! VD: as big as, not as exciting as."}, {"q": "Từ 'like' trong 'It looks like a real flower' dùng để so sánh giống nhau.", "ok": true, "exp": "Đúng! like + danh từ."}, {"q": "'water puppetry' là nghệ thuật múa rối nước.", "ok": true, "exp": "Đúng! Đặc sản văn hóa Việt Nam."}, {"q": "Câu 'Her voice is as sweeter as mine.' là đúng.", "ok": false, "exp": "Bẫy! Phải dùng nguyên thể 'as sweet as'."}, {"q": "'composer' nghĩa là nhà soạn nhạc.", "ok": true, "exp": "Đúng! VD: Van Cao, Mozart."}, {"q": "Ta dùng 'not the same from' để chỉ sự khác biệt.", "ok": false, "exp": "Bẫy! Phải là 'not the same AS' hoặc 'different FROM'."}, {"q": "'portrait' nghĩa là bức tranh chân dung.", "ok": true, "exp": "Đúng! Từ vựng Unit 4."}, {"q": "Câu 'My camera is different from yours.' là đúng ngữ pháp.", "ok": true, "exp": "Đúng! Chuẩn cấu trúc different from."}]}, {"id": 4, "name": "Bộ 5: Lượng từ & Giới từ in/on/at (U5–6)", "cards": [{"q": "Dùng 'How many' cho danh từ 'water' và 'sugar'.", "ok": false, "exp": "Bẫy! Water, sugar không đếm được → 'How much'."}, {"q": "Dùng 'How many' cho 'eggs', 'apples', 'bottles of water'.", "ok": true, "exp": "Đúng! Đều là danh từ đếm được số nhiều."}, {"q": "'a lot of' và 'lots of' dùng được cho cả đếm được và không đếm được.", "ok": true, "exp": "Đúng! Rất linh hoạt trong câu khẳng định."}, {"q": "Không dùng 'a / an' trước danh từ không đếm được như 'milk', 'flour'.", "ok": true, "exp": "Đúng! Phải dùng 'some milk' hoặc 'a carton of milk'."}, {"q": "Ta nói 'on the second floor' để chỉ tầng hai.", "ok": true, "exp": "Đúng! Không nói 'in the second floor'."}, {"q": "Ta nói 'in Monday' và 'in 7:30 a.m.'.", "ok": false, "exp": "Bẫy! Phải là 'on Monday' và 'at 7:30 a.m.'."}, {"q": "Ta dùng 'at night' và 'at noon' nhưng dùng 'in the morning'.", "ok": true, "exp": "Đúng! Ngoại lệ thời gian quan trọng."}, {"q": "Ta dùng 'in' trước năm, tháng và mùa (in 2026, in summer).", "ok": true, "exp": "Đúng! Đáy rộng của Tam giác IN–ON–AT."}, {"q": "Ta dùng 'on' cho ngày cụ thể như 'on November 20th'.", "ok": true, "exp": "Đúng! Ngày cụ thể dùng ON."}, {"q": "Ta dùng 'in the school gate' để chỉ tại cổng trường.", "ok": false, "exp": "Bẫy! Điểm cụ thể dùng 'at the school gate'."}]}]};
+
+function mulberry32(a){
+  return function(){
+    a|=0;a=a+0x6D2B79F5|0;
+    let t=Math.imul(a^a>>>15,1|a);
+    t=t+Math.imul(t^t>>>7,61|t)^t;
+    return((t^t>>>14)>>>0)/4294967296;
+  };
+}
+function shuffle(r,arr){
+  const a=arr.slice();
+  for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  return a;
+}
+function pickN(r,arr,n){
+  const res=[];let pool=shuffle(r,arr);
+  while(res.length<n){if(!pool.length) pool=shuffle(r,arr);res.push(pool.pop());}
+  return res;
+}
+function makeMC(r,part,q,ansStr,wrongs,exp){
+  const uniq=[ansStr];
+  for(const w of wrongs){const s=String(w);if(s&&!uniq.includes(s)) uniq.push(s);if(uniq.length===4) break;}
+  const opts=shuffle(r,uniq);
+  return {type:"mc",part,q,opts,ans:opts.indexOf(ansStr),exp};
+}
+function normAns(s){
+  return String(s||"").toLowerCase().trim()
+    .replace(/[’']/g,"'")
+    .replace(/[.,!?;:]+$/g,"")
+    .replace(/\s+/g," ");
+}
+function checkWriting(userVal,accepted){
+  const u=normAns(userVal);
+  if(!u) return false;
+  return accepted.some(a=>normAns(a)===u);
+}
+function speakWord(word,ipa){
+  try{
+    if("speechSynthesis" in window){
+      window.speechSynthesis.cancel();
+      const u=new SpeechSynthesisUtterance(word);
+      u.lang="en-GB";u.rate=0.92;
+      window.speechSynthesis.speak(u);
+      toast(`🔊 Đang đọc: ${word} ${ipa}`);
+      return;
+    }
+  }catch(_){}
+  toast(`📖 Phiên âm IPA (Offline): ${word} ${ipa}`);
+}
+
+function svgReading(kind){
+  if(kind==="energy"){
+    return `<svg viewBox="0 0 380 150" width="380" height="150" role="img" aria-label="Biểu đồ năng lượng tái tạo">
+      <rect x="24" y="16" width="332" height="118" rx="12" fill="var(--sf)" stroke="var(--bd2)" stroke-width="1.5"/>
+      <text x="190" y="36" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">Renewable Energy Share (2050 Projection)</text>
+      <rect x="52" y="62" width="54" height="52" rx="5" fill="#f59e0b"/><text x="79" y="56" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Solar 42%</text>
+      <rect x="132" y="76" width="54" height="38" rx="5" fill="#2563eb"/><text x="159" y="70" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Wind 30%</text>
+      <rect x="212" y="88" width="54" height="26" rx="5" fill="#0f766e"/><text x="239" y="82" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Hydro 20%</text>
+      <rect x="292" y="102" width="44" height="12" rx="4" fill="#64748b"/><text x="314" y="96" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Other 8%</text>
+    </svg>`;
+  }
+  if(kind==="festival"){
+    return `<svg viewBox="0 0 380 130" width="380" height="130" role="img" aria-label="Biểu tượng lễ hội">
+      <rect x="20" y="14" width="340" height="102" rx="12" fill="var(--sf)" stroke="var(--p)" stroke-width="1.8"/>
+      <circle cx="90" cy="65" r="28" fill="var(--al)" stroke="var(--ac)" stroke-width="2.4"/>
+      <text x="90" y="70" fill="var(--ad)" font-size="22" text-anchor="middle">🏮</text>
+      <text x="140" y="52" fill="var(--in)" font-size="14" font-weight="800">Festivals &amp; English-Speaking Countries</text>
+      <text x="140" y="74" fill="var(--mu)" font-size="12" font-weight="700">Canada (Maple Leaf) · Scotland (Kilt) · USA (Parade)</text>
+      <text x="140" y="94" fill="var(--p)" font-size="12" font-weight="800">Grammar: Yes/No Questions · Articles a/an/the</text>
+    </svg>`;
+  }
+  return `<svg viewBox="0 0 380 130" width="380" height="130" role="img" aria-label="Minh họa chủ đề HK1">
+    <rect x="20" y="14" width="340" height="102" rx="12" fill="var(--sf)" stroke="var(--p)" stroke-width="1.8"/>
+    <circle cx="84" cy="65" r="28" fill="var(--pl)" stroke="var(--p)" stroke-width="2.4"/>
+    <text x="84" y="72" fill="var(--p)" font-size="22" text-anchor="middle">${kind==="food"?"🍜":"🌱"}</text>
+    <text x="132" y="52" fill="var(--in)" font-size="14" font-weight="800">${kind==="food"?"Vietnamese Food & Traditional Arts":"Healthy Living, Hobbies & Community"}</text>
+    <text x="132" y="74" fill="var(--mu)" font-size="12" font-weight="700">Global Success 7 · Tập 1 (Units 1 – 6 · A1–A2)</text>
+    <text x="132" y="94" fill="var(--p)" font-size="12" font-weight="800">Present Simple · Past Simple · Comparisons · in/on/at</text>
+  </svg>`;
+}
+
+/* ---------- 30-EXAM GENERATOR (40 QUESTIONS = 10.0 POINTS, 60 MIN) ---------- */
+function genExam(id){
+  const r=mulberry32(CFG.seedBase+id*7919);
+  const isHK1=CFG.hk1Only?true:(id<=15);
+  const code=`${CFG.codePrefix}-DE${String(id).padStart(2,"0")}`;
+  const title=CFG.hk1Only
+    ?`Đề Thi Thử Cuối HK1 Số ${String(id).padStart(2,"0")} (Units 1–6 · 40 Câu)`
+    :(isHK1?`Đề Thi Thử Số ${String(id).padStart(2,"0")} · Học Kì I (Units 1–6)`
+           :`Đề Thi Thử Số ${String(id).padStart(2,"0")} · Học Kì II & Cả Năm (Units 7–12)`);
+
+  const phBank=isHK1?DATA.ph1:DATA.ph2;
+  const vgBank=isHK1?DATA.vg1:DATA.vg2;
+  const clBank=isHK1?DATA.cl1:DATA.cl2;
+  const rdBank=isHK1?DATA.rd1:DATA.rd2;
+  const erBank=isHK1?DATA.er1:DATA.er2;
+  const rwBank=isHK1?DATA.rw1:DATA.rw2;
+  const roBank=isHK1?DATA.ro1:DATA.ro2;
+
+  const qs=[];
+  // Part I: 4 Phonetics
+  pickN(r,phBank,4).forEach(([q,a,ws,e])=>qs.push(makeMC(r,"Part I · Phonetics",q,a,ws,e)));
+  // Part II: 12 Vocab & Grammar
+  pickN(r,vgBank,12).forEach(([u,q,a,ws,e])=>qs.push(makeMC(r,`Part II · ${u}`,q,a,ws,e)));
+  // Part IIIa: 6 Cloze
+  const cl=clBank[(id-1)%clBank.length];
+  cl.qs.forEach(([a,ws,e],idx)=>qs.push(makeMC(r,"Part III · Cloze",`Điền vào chỗ trống (${idx+1}) trong đoạn văn "${cl.title}":`,a,ws,e)));
+  // Part IIIb: 6 Reading Comp
+  const rd=rdBank[(id-1)%rdBank.length];
+  rd.qs.forEach(([q,a,ws,e])=>qs.push(makeMC(r,"Part III · Reading",q,a,ws,e)));
+  // Part IVa: 4 Error Finding (MC)
+  pickN(r,erBank,4).forEach(([q,a,ws,e])=>qs.push(makeMC(r,"Part IV · Error Finding",q,a,ws,e)));
+  // Part IVb: 4 Sentence Rewrite (Input)
+  pickN(r,rwBank,4).forEach(([q,acc,e])=>qs.push({type:"text",part:"Part IV · Rewrite",q,accepted:acc,sample:acc[0],exp:e}));
+  // Part IVc: 4 Word Reorder (Input)
+  pickN(r,roBank,4).forEach(([q,acc,e])=>qs.push({type:"text",part:"Part IV · Reorder",q,accepted:acc,sample:acc[0],exp:e}));
+
+  return {id,code,isHK1,title,cloze:cl,read:rd,qs};
+}
+
+function genVariant(examId,qIdx,salt){
+  const r=mulberry32(CFG.seedBase+9999+examId*131+qIdx*37+salt*997);
+  const isHK1=CFG.hk1Only?true:(examId<=15);
+  if(qIdx<4){const [q,a,ws,e]=pickN(r,isHK1?DATA.ph1:DATA.ph2,1)[0];return makeMC(r,"Part I · Phonetics",q,a,ws,e);}
+  if(qIdx<16){const [u,q,a,ws,e]=pickN(r,isHK1?DATA.vg1:DATA.vg2,1)[0];return makeMC(r,`Part II · ${u}`,q,a,ws,e);}
+  if(qIdx<32){const [q,a,ws,e]=pickN(r,isHK1?DATA.er1:DATA.er2,1)[0];return makeMC(r,"Part IV · Error",q,a,ws,e);}
+  if(qIdx<36){const [q,acc,e]=pickN(r,isHK1?DATA.rw1:DATA.rw2,1)[0];return {type:"text",part:"Part IV · Rewrite",q,accepted:acc,sample:acc[0],exp:e};}
+  const [q,acc,e]=pickN(r,isHK1?DATA.ro1:DATA.ro2,1)[0];return {type:"text",part:"Part IV · Reorder",q,accepted:acc,sample:acc[0],exp:e};
+}
+
+/* ---------- INTERACTIVE UNIT SVG LABS (DARK-MODE SAFE) ---------- */
+function renderUnitLab(uId,host){
+  if(uId===1){
+    const verbs=[["make","making","Bỏ 'e' câm + ing"],["jog","jogging","1 nguyên âm + 1 phụ âm → gấp đôi 'g'"],["collect","collecting","Thêm thẳng -ing"],["swim","swimming","Gấp đôi phụ âm cuối 'm'"],["cycle","cycling","Bỏ 'e' câm + ing"]];
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Động từ yêu thích: <select id="lu1-v"><option>enjoy</option><option>love</option><option>like</option><option>detest</option></select></label>
+      <label>Hành động: <select id="lu1-a">${verbs.map((v,i)=>`<option value="${i}">${v[0]}</option>`).join("")}</select></label>
+    </div><div class="svg-wrap" id="lu1-svg"></div><div class="lab-out" id="lu1-out"></div>`;
+    const upd=()=>{
+      const v=$("lu1-v").value,item=verbs[+$("lu1-a").value];
+      $("lu1-svg").innerHTML=`<svg viewBox="0 0 420 110" width="420" height="110">
+        <rect x="12" y="25" width="90" height="54" rx="10" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/><text x="57" y="57" fill="var(--in)" font-size="14" font-weight="800" text-anchor="middle">She ${v}s</text>
+        <text x="118" y="58" fill="var(--ac)" font-size="20" font-weight="900">+</text>
+        <rect x="142" y="25" width="120" height="54" rx="10" fill="var(--ol)" stroke="var(--ok)" stroke-width="2"/><text x="202" y="57" fill="var(--ok)" font-size="15" font-weight="900" text-anchor="middle">${item[1]}</text>
+        <text x="278" y="58" fill="var(--mu)" font-size="18" font-weight="900">→</text>
+        <rect x="300" y="25" width="108" height="54" rx="10" fill="var(--s2)" stroke="var(--bd2)" stroke-width="2"/><text x="354" y="49" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">${item[0]} → ${item[1]}</text><text x="354" y="68" fill="var(--mu)" font-size="10" text-anchor="middle">Hiện tại đơn</text>
+      </svg>`;
+      $("lu1-out").textContent=`✅ Câu chuẩn: "She ${v}s ${item[1]} in her free time." — Quy tắc: ${item[2]}.`;
+    };
+    $("lu1-v").onchange=$("lu1-a").onchange=upd;upd();
+  } else if(uId===2){
+    const sents=[["We","eat","coloured vegetables","every day"],["Students","avoid","soft drinks","at school"],["My mother","drinks","enough water","in the morning"]];
+    host.innerHTML=`<div class="lab-ctrl"><label>Chọn mẫu câu đơn: <select id="lu2-s">${sents.map((s,i)=>`<option value="${i}">${s.join(" ")}</option>`).join("")}</select></label></div><div class="svg-wrap" id="lu2-svg"></div><div class="lab-out" id="lu2-out"></div>`;
+    const upd=()=>{
+      const [S,V,O,A]=sents[+$("lu2-s").value];
+      $("lu2-svg").innerHTML=`<svg viewBox="0 0 430 110" width="430" height="110">
+        <rect x="10" y="24" width="84" height="58" rx="9" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/><text x="52" y="45" fill="var(--p)" font-size="11" font-weight="800" text-anchor="middle">Chủ ngữ (S)</text><text x="52" y="68" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">${S}</text>
+        <rect x="104" y="24" width="76" height="58" rx="9" fill="var(--al)" stroke="var(--ac)" stroke-width="2"/><text x="142" y="45" fill="var(--ad)" font-size="11" font-weight="800" text-anchor="middle">Động từ (V)</text><text x="142" y="68" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">${V}</text>
+        <rect x="190" y="24" width="124" height="58" rx="9" fill="var(--ol)" stroke="var(--ok)" stroke-width="2"/><text x="252" y="45" fill="var(--ok)" font-size="11" font-weight="800" text-anchor="middle">Tân ngữ (O)</text><text x="252" y="68" fill="var(--in)" font-size="12" font-weight="800" text-anchor="middle">${O}</text>
+        <rect x="324" y="24" width="96" height="58" rx="9" fill="var(--s2)" stroke="var(--bd2)" stroke-width="2"/><text x="372" y="45" fill="var(--mu)" font-size="11" font-weight="800" text-anchor="middle">Trạng ngữ</text><text x="372" y="68" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">${A}</text>
+      </svg>`;
+      $("lu2-out").textContent=`✅ Câu đơn hoàn chỉnh: "${S} ${V} ${O} ${A}." (Chỉ có 1 cụm S–V duy nhất).`;
+    };
+    $("lu2-s").onchange=upd;upd();
+  } else if(uId===3){
+    const words=[["wanted","/ɪd/","Tận cùng âm /t/"],["donated","/ɪd/","Tận cùng âm /t/"],["watched","/t/","Tận cùng âm vô thanh /tʃ/"],["helped","/t/","Tận cùng âm vô thanh /p/"],["played","/d/","Tận cùng âm hữu thanh /eɪ/"],["cleaned","/d/","Tận cùng âm hữu thanh /n/"]];
+    host.innerHTML=`<div class="lab-ctrl">${words.map((w,i)=>`<button class="btn bsm" data-ed="${i}">🔊 ${w[0]}</button>`).join("")}</div><div class="svg-wrap" id="lu3-svg"></div><div class="lab-out" id="lu3-out"></div>`;
+    const show=idx=>{
+      const [w,g,why]=words[idx];
+      $("lu3-svg").innerHTML=`<svg viewBox="0 0 420 110" width="420" height="110">
+        ${[["/ɪd/",18,g==="/ɪd/"],["/t/",152,g==="/t/"],["/d/",286,g==="/d/"]].map(([lb,x,on])=>`<rect x="${x}" y="20" width="116" height="70" rx="11" fill="${on?"var(--pl)":"var(--s2)"}" stroke="${on?"var(--p)":"var(--bd)"}" stroke-width="${on?3:1.5}"/><text x="${x+58}" y="48" fill="${on?"var(--p)":"var(--mu)"}" font-size="17" font-weight="900" text-anchor="middle">${lb}</text><text x="${x+58}" y="72" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">${on?w:""}</text>`).join("")}
+      </svg>`;
+      $("lu3-out").textContent=`✅ "${w}" → nhóm ${g} (${why}). Lưu ý Quá khứ đơn: Did + S + V nguyên mẫu!`;
+    };
+    host.querySelectorAll("[data-ed]").forEach(b=>b.onclick=()=>{const i=+b.dataset.ed;show(i);speakWord(words[i][0],words[i][1]);});
+    show(0);
+  } else if(uId===4){
+    host.innerHTML=`<div class="lab-ctrl"><label>Mức độ giống nhau giữa Rock &amp; Folk: <input type="range" id="lu4-r" min="0" max="100" value="50"><span id="lu4-rv">50</span>%</label></div><div class="svg-wrap" id="lu4-svg"></div><div class="lab-out" id="lu4-out"></div>`;
+    const upd=()=>{
+      const v=+$("lu4-r").value;$("lu4-rv").textContent=v;
+      const mode=v>=80?["like / as...as","Folk music is as enjoyable as pop music."]:(v>=35?["not as...as","Folk music is not as loud as rock music."]:["different from","Rock music is very different from folk music."]);
+      $("lu4-svg").innerHTML=`<svg viewBox="0 0 400 100" width="400" height="100">
+        <rect x="20" y="34" width="360" height="24" rx="12" fill="var(--s2)" stroke="var(--bd2)"/>
+        <rect x="20" y="34" width="${Math.max(24,v*3.6)}" height="24" rx="12" fill="var(--p)"/>
+        <text x="200" y="24" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">Cấu trúc khuyên dùng: ${mode[0]}</text>
+        <text x="200" y="80" fill="var(--p)" font-size="13" font-weight="800" text-anchor="middle">${mode[1]}</text>
+      </svg>`;
+      $("lu4-out").textContent=`✅ Mẫu câu chuẩn Unit 4: "${mode[1]}"`;
+    };
+    $("lu4-r").oninput=upd;upd();
+  } else if(uId===5){
+    const foods=[["eggs",true,"How many eggs / some eggs / a lot of eggs"],["apples",true,"How many apples / an apple / lots of apples"],["sugar",false,"How much sugar / some sugar / a lot of sugar"],["milk",false,"How much milk / some milk / a carton of milk"],["water",false,"How much water / How many bottles of water"]];
+    host.innerHTML=`<div class="lab-ctrl">${foods.map((f,i)=>`<button class="btn bsm" data-fd="${i}">${f[0]}</button>`).join("")}</div><div class="svg-wrap" id="lu5-svg"></div><div class="lab-out" id="lu5-out"></div>`;
+    const show=i=>{
+      const [n,cnt,ex]=foods[i];
+      $("lu5-svg").innerHTML=`<svg viewBox="0 0 420 110" width="420" height="110">
+        <rect x="16" y="18" width="184" height="74" rx="11" fill="${cnt?"var(--ol)":"var(--s2)"}" stroke="${cnt?"var(--ok)":"var(--bd)"}" stroke-width="${cnt?3:1.5}"/><text x="108" y="46" fill="var(--ok)" font-size="13" font-weight="900" text-anchor="middle">ĐẾM ĐƯỢC (How many)</text><text x="108" y="72" fill="var(--in)" font-size="15" font-weight="800" text-anchor="middle">${cnt?n:""}</text>
+        <rect x="220" y="18" width="184" height="74" rx="11" fill="${!cnt?"var(--al)":"var(--s2)"}" stroke="${!cnt?"var(--ac)":"var(--bd)"}" stroke-width="${!cnt?3:1.5}"/><text x="312" y="46" fill="var(--ad)" font-size="13" font-weight="900" text-anchor="middle">KHÔNG ĐẾM ĐƯỢC (How much)</text><text x="312" y="72" fill="var(--in)" font-size="15" font-weight="800" text-anchor="middle">${!cnt?n:""}</text>
+      </svg>`;
+      $("lu5-out").textContent=`✅ "${n}" là danh từ ${cnt?"ĐẾM ĐƯỢC":"KHÔNG ĐẾM ĐƯỢC"} → ${ex}.`;
+    };
+    host.querySelectorAll("[data-fd]").forEach(b=>b.onclick=()=>show(+b.dataset.fd));show(0);
+  } else if(uId===6){
+    host.innerHTML=`<div class="lab-ctrl"><button class="btn bp bsm" id="lu6-t">⏰ Thời gian (Time)</button><button class="btn bsm" id="lu6-p">📍 Nơi chốn (Place)</button></div><div class="svg-wrap" id="lu6-svg"></div><div class="lab-out" id="lu6-out"></div>`;
+    const draw=isTime=>{
+      const r1=isTime?"IN: năm (2026), tháng (May), mùa, in the morning":"IN: không gian kín / thành phố (in the lab, in Ha Noi)";
+      const r2=isTime?"ON: thứ (on Monday), ngày (on Nov 20th)":"ON: bề mặt / tầng lầu (on the 2nd floor, on the wall)";
+      const r3=isTime?"AT: giờ (at 7:30), at noon, at night":"AT: điểm cụ thể (at school, at the gate)";
+      $("lu6-svg").innerHTML=`<svg viewBox="0 0 430 165" width="430" height="165" role="img" aria-label="Tam giác đảo ngược IN ON AT">
+        <polygon points="20,14 410,14 340,62 90,62" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/>
+        <text x="215" y="42" fill="var(--p)" font-size="12" font-weight="900" text-anchor="middle">${r1}</text>
+        <polygon points="90,66 340,66 280,112 150,112" fill="var(--al)" stroke="var(--ac)" stroke-width="2"/>
+        <text x="215" y="93" fill="var(--ad)" font-size="11.5" font-weight="900" text-anchor="middle">${r2}</text>
+        <polygon points="150,116 280,116 215,156" fill="var(--ol)" stroke="var(--ok)" stroke-width="2"/>
+        <text x="215" y="136" fill="var(--ok)" font-size="11" font-weight="900" text-anchor="middle">AT</text>
+      </svg>`;
+      $("lu6-out").textContent=`🔺 Tam giác đảo ngược từ RỘNG đến HẸP: ${r3}`;
+    };
+    $("lu6-t").onclick=()=>draw(true);$("lu6-p").onclick=()=>draw(false);draw(true);
+  } else if(uId===7){
+    const signs=[["Cấm đi ngược chiều","You shouldn't enter this road!","#dc2626","⛔"],["Đường cho xe đạp","You should ride in the cycle lane.","#1d4ed8","🚲"],["Vạch người đi bộ","Pedestrians should cross at the zebra crossing.","#15803d","🚶"]];
+    host.innerHTML=`<div class="lab-ctrl">${signs.map((s,i)=>`<button class="btn bsm" data-sg="${i}">${s[3]} ${s[0]}</button>`).join("")}</div><div class="svg-wrap" id="lu7-svg"></div><div class="lab-out" id="lu7-out"></div>`;
+    const show=i=>{
+      const [t,adv,col,ic]=signs[i];
+      $("lu7-svg").innerHTML=`<svg viewBox="0 0 380 110" width="380" height="110"><circle cx="70" cy="55" r="36" fill="${col}" stroke="var(--sf)" stroke-width="3"/><text x="70" y="64" font-size="28" text-anchor="middle">${ic}</text><text x="126" y="48" fill="var(--in)" font-size="15" font-weight="800">${t}</text><text x="126" y="72" fill="var(--p)" font-size="13" font-weight="700">${adv}</text></svg>`;
+      $("lu7-out").textContent=`✅ ${adv} (Cấu trúc: should / shouldn't + V nguyên mẫu).`;
+    };
+    host.querySelectorAll("[data-sg]").forEach(b=>b.onclick=()=>show(+b.dataset.sg));show(0);
+  } else if(uId===10){
+    host.innerHTML=`<div class="svg-wrap">${svgReading("energy")}</div><div class="lab-out">✅ Năng lượng tái tạo (Solar, Wind, Hydro) không cạn kiệt và ít gây ô nhiễm; Coal/Oil/Natural gas là không tái tạo.</div>`;
+  } else if(uId===11){
+    const rows=[["I","my","mine"],["you","your","yours"],["he","his","his"],["she","her","hers"],["we","our","ours"],["they","their","theirs"]];
+    host.innerHTML=`<table class="v-tbl"><tr><th>Đại từ nhân xưng</th><th>Tính từ sở hữu (+ N)</th><th>Đại từ sở hữu (đứng 1 mình)</th></tr>${rows.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]} bike</td><td><b style="color:var(--p)">${r[2]}</b></td></tr>`).join("")}</table><div class="lab-out">✅ Ghi nhớ: KHÔNG đặt danh từ sau mine/yours/hers/ours/theirs!</div>`;
+  } else if(uId===12){
+    const items=[["university","a","Đọc /ˌjuːnɪˈvɜːsəti/ (âm phụ âm /j/)"],["hour","an","'h' câm, đọc /aʊə/ (âm nguyên âm)"],["USA","the","Tên nước có từ 'United'"],["Australia","Ø","Không dùng 'the' trước tên nước đơn"]];
+    host.innerHTML=`<div class="lab-ctrl">${items.map((x,i)=>`<button class="btn bsm" data-ar="${i}">___ ${x[0]}</button>`).join("")}</div><div class="lab-out" id="lu12-out"></div>`;
+    const show=i=>{$("lu12-out").textContent=`✅ Đáp án: "${items[i][1]} ${items[i][0]}" — Giải thích: ${items[i][2]}.`;};
+    host.querySelectorAll("[data-ar]").forEach(b=>b.onclick=()=>show(+b.dataset.ar));show(0);
+  } else {
+    host.innerHTML=`<div class="lab-out">✅ Bấm tab <b>✏️ Luyện tập 3 cấp độ</b> hoặc <b>🃏 Lật thẻ 3D</b> để thực hành ngay các cấu trúc trọng tâm của Unit ${uId}!</div>`;
+  }
+}
+
+/* ---------- APP STATE, TIMER, RENDERERS & ZERO-G ---------- */
+const $=id=>document.getElementById(id);
+let S={view:"exam",dark:false,tv:false,curEx:1,exFilter:"all",exams:{},curU:1,uSub:"learn",uLvl:"all",uSearch:"",termOpen:{1:true,2:true},zgDeck:0};
+function loadS(){try{const raw=localStorage.getItem(CFG.lsKey);if(raw) Object.assign(S,JSON.parse(raw));}catch(_){}}
+function saveS(){try{localStorage.setItem(CFG.lsKey,JSON.stringify(S));}catch(_){}}
+let toastTimer=null;
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),2800);}
+function copyText(txt){
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(()=>toast("Đã sao chép mã báo cáo Zalo!")).catch(()=>fallbackCopy(txt));
+  else fallbackCopy(txt);
+}
+function fallbackCopy(txt){
+  const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");toast("Đã sao chép mã báo cáo!");}catch(_){toast("Bôi đen mã và bấm Ctrl+C.");}
+  document.body.removeChild(ta);
+}
+
+function scoreExam(ex,st){
+  let right=0;const wrong=[];
+  ex.qs.forEach((q,i)=>{
+    const ok=q.type==="mc"?(st.ans[i]===q.ans):checkWriting(st.ans[i],q.accepted);
+    if(ok) right++; else wrong.push(i);
+  });
+  return {right,pts:+(right*0.25).toFixed(2),wrong};
+}
+function buildReportCode(ex,st){
+  const sc=scoreExam(ex,st);
+  const tail=sc.wrong.length?`SAI:${sc.wrong.slice(0,12).map(i=>"C"+(i+1)).join(",")}`:"FULL";
+  return `${ex.code}-${sc.pts.toFixed(2)}D-${tail}`;
+}
+function parseReportCode(raw){
+  const re=new RegExp(`^${CFG.codePrefix}-DE(\\d{2})-(\\d+(?:\\.\\d+)?)D-(FULL|SAI:[C0-9,]+)$`);
+  const m=String(raw||"").trim().toUpperCase().match(re);
+  if(!m) return null;
+  const id=parseInt(m[1],10);if(id<1||id>30) return null;
+  const pts=parseFloat(m[2]),wrong=m[3]==="FULL"?[]:m[3].slice(4).split(",").filter(Boolean);
+  return {id,code:`${CFG.codePrefix}-DE${m[1]}`,pts,wrong};
+}
+
+const EX_CACHE={};
+const getEx=id=>EX_CACHE[id]||(EX_CACHE[id]=genExam(id));
+function getExState(id){if(!S.exams[id]) S.exams[id]={ans:{},sub:false,sec:3600};return S.exams[id];}
+let tInt=null,tRun=false;
+function stopTimer(){tRun=false;clearInterval(tInt);tInt=null;}
+function fmtTime(sec){return `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`;}
+function tickTimer(){
+  const st=getExState(S.curEx);
+  if(st.sec>0){st.sec--;const el=$("ex-timer");if(el){el.textContent="⏱ "+fmtTime(st.sec);el.classList.toggle("warn",st.sec<=300);}if(st.sec%5===0) saveS();}
+  else{stopTimer();if(!st.sub){st.sub=true;saveS();renderExamAll();toast("⏰ Hết giờ 60 phút! Đã tự động nộp bài.");}}
+}
+function updateTopProgress(){$("prog-pill").textContent=`Đã nộp: ${Object.values(S.exams).filter(x=>x&&x.sub).length}/30`;}
+
+function renderExamGrid(){
+  const g=$("ex-grid");let html="",shown=0;
+  for(let i=1;i<=30;i++){
+    const st=S.exams[i],isHK1=CFG.hk1Only?true:(i<=15),isDone=!!(st&&st.sub);
+    const isDraft=!!(st&&!st.sub&&(Object.keys(st.ans||{}).length>0||st.sec<3600));
+    if(S.exFilter==="hk1"&&!isHK1) continue;
+    if(S.exFilter==="hk2"&&isHK1) continue;
+    if(S.exFilter==="todo"&&isDone) continue;
+    if(S.exFilter==="done"&&!isDone) continue;
+    shown++;
+    let subTxt=CFG.hk1Only?"HK1":(isHK1?"HK1":"HK2");
+    if(isDone) subTxt=`${scoreExam(getEx(i),st).pts.toFixed(2)}đ`;
+    else if(isDraft) subTxt="Đang làm";
+    html+=`<button class="ex ${isHK1?"":"hk2"} ${i===S.curEx?"cur":""} ${isDone?"done":isDraft?"draft":""}" data-ex="${i}"><b>Đề ${String(i).padStart(2,"0")}</b><small>${subTxt}</small></button>`;
+  }
+  g.innerHTML=html||`<div class="muted">Không có đề nào khớp bộ lọc.</div>`;
+  $("ex-stat").textContent=`Hiển thị ${shown}/30 đề · Đang mở: ${CFG.codePrefix}-DE${String(S.curEx).padStart(2,"0")}`;
+  g.querySelectorAll("[data-ex]").forEach(b=>b.onclick=()=>{stopTimer();S.curEx=+b.dataset.ex;saveS();renderExamAll();});
+}
+
+function renderExamPaper(){
+  const ex=getEx(S.curEx),st=getExState(S.curEx);
+  const sc=scoreExam(ex,st);
+  const letters=["A","B","C","D"];
+  let html=`
+    <div class="ex-head">
+      <div>
+        <span class="badge ${ex.isHK1?"":"badge-tl"}">${ex.code} · ${ex.isHK1?"HỌC KÌ I (U1–U6)":"HỌC KÌ II &amp; CẢ NĂM (U7–U12)"}</span>
+        <h3 style="margin:6px 0 2px">${ex.title}</h3>
+        <div class="muted">Thời gian: 60 phút · 40 câu × 0,25đ = 10,0 điểm (Chấm tự động cả 4 phần)</div>
+      </div>
+      <div class="row no-p">
+        <span class="timer ${st.sec<=300?"warn":""}" id="ex-timer">⏱ ${fmtTime(st.sec)}</span>
+        <button class="btn bp bsm" id="btn-t-toggle">${tRun?"⏸ Tạm dừng":"▶ Bắt đầu"}</button>
+        <button class="btn bsm" id="btn-ex-reset">↻ Làm lại</button>
+      </div>
+    </div>`;
+
+  if(st.sub){
+    const rCode=buildReportCode(ex,st);
+    html+=`<div class="res-box">
+      <div class="row sp">
+        <div><b>🎉 KẾT QUẢ BÀI LÀM (${ex.code})</b><br><span>Đúng <b>${sc.right}/40 câu</b> · Điểm số: <b>${sc.pts.toFixed(2)} / 10,00đ</b></span></div>
+        <div class="row no-p">${sc.wrong.length?`<button class="btn ba" id="btn-drill">🎯 Luyện lại ${sc.wrong.length} câu sai</button>`:`<span class="badge badge-nb">🏆 Xuất sắc 40/40!</span>`}</div>
+      </div>
+      <div class="mt"><div class="muted">Mã báo cáo gửi Zalo cho giáo viên:</div><div class="row"><span class="code-pill" id="rep-code">${rCode}</span><button class="btn bp bsm no-p" id="btn-copy-code">📋 Sao chép mã Zalo</button></div></div>
+    </div>`;
+  }
+
+  const renderQ=(q,i)=>{
+    const val=st.ans[i];
+    const isRight=q.type==="mc"?(val===q.ans):checkWriting(val,q.accepted);
+    const cls=st.sub?(isRight?"q-item ok":"q-item bad"):"q-item";
+    let b=`<div class="${cls}"><div class="q-top"><div class="q-txt"><b>Câu ${i+1}:</b> ${q.q}</div><span class="badge">${q.part}</span></div>`;
+    if(q.type==="mc"){
+      b+=`<div class="opts">${q.opts.map((o,oi)=>{
+        let oc="opt";
+        if(st.sub){if(oi===q.ans) oc+=" right";else if(oi===val) oc+=" wrong";}
+        else if(oi===val) oc+=" sel";
+        return `<button class="${oc}" data-qi="${i}" data-oi="${oi}" ${st.sub?"disabled":""}><span class="ok-k">${letters[oi]}</span><span>${o}</span></button>`;
+      }).join("")}</div>`;
+    } else {
+      b+=`<input type="text" class="wr-in" data-wi="${i}" value="${String(val||"").replace(/"/g,"&quot;")}" placeholder="Gõ câu trả lời tiếng Anh vào đây..." ${st.sub?"disabled":""}>`;
+      if(st.sub) b+=`<div class="mt" style="font-size:.88em"><b>Đáp án chuẩn:</b> <span style="color:var(--ok);font-weight:800">${q.sample}</span></div>`;
+    }
+    if(st.sub) b+=`<div class="exp-box"><b>Giải thích:</b> ${q.exp}</div>`;
+    return b+"</div>";
+  };
+
+  html+=`<div class="sec-title"><span>PART I. PHONETICS (1,0 điểm — Câu 1 → 4)</span></div>`;
+  for(let i=0;i<4;i++) html+=renderQ(ex.qs[i],i);
+  html+=`<div class="sec-title"><span>PART II. VOCABULARY &amp; GRAMMAR (3,0 điểm — Câu 5 → 16)</span></div>`;
+  for(let i=4;i<16;i++) html+=renderQ(ex.qs[i],i);
+  html+=`<div class="sec-title"><span>PART III. READING COMPREHENSION (3,0 điểm — Câu 17 → 28)</span></div>`;
+  html+=`<div class="passage"><b>A. Cloze Test — ${ex.cloze.title}</b><div class="svg-wrap">${svgReading(ex.cloze.svgType)}</div><div>${ex.cloze.text}</div></div>`;
+  for(let i=16;i<22;i++) html+=renderQ(ex.qs[i],i);
+  html+=`<div class="passage"><b>B. Reading Passage — ${ex.read.title}</b><div class="mt">${ex.read.text}</div></div>`;
+  for(let i=22;i<28;i++) html+=renderQ(ex.qs[i],i);
+  html+=`<div class="sec-title"><span>PART IV. WRITING (3,0 điểm — Câu 29 → 40)</span><span class="muted">Tự động chuẩn hóa dấu câu &amp; khoảng trắng</span></div>`;
+  for(let i=28;i<40;i++) html+=renderQ(ex.qs[i],i);
+
+  if(!st.sub){
+    const doneC=Object.keys(st.ans).filter(k=>st.ans[k]!==undefined&&st.ans[k]!=="").length;
+    html+=`<div class="row sp mt no-p"><span class="muted">Đã trả lời ${doneC}/40 câu.</span><button class="btn bp" id="btn-submit" style="padding:10px 22px;font-size:.96em">✅ Nộp bài &amp; Chấm điểm</button></div>`;
+  }
+
+  $("ex-paper").innerHTML=html;
+  $("btn-t-toggle").onclick=()=>{if(tRun){stopTimer();renderExamPaper();}else{tRun=true;tInt=setInterval(tickTimer,1000);renderExamPaper();}};
+  $("btn-ex-reset").onclick=()=>{stopTimer();S.exams[S.curEx]={ans:{},sub:false,sec:3600};saveS();renderExamAll();toast(`Đã làm mới ${ex.code}!`);};
+  $("ex-paper").querySelectorAll("[data-qi]").forEach(b=>b.onclick=()=>{if(st.sub) return;st.ans[+b.dataset.qi]=+b.dataset.oi;saveS();renderExamAll();});
+  $("ex-paper").querySelectorAll("[data-wi]").forEach(inp=>inp.oninput=()=>{st.ans[+inp.dataset.wi]=inp.value;saveS();});
+  const sb=$("btn-submit");if(sb) sb.onclick=()=>{stopTimer();st.sub=true;saveS();renderExamAll();toast(`🎉 Đã nộp ${ex.code}!`);window.scrollTo({top:0,behavior:"smooth"});};
+  const cb=$("btn-copy-code");if(cb) cb.onclick=()=>copyText($("rep-code").textContent);
+  const db=$("btn-drill");if(db) db.onclick=()=>openDrill(ex.id,sc.wrong);
+}
+function renderExamAll(){updateTopProgress();renderExamGrid();renderExamPaper();}
+
+/* ---------- MISTAKE DRILL MODAL ---------- */
+let drillState={examId:1,list:[],pos:0,salt:0,curQ:null};
+function openDrill(examId,wrongIdx){drillState={examId,list:wrongIdx,pos:0,salt:0,curQ:getEx(examId).qs[wrongIdx[0]]};$("m-drill").classList.add("open");renderDrill();}
+function renderDrill(){
+  const {examId,list,pos,curQ}=drillState,qIdx=list[pos],letters=["A","B","C","D"];
+  let body=curQ.type==="mc"
+    ?`<div class="opts">${curQ.opts.map((o,i)=>`<button class="opt" data-di="${i}"><span class="ok-k">${letters[i]}</span><span>${o}</span></button>`).join("")}</div>`
+    :`<div class="row mt"><input type="text" class="wr-in" id="dr-txt" style="flex:1;margin:0" placeholder="Gõ đáp án tiếng Anh..."><button class="btn bp bsm" id="dr-chk">Kiểm tra</button></div>`;
+  $("m-drill-body").innerHTML=`
+    <div class="row sp" style="margin-bottom:10px"><span class="badge">Câu sai ${pos+1}/${list.length} (Gốc: Câu ${qIdx+1})</span><button class="btn ba bsm" id="dr-var">✨ Sinh biến thể mới</button></div>
+    <div class="q-item"><div class="q-txt" style="margin-bottom:8px">${curQ.q}</div>${body}<div id="dr-fb" class="exp-box" style="display:none"></div></div>
+    <div class="row sp mt"><button class="btn bsm" id="dr-prev" ${pos===0?"disabled":""}>← Câu trước</button><button class="btn bp bsm" id="dr-next" ${pos>=list.length-1?"disabled":""}>Câu tiếp →</button></div>`;
+  $("m-drill-body").querySelectorAll("[data-di]").forEach(b=>b.onclick=()=>{
+    const oi=+b.dataset.di;
+    $("m-drill-body").querySelectorAll("[data-di]").forEach((x,i)=>{x.disabled=true;if(i===curQ.ans) x.classList.add("right");else if(i===oi) x.classList.add("wrong");});
+    const fb=$("dr-fb");fb.style.display="block";fb.innerHTML=(oi===curQ.ans?"<b>✅ Chính xác!</b> ":"<b>❌ Chưa đúng!</b> ")+curQ.exp;
+  });
+  const chk=$("dr-chk");
+  if(chk) chk.onclick=()=>{
+    const ok=checkWriting($("dr-txt").value,curQ.accepted);
+    const fb=$("dr-fb");fb.style.display="block";
+    fb.innerHTML=(ok?"<b>✅ Chính xác!</b> ":`<b>❌ Chưa đúng!</b> Đáp án chuẩn: <b>${curQ.sample}</b>. `)+curQ.exp;
+  };
+  $("dr-var").onclick=()=>{drillState.salt++;drillState.curQ=genVariant(examId,qIdx,drillState.salt);renderDrill();toast("✨ Đã sinh biến thể câu hỏi mới!");};
+  $("dr-prev").onclick=()=>{if(pos>0){drillState.pos--;drillState.salt=0;drillState.curQ=getEx(examId).qs[list[drillState.pos]];renderDrill();}};
+  $("dr-next").onclick=()=>{if(pos<list.length-1){drillState.pos++;drillState.salt=0;drillState.curQ=getEx(examId).qs[list[drillState.pos]];renderDrill();}};
+}
+
+/* ---------- UNITS MODULE ---------- */
+function hl(txt,kw){if(!kw) return txt;return txt.replace(new RegExp(`(${kw.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")})`,"gi"),'<mark class="hl">$1</mark>');}
+function renderUnitTree(){
+  const kw=S.uSearch.trim().toLowerCase();let html="";
+  const terms=CFG.hk1Only?[1]:[1,2];
+  terms.forEach(term=>{
+    const list=DATA.units.filter(u=>u.term===term);
+    const open=S.termOpen[term]!==false;
+    if(!CFG.hk1Only) html+=`<div class="term-hd" data-term="${term}"><span>${term===1?"📘 HỌC KÌ I (Unit 1 – 6)":"📗 HỌC KÌ II (Unit 7 – 12)"}</span><span>${open?"▾":"▸"}</span></div>`;
+    if(open){
+      list.forEach(u=>{
+        const blob=(u.code+" "+u.name+" "+u.gram+" "+u.ipa+" "+u.vocab.map(v=>v.join(" ")).join(" ")).toLowerCase();
+        if(kw&&!blob.includes(kw)) return;
+        html+=`<button class="ch-btn ${u.id===S.curU?"on":""}" data-u="${u.id}"><span class="ch-num">${u.code}</span><span>${hl(u.name,S.uSearch.trim())}</span></button>`;
+      });
+    }
+  });
+  $("ch-tree").innerHTML=html||`<div class="muted">Không tìm thấy Unit khớp từ khóa.</div>`;
+  $("ch-tree").querySelectorAll("[data-term]").forEach(h=>h.onclick=()=>{const t=+h.dataset.term;S.termOpen[t]=!S.termOpen[t];saveS();renderUnitTree();});
+  $("ch-tree").querySelectorAll("[data-u]").forEach(b=>b.onclick=()=>{S.curU=+b.dataset.u;fcState.idx=0;fcState.flip=false;saveS();renderUnitTree();renderUnitMain();});
+}
+
+let fcState={idx:0,flip:false,ok:0,streak:0};
+function renderUnitMain(){
+  const u=DATA.units.find(x=>x.id===S.curU)||DATA.units[0],kw=S.uSearch.trim();
+  let html=`
+    <div class="row sp"><div><span class="badge ${u.term===2?"badge-tl":""}">${u.code} · ${u.ipa}</span><h3 style="margin:5px 0 0">${hl(u.name,kw)}</h3><div class="muted">${hl(u.gram,kw)}</div></div></div>
+    <div class="st-tabs">
+      <button class="st-b ${S.uSub==="learn"?"on":""}" data-sub="learn">📖 Từ vựng, Ngữ pháp &amp; Lab SVG</button>
+      <button class="st-b ${S.uSub==="prac"?"on":""}" data-sub="prac">✏️ Luyện tập 3 cấp độ</button>
+      <button class="st-b ${S.uSub==="fc"?"on":""}" data-sub="fc">🃏 Lật thẻ 3D (${u.fc.length} thẻ)</button>
+    </div>`;
+
+  if(S.uSub==="learn"){
+    html+=`
+      <div class="dial"><div class="dial-line bi"><b>🧒 Bi Tò Mò:</b> "${hl(u.bi,kw)}"</div><div class="dial-line"><b>👨‍🏫 Thầy Túc Thông Thái:</b> "${hl(u.thay,kw)}"</div></div>
+      <h4 style="margin:0 0 8px;color:var(--p)">📌 Từ vựng cốt lõi (Bấm 🔊 để nghe hoặc xem IPA)</h4>
+      <table class="v-tbl"><tr><th>Từ vựng</th><th>Phiên âm IPA</th><th>Nghĩa tiếng Việt</th><th>Nghe</th></tr>
+        ${u.vocab.map((v,i)=>`<tr><td><b>${hl(v[0],kw)}</b></td><td class="ipa">${v[1]}</td><td>${hl(v[2],kw)}</td><td><button class="btn bsm" data-sp="${i}">🔊</button></td></tr>`).join("")}
+      </table>
+      <div class="k-grid">${u.rules.map(k=>`<div class="k-card"><h4>${hl(k.t,kw)}</h4><ul>${k.items.map(it=>`<li>${hl(it,kw)}</li>`).join("")}</ul></div>`).join("")}</div>
+      <div class="trap-box"><h4>⚠️ Cảnh báo bẫy sai lầm</h4><div>${hl(u.trap,kw)}</div></div>
+      <div class="lab-box"><h4>${u.labTitle}</h4><div id="u-lab-host"></div></div>`;
+  } else if(S.uSub==="prac"){
+    const list=S.uLvl==="all"?u.exs:u.exs.filter(x=>x.lvl===S.uLvl),letters=["A","B","C","D"];
+    html+=`<div class="flt" style="margin-bottom:12px">${["all","NB","TH","VD"].map(lv=>`<button class="fb ${S.uLvl===lv?"on":""}" data-lv="${lv}">${lv==="all"?"Tất cả":lv==="NB"?"Nhận biết":lv==="TH"?"Thông hiểu":"Vận dụng"}</button>`).join("")}</div>
+      ${list.map((ex,idx)=>`<div class="q-item" id="pex-${idx}"><div class="q-top"><div class="q-txt"><b>Bài ${idx+1}:</b> ${ex.q}</div><span class="badge ${ex.lvl==="NB"?"badge-nb":ex.lvl==="TH"?"badge-th":"badge-vd"}">${ex.lvl}</span></div><div class="row" style="margin-bottom:8px"><button class="btn bsm" data-hint="${idx}">💡 Gợi ý</button><span class="muted" id="ph-${idx}" style="display:none">${ex.hint}</span></div><div class="opts">${ex.opts.map((o,oi)=>`<button class="opt" data-pi="${idx}" data-oi="${oi}"><span class="ok-k">${letters[oi]}</span><span>${o}</span></button>`).join("")}</div><div class="exp-box" id="pfb-${idx}" style="display:none"></div></div>`).join("")}`;
+  } else {
+    const f=u.fc[fcState.idx%u.fc.length];
+    html+=`<div class="row sp"><span class="badge">Thẻ ${(fcState.idx%u.fc.length)+1}/${u.fc.length}</span><span class="badge badge-th">🔥 Chuỗi đúng: ${fcState.streak} | Tổng: ${fcState.ok}</span></div>
+      <div class="fc-stage"><div class="fc-card ${fcState.flip?"flip":""}" id="fc-card"><div class="fc-face"><span class="badge" style="margin-bottom:10px">TỪ VỰNG / MỆNH ĐỀ</span><div class="fc-q">${f.q}</div><div class="muted mt">(Bấm vào thẻ hoặc chọn nút bên dưới)</div></div><div class="fc-face fc-back"><span class="badge ${f.ok?"badge-nb":"badge-vd"}" style="margin-bottom:10px">${f.ok?"✅ CHUẨN XÁC / GHI NHỚ":"⚠️ BẪY NGỮ PHÁP"}</span><div class="fc-q" style="font-size:.96em">${f.a}</div></div></div></div>
+      <div class="row" style="justify-content:center;margin-top:12px"><button class="btn bp" id="fc-true">✅ Đã nhớ / Đúng</button><button class="btn bdg" id="fc-false">⚠️ Bẫy (Sai)</button><button class="btn" id="fc-next">Thẻ tiếp →</button></div>`;
+  }
+
+  $("ch-main").innerHTML=html;
+  $("ch-main").querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{S.uSub=b.dataset.sub;fcState.flip=false;saveS();renderUnitMain();});
+  if(S.uSub==="learn"){
+    $("ch-main").querySelectorAll("[data-sp]").forEach(b=>b.onclick=()=>{const v=u.vocab[+b.dataset.sp];speakWord(v[0],v[1]);});
+    renderUnitLab(u.id,$("u-lab-host"));
+  }
+  if(S.uSub==="prac"){
+    const list=S.uLvl==="all"?u.exs:u.exs.filter(x=>x.lvl===S.uLvl);
+    $("ch-main").querySelectorAll("[data-lv]").forEach(b=>b.onclick=()=>{S.uLvl=b.dataset.lv;renderUnitMain();});
+    $("ch-main").querySelectorAll("[data-hint]").forEach(b=>b.onclick=()=>{const h=$("ph-"+b.dataset.hint);h.style.display=h.style.display==="none"?"inline":"none";});
+    $("ch-main").querySelectorAll("[data-pi]").forEach(b=>b.onclick=()=>{
+      const pi=+b.dataset.pi,oi=+b.dataset.oi,ex=list[pi],box=$("pex-"+pi);
+      box.querySelectorAll("[data-pi]").forEach((x,i)=>{x.disabled=true;if(i===ex.ans) x.classList.add("right");else if(i===oi) x.classList.add("wrong");});
+      const fb=$("pfb-"+pi);fb.style.display="block";fb.innerHTML=(oi===ex.ans?"<b>✅ Chuẩn xác!</b> ":"<b>❌ Chưa đúng!</b> ")+ex.exp;
+    });
+  }
+  if(S.uSub==="fc"){
+    const f=u.fc[fcState.idx%u.fc.length];
+    $("fc-card").onclick=()=>{fcState.flip=!fcState.flip;renderUnitMain();};
+    const pickAns=val=>{if(val===f.ok){fcState.ok++;fcState.streak++;toast("✅ Chính xác! Combo +1");}else{fcState.streak=0;toast("⚠️ Xem kỹ giải thích mặt sau nhé!");}fcState.flip=true;renderUnitMain();};
+    $("fc-true").onclick=()=>pickAns(true);$("fc-false").onclick=()=>pickAns(false);
+    $("fc-next").onclick=()=>{fcState.idx=(fcState.idx+1)%u.fc.length;fcState.flip=false;renderUnitMain();};
+  }
+}
+
+/* ---------- ZERO-G ENGINE ---------- */
+let zg={raf:null,paused:false,score:0,combo:1,items:[],selId:null,drag:null};
+function renderZgDecks(){
+  $("zg-decks").innerHTML=DATA.zg.map(d=>`<button class="tc-b ${d.id===S.zgDeck?"on":""}" data-dk="${d.id}">${d.name}</button>`).join("");
+  $("zg-decks").querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{S.zgDeck=+b.dataset.dk;saveS();initZeroG();});
+}
+function updateZgHud(){$("zg-score").textContent=`Điểm: ${zg.score}`;$("zg-combo").textContent=`Combo: x${zg.combo}`;$("zg-left").textContent=`Còn lại: ${zg.items.length} thẻ`;}
+function stopZeroG(){if(zg.raf){cancelAnimationFrame(zg.raf);zg.raf=null;}}
+function initZeroG(){
+  stopZeroG();renderZgDecks();
+  const arena=$("zg-arena");arena.querySelectorAll(".zg-card").forEach(e=>e.remove());
+  zg.paused=false;zg.score=0;zg.combo=1;zg.items=[];zg.selId=null;zg.drag=null;
+  $("zg-pause").textContent="⏸ Tạm dừng";
+  const W=arena.clientWidth||760,H=arena.clientHeight||450,deck=DATA.zg[S.zgDeck]||DATA.zg[0];
+  deck.cards.forEach((c,i)=>{
+    const el=document.createElement("div");el.className="zg-card";el.textContent=c.q;
+    const item={id:i,card:c,el,x:Math.min(Math.max(12,20+(i%3)*Math.max(170,(W-240)/2.5)+Math.random()*20),Math.max(20,W-225)),y:Math.min(Math.max(12,18+Math.floor(i/3)*78+Math.random()*14),Math.max(20,H-170)),vx:(Math.random()>0.5?1:-1)*(0.45+Math.random()*0.6),vy:(Math.random()>0.5?1:-1)*(0.35+Math.random()*0.5)};
+    el.style.left=item.x+"px";el.style.top=item.y+"px";
+    el.onpointerdown=e=>{e.preventDefault();zg.selId=item.id;zg.items.forEach(it=>it.el.classList.toggle("sel",it.id===item.id));el.classList.add("drag");el.setPointerCapture(e.pointerId);const r=arena.getBoundingClientRect();zg.drag={item,ox:e.clientX-r.left-item.x,oy:e.clientY-r.top-item.y};};
+    el.onpointermove=e=>{if(!zg.drag||zg.drag.item!==item) return;const r=arena.getBoundingClientRect();item.x=Math.max(6,Math.min(r.width-el.offsetWidth-6,e.clientX-r.left-zg.drag.ox));item.y=Math.max(6,Math.min(r.height-el.offsetHeight-6,e.clientY-r.top-zg.drag.oy));el.style.left=item.x+"px";el.style.top=item.y+"px";const inZ=item.y+el.offsetHeight>r.height-78,isL=(item.x+el.offsetWidth/2)<r.width/2;$("gate-ok").classList.toggle("hot",inZ&&isL);$("gate-bad").classList.toggle("hot",inZ&&!isL);};
+    const endD=()=>{if(!zg.drag||zg.drag.item!==item) return;el.classList.remove("drag");const r=arena.getBoundingClientRect();const inZ=item.y+el.offsetHeight>r.height-78,isL=(item.x+el.offsetWidth/2)<r.width/2;$("gate-ok").classList.remove("hot");$("gate-bad").classList.remove("hot");zg.drag=null;if(inZ) judgeZeroG(item,isL);};
+    el.onpointerup=endD;el.onpointercancel=endD;arena.appendChild(el);zg.items.push(item);
+  });
+  if(zg.items.length){zg.selId=zg.items[0].id;zg.items[0].el.classList.add("sel");}
+  updateZgHud();$("zg-fb").className="zg-fb";$("zg-fb").textContent=`🚀 Đã nạp ${deck.name} (10 thẻ). Kéo thả hoặc bấm nút phân loại!`;
+  if(S.view==="zerog") loopZeroG();
+}
+function judgeZeroG(item,choseTrue){
+  const fb=$("zg-fb");
+  if(item.card.ok===choseTrue){
+    const gain=100*zg.combo;zg.score+=gain;zg.combo=Math.min(5,zg.combo+1);
+    item.el.remove();zg.items=zg.items.filter(x=>x.id!==item.id);zg.selId=zg.items.length?zg.items[0].id:null;
+    if(zg.selId!==null) zg.items[0].el.classList.add("sel");
+    fb.className="zg-fb ok";fb.textContent=`✅ +${gain}đ (Combo x${zg.combo})! ${item.card.exp}`;
+  } else {
+    zg.score=Math.max(0,zg.score-30);zg.combo=1;item.y=Math.max(20,item.y-120);item.vy=-1.5;item.vx=(Math.random()>0.5?1:-1)*1.2;
+    fb.className="zg-fb bad";fb.textContent=`⚠️ Sai cổng (-30đ, reset Combo)! ${item.card.exp}`;
+  }
+  updateZgHud();
+}
+function loopZeroG(){
+  if(S.view!=="zerog"){stopZeroG();return;}
+  if(!zg.paused){
+    const arena=$("zg-arena"),W=arena.clientWidth||760,H=arena.clientHeight||450,maxY=H-86;
+    for(const it of zg.items){
+      if(zg.drag&&zg.drag.item===it) continue;
+      const cw=it.el.offsetWidth||200,ch=it.el.offsetHeight||68;
+      it.x+=it.vx;it.y+=it.vy;
+      if(it.x<8){it.x=8;it.vx=Math.abs(it.vx);}if(it.x+cw>W-8){it.x=W-cw-8;it.vx=-Math.abs(it.vx);}
+      if(it.y<8){it.y=8;it.vy=Math.abs(it.vy);}if(it.y+ch>maxY){it.y=maxY-ch;it.vy=-Math.abs(it.vy);}
+      it.el.style.left=it.x+"px";it.el.style.top=it.y+"px";
+    }
+  }
+  zg.raf=requestAnimationFrame(loopZeroG);
+}
+
+function setView(v){S.view=v;saveS();document.querySelectorAll(".view").forEach(el=>el.classList.toggle("on",el.id==="v-"+v));document.querySelectorAll(".nb").forEach(b=>b.classList.toggle("on",b.dataset.v===v));if(v==="zerog"){if(!zg.items.length) initZeroG();else if(!zg.raf) loopZeroG();}else stopZeroG();}
+function applyTheme(){document.documentElement.classList.toggle("dark",!!S.dark);document.documentElement.classList.toggle("tv",!!S.tv);$("btn-dark").textContent=S.dark?"☀️":"🌙";$("btn-tv").classList.toggle("on",!!S.tv);}
+function init(){
+  loadS();applyTheme();
+  document.querySelectorAll(".nb").forEach(b=>b.onclick=()=>setView(b.dataset.v));
+  $("btn-dark").onclick=()=>{S.dark=!S.dark;saveS();applyTheme();};
+  $("btn-tv").onclick=()=>{S.tv=!S.tv;saveS();applyTheme();toast(S.tv?"📺 Đã bật chế độ Smart Tivi (20px)":"Đã trở về cỡ chữ 16px");};
+  $("btn-print").onclick=()=>window.print();
+  $("ex-filters").querySelectorAll(".fb").forEach(b=>b.onclick=()=>{S.exFilter=b.dataset.f;$("ex-filters").querySelectorAll(".fb").forEach(x=>x.classList.toggle("on",x===b));saveS();renderExamGrid();});
+  $("ch-search").value=S.uSearch||"";$("ch-search").oninput=e=>{S.uSearch=e.target.value;renderUnitTree();renderUnitMain();};
+  $("zg-pause").onclick=()=>{zg.paused=!zg.paused;$("zg-pause").textContent=zg.paused?"▶ Tiếp tục":"⏸ Tạm dừng";};
+  $("zg-reset").onclick=()=>initZeroG();
+  $("zg-send-ok").onclick=()=>{const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];if(it) judgeZeroG(it,true);};
+  $("zg-send-bad").onclick=()=>{const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];if(it) judgeZeroG(it,false);};
+  document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).classList.remove("open"));
+  $("btn-open-decode").onclick=()=>{$("m-decode").classList.add("open");$("dec-in").focus();};
+  $("dec-go").onclick=()=>{
+    const res=parseReportCode($("dec-in").value),out=$("dec-out");
+    if(!res){out.innerHTML=`<div class="trap-box">❌ Mã không hợp lệ! Ví dụ: <code>${CFG.codePrefix}-DE01-8.50D-SAI:C3,C14</code></div>`;return;}
+    out.innerHTML=`<div class="res-box"><b>✅ Đã giải mã: ${res.code}</b><br>• Điểm số: <b>${res.pts.toFixed(2)} / 10,00đ</b><br>• Câu sai: <b>${res.wrong.length?res.wrong.join(", "):"Không có (40/40!)"}</b><div class="mt"><button class="btn bp bsm" id="dec-jump">🚀 Mở ngay ${res.code}</button></div></div>`;
+    $("dec-jump").onclick=()=>{$("m-decode").classList.remove("open");stopTimer();S.curEx=res.id;saveS();setView("exam");renderExamAll();};
+  };
+  renderExamAll();renderUnitTree();renderUnitMain();setView(S.view||"exam");
+}
+window[CFG.hookName]={genExam,genVariant,DATA,normAns,checkWriting,buildReportCode,parseReportCode};
+init();
+})();
+</script>
+</body>
+</html>

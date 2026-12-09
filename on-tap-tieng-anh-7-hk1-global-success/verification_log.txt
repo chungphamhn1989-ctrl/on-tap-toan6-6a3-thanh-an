@@ -1,0 +1,13 @@
+======================================================================
+BAO CAO CONG KIEM CHUNG — Ôn Tập Cuối HK1 Tiếng Anh 7 · Global Success
+Thoi gian: 2026-12-09 08:02:16
+Co che dung khan cap (Ctrl + Shift + Q): ACTIVE (signal handler + hotkey spec Ctrl + Shift + Q)
+======================================================================
+[PASS] Buoc 1 (Cau truc & Offline 100%): 126.9 KB, 0 CDN ngoai, UTF-8 + localStorage chuan.
+[PASS] Buoc 2 (Chuan kien thuc & 0% sai so): 30 de x 40 cau + 6 Units + 50 the Zero-G + Ma Zalo (TA7HK1-DE01-0.25D-SAI:C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13) -> 0 loi.
+[PASS] Buoc 3 (Hien thi Tieng Viet & IPA): UTF-8 + du ky hieu IPA (/ə/, /ɜː/, /ɪd/, /ʃ/, /ʒ/, /ɒ/, /ɔː/, /tʃ/, /dʒ/), Tivi 20px, SVG Dark/Light.
+[PASS] Buoc 4 (Tuong tac cot loi): Dong ho 60 phut, Nop bai, Luyen cau sai, Giai ma Zalo, Lab SVG, Lat the 3D & Zero-G.
+[PASS] Buoc 5 (Goi 1 cham & Phim dung): Mo_Web_TiengAnh7_HK1_1Cham.bat hop le, co che Ctrl + Shift + Q da kich hoat.
+======================================================================
+KET LUAN CHUNG: ALL 5 CHECKS PASSED (DAT 100%)
+======================================================================
