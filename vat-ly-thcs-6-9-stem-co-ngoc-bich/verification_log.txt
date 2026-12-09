@@ -1,0 +1,13 @@
+======================================================================
+BAO CAO CONG KIEM CHUNG — VAT LY THCS (6-9) & STEM (CO NGOC BICH)
+Thoi gian: 2026-12-09 08:16:44
+Co che dung khan cap (Ctrl + Shift + Q): ACTIVE (signal handler + hotkey spec Ctrl + Shift + Q)
+======================================================================
+[PASS] Buoc 1 (Offline 100% & Gon nhe): 96.0 KB (< 350 KB), 0 CDN ngoai, UTF-8 + localStorage chuan.
+[PASS] Buoc 2 (0% sai so): 12 Lab SVG + 24 de thuc tien + 8 du an STEM + 40 the Zero-G + Ma Zalo (VL8-DE01-5.50D-SAI:C2,C3,C4,C5,C6,C7,C8,C9,C10) -> 0 loi.
+[PASS] Buoc 3 (Tieng Viet & Ky hieu Vat ly): Du ten co Le Thi Ngoc Bich, THCS Phan Boi Chau, Ω, µA, m³, kg/m³, Δl, kWh, °, Tivi 20px, SVG Dark/Light.
+[PASS] Buoc 4 (Tuong tac 4 phan he): Mac dinh Lop 8 & 9, 12 thanh truot SVG, Nop bai, Luyen cau sai, Ma Zalo, Zero-G & In phieu STEM.
+[PASS] Buoc 5 (Goi 1 cham & Phim dung): Mo_Web_VatLy_CoNgocBich_1Cham.bat hop le, co che Ctrl + Shift + Q da kich hoat.
+======================================================================
+KET LUAN CHUNG: ALL 5 CHECKS PASSED (DAT 100%)
+======================================================================

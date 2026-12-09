@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2">
+<meta name="description" content="Quà tặng chuyên môn kính tặng Cô giáo Lê Thị Ngọc Bích – Trường THCS Phan Bội Châu: Cổng Học Liệu Vật Lý THCS (6-7-8-9 · KNTT) chạy Offline 100%, 12 Thí nghiệm SVG, 24 đề thực tiễn, 40 thẻ Zero-G và 8 Dự án STEM.">
+<title>Kính Tặng Cô Giáo Lê Thị Ngọc Bích · Vật Lý THCS (6–9) &amp; STEM</title>
+<style>
+:root{
+  --bg:#f6f5f0;--sf:#ffffff;--s2:#eef3f8;--s3:#e2ebf4;--in:#14213d;--mu:#4a5a75;
+  --bd:#d5dfe9;--bd2:#b7c7d9;--p:#0f766e;--pd:#0b5d57;--pl:#e6f6f4;--pb:#99ded6;
+  --ac:#d97706;--ad:#b45309;--al:#fef3c7;--dg:#c81e1e;--dl:#fde8e8;
+  --ok:#15803d;--ol:#dcfce7;--nv:#102542;--nv2:#1b3a63;--bl:#1d4ed8;--bll:#dbeafe;
+  --sh:0 2px 10px rgba(20,33,61,.07),0 1px 2px rgba(20,33,61,.04);
+  --sh2:0 12px 32px rgba(15,23,42,.22);--fs:16px;
+}
+html.dark{
+  --bg:#0d1523;--sf:#162033;--s2:#1f2c44;--s3:#283956;--in:#eef3f9;--mu:#a3b5ce;
+  --bd:#2d3f5e;--bd2:#41587d;--p:#2dd4bf;--pd:#14b8a6;--pl:#11363d;--pb:#1e5d66;
+  --ac:#f59e0b;--ad:#fbbf24;--al:#3b2d12;--dg:#f87171;--dl:#3c1d24;
+  --ok:#4ade80;--ol:#133625;--nv:#09101d;--nv2:#132038;--bl:#60a5fa;--bll:#172b4d;
+  --sh:0 3px 16px rgba(0,0,0,.38);--sh2:0 16px 40px rgba(0,0,0,.55);
+}
+html.tv{--fs:20px}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--in);font:400 var(--fs)/1.58 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;transition:background-color .2s,color .2s}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+
+/* GIFT HEADER */
+.gift-hd{background:radial-gradient(circle at 86% 18%,rgba(245,158,11,.22),transparent 42%),linear-gradient(135deg,var(--nv) 0%,var(--nv2) 55%,#0f5c5b 100%);color:#fff;padding:18px 0 14px;border-bottom:3px solid var(--ac)}
+.eyebrow{display:inline-block;padding:3px 11px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);font-size:.75em;font-weight:800;letter-spacing:.04em;color:#fef3c7;margin-bottom:6px}
+.gift-hd h1{margin:0 0 4px;font-size:clamp(1.22em,2.2vw,1.62em);font-weight:900;line-height:1.25;text-wrap:balance}
+.gift-hd p{margin:0;color:#dbeafe;font-size:.88em;max-width:860px}
+
+/* STICKY NAV BAR */
+.sticky-bar{position:sticky;top:0;z-index:40;background:var(--sf);border-bottom:2px solid var(--bd);box-shadow:var(--sh)}
+.bar-in{max-width:1280px;margin:0 auto;padding:8px 14px;display:flex;flex-direction:column;gap:8px}
+.bar-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.g-pills,.nav-pills,.tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.gp{border:1.5px solid var(--bd2);background:var(--s2);color:var(--in);padding:5px 11px;border-radius:99px;font-size:.8em;font-weight:800;transition:all .14s}
+.gp:hover{border-color:var(--p)}
+.gp.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.nb{border:1.5px solid var(--bd);background:var(--sf);color:var(--in);padding:6px 12px;border-radius:9px;font-weight:800;font-size:.84em;white-space:nowrap;transition:all .14s}
+.nb:hover{border-color:var(--p);background:var(--pl)}
+.nb.on{background:var(--p);border-color:var(--p);color:#fff}
+html.dark .nb.on,html.dark .bp,html.dark .ex.cur,html.dark .tc-b.on,html.dark .opt.sel .ok-k{color:#07141d}
+.ib{border:1.5px solid var(--bd2);background:var(--s2);color:var(--in);padding:5px 10px;border-radius:8px;font-size:.82em;font-weight:800}
+.ib.on{background:var(--ac);border-color:var(--ac);color:#111}
+
+.view{display:none;padding:18px 0 40px}.view.on{display:block}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:18px;box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:7px 13px;border-radius:9px;border:1px solid var(--bd2);background:var(--sf);color:var(--in);font-weight:700;font-size:.86em;transition:all .14s}
+.btn:hover{background:var(--s2);border-color:var(--p)}
+.bp{background:var(--p);border-color:var(--p);color:#fff}.bp:hover{background:var(--pd);border-color:var(--pd);color:#fff}
+.ba{background:var(--ac);border-color:var(--ac);color:#fff}.ba:hover{background:var(--ad);border-color:var(--ad);color:#fff}
+.bdg{background:var(--dg);border-color:var(--dg);color:#fff}
+.bsm{padding:5px 10px;font-size:.8em;border-radius:8px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sp{justify-content:space-between}.mt{margin-top:12px}.muted{color:var(--mu);font-size:.88em}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:99px;font-size:.75em;font-weight:800;background:var(--pl);color:var(--p);border:1px solid var(--pb)}
+.b-g8{background:var(--pl);color:var(--p);border-color:var(--pb)}
+.b-g9{background:var(--bll);color:var(--bl);border-color:var(--bl)}
+.b-g6{background:var(--ol);color:var(--ok);border-color:var(--ok)}
+.b-g7{background:var(--al);color:var(--ad);border-color:var(--ac)}
+
+/* LABS GRID */
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:16px}
+@media(max-width:600px){.lab-grid{grid-template-columns:1fr}}
+.lab-card{background:var(--sf);border:1.5px solid var(--bd);border-radius:15px;padding:16px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}
+.lab-q{padding:9px 12px;border-radius:10px;background:var(--al);border-left:4px solid var(--ac);font-weight:800;font-size:.9em}
+.lab-ctrl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.84em;font-weight:700}
+.lab-ctrl label{display:flex;align-items:center;gap:6px;background:var(--s2);padding:5px 9px;border-radius:8px;border:1px solid var(--bd)}
+.lab-ctrl input[type=range]{width:105px;accent-color:var(--p)}
+.svg-wrap{padding:10px;border-radius:11px;background:var(--s2);border:1px solid var(--bd);display:flex;justify-content:center;align-items:center;overflow-x:auto}
+.svg-wrap svg{max-width:100%;height:auto;display:block}
+.data-tbl{width:100%;border-collapse:collapse;font-size:.84em}
+.data-tbl th,.data-tbl td{padding:6px 8px;border:1px solid var(--bd);text-align:center}
+.data-tbl th{background:var(--s2);color:var(--p);font-weight:800}
+.decode-box{padding:9px 12px;border-radius:10px;background:var(--pl);border-left:4px solid var(--p);font-size:.86em}
+
+/* EXAMS */
+.ex-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:7px;margin-bottom:14px}
+.ex{border:1.5px solid var(--bd);background:var(--sf);border-radius:10px;padding:7px 6px;text-align:center;transition:all .14s;border-top:3px solid var(--p)}
+.ex.g9{border-top-color:var(--bl)}.ex.g6{border-top-color:var(--ok)}.ex.g7{border-top-color:var(--ac)}
+.ex b{display:block;font-size:.85em}.ex small{display:block;font-size:.71em;color:var(--mu);margin-top:2px}
+.ex.cur{background:var(--p);border-color:var(--p);color:#fff}.ex.cur small{color:inherit;opacity:.9}
+.ex.done{background:var(--ol);border-color:var(--ok)}.ex.done.cur{background:var(--p);border-color:var(--p);color:#fff}
+.sec-title{margin:16px 0 10px;padding:8px 12px;border-radius:10px;background:var(--s2);border-left:4px solid var(--p);font-weight:800;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.q-item{border:1px solid var(--bd);border-radius:12px;padding:12px 15px;margin-bottom:10px;background:var(--sf)}
+.q-item.ok{border-color:var(--ok);background:var(--ol)}.q-item.bad{border-color:var(--dg);background:var(--dl)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+@media(max-width:680px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:9px;text-align:left;padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd);background:var(--sf)}
+.opt:hover{border-color:var(--p);background:var(--pl)}
+.ok-k{width:26px;height:26px;border-radius:7px;background:var(--s2);display:grid;place-items:center;font-weight:800;font-size:.84em;flex-shrink:0}
+.opt.sel{border-color:var(--p);background:var(--pl)}.opt.sel .ok-k{background:var(--p);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--ol)}.opt.right .ok-k{background:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--dg);background:var(--dl)}.opt.wrong .ok-k{background:var(--dg);color:#fff}
+.exp-box{margin-top:8px;padding:8px 12px;border-radius:9px;background:var(--s2);border-left:3px solid var(--p);font-size:.87em}
+.tl-sol{margin-top:10px;padding:12px 14px;border-radius:10px;background:var(--s2);border-left:4px solid var(--ac);font-size:.9em;display:none}
+.tl-sol.open{display:block}
+.tl-grade{margin-top:10px;padding:8px 12px;border-radius:9px;background:var(--pl);display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.86em;font-weight:700}
+.tl-grade input[type=range]{flex:1;min-width:140px;accent-color:var(--p)}
+.res-box{margin-top:12px;padding:15px;border-radius:14px;background:linear-gradient(135deg,var(--pl) 0%,var(--s2) 100%);border:2px solid var(--p)}
+.code-pill{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--sf);border:1.5px solid var(--bd2);border-radius:9px;padding:7px 12px;font-weight:800;font-size:.9em;word-break:break-all;margin:6px 0;display:inline-block}
+
+/* ZERO-G */
+.zg-decks{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tc-b{padding:6px 11px;border-radius:9px;border:1px solid var(--bd);background:var(--s2);font-size:.82em;font-weight:700}
+.tc-b.on{background:var(--p);border-color:var(--p);color:#fff}
+.zg-arena{position:relative;height:460px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 20% 25%,rgba(45,212,191,.16),transparent 42%),radial-gradient(circle at 82% 20%,rgba(245,158,11,.14),transparent 40%),linear-gradient(180deg,#0b172a 0%,#122542 100%);border:2px solid var(--bd2);touch-action:none;user-select:none}
+.zg-card{position:absolute;width:215px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.95);color:#102542;border:2px solid #94a3b8;box-shadow:0 8px 20px rgba(0,0,0,.35);font-size:.82em;font-weight:700;line-height:1.38;cursor:grab}
+html.dark .zg-card{background:#1b2a44;color:#f1f5f9;border-color:#475569}
+.zg-card.sel{border-color:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.45);z-index:10}
+.zg-card.drag{cursor:grabbing;z-index:20;transform:scale(1.04)}
+.zg-gates{position:absolute;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px;pointer-events:none}
+.zg-gate{padding:12px;border-radius:12px;text-align:center;font-weight:900;font-size:.86em;border:2px dashed rgba(255,255,255,.45);color:#fff}
+.zg-gate.g-ok{background:rgba(21,128,61,.38);border-color:#4ade80}.zg-gate.g-bad{background:rgba(200,30,30,.38);border-color:#f87171}
+.zg-gate.hot{transform:scale(1.03);background:rgba(255,255,255,.25)}
+.zg-fb{margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--s2);border-left:4px solid var(--p);font-weight:700;font-size:.9em;min-height:46px}
+.zg-fb.ok{background:var(--ol);border-color:var(--ok);color:var(--ok)}.zg-fb.bad{background:var(--dl);border-color:var(--dg);color:var(--dg)}
+
+/* STEM */
+.stem-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:16px}
+@media(max-width:560px){.stem-grid{grid-template-columns:1fr}}
+.stem-card{background:var(--sf);border:1.5px solid var(--bd);border-radius:15px;padding:18px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}
+.rub-tbl{width:100%;border-collapse:collapse;font-size:.84em}
+.rub-tbl th,.rub-tbl td{padding:6px 9px;border:1px solid var(--bd);text-align:left}
+.rub-tbl th{background:var(--s2);color:var(--p)}
+
+/* MODAL & TOAST */
+.modal-bg{position:fixed;inset:0;background:rgba(9,16,29,.68);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal-bg.open{display:flex}
+.modal{background:var(--sf);color:var(--in);border:1.5px solid var(--bd2);border-radius:16px;max-width:680px;width:100%;max-height:88vh;overflow-y:auto;padding:20px;box-shadow:var(--sh2)}
+.toast{position:fixed;right:18px;bottom:18px;z-index:99;background:var(--nv);color:#fff;padding:10px 16px;border-radius:10px;border-left:4px solid var(--ac);box-shadow:var(--sh2);font-weight:700;font-size:.88em;opacity:0;transform:translateY(14px);pointer-events:none;transition:all .22s}
+.toast.show{opacity:1;transform:translateY(0)}
+footer{margin-top:26px;padding:20px 16px;text-align:center;border-top:3px solid var(--ac);background:var(--nv);color:#cbd5e1;font-size:.86em}
+footer b{color:#fde68a}
+
+@media print{
+  .no-p,.sticky-bar,footer{display:none!important}
+  body{background:#fff!important;color:#000!important;font-size:11.5pt!important}
+  .gift-hd{background:#fff!important;color:#000!important;border-bottom:2px solid #000!important;padding:8px 0!important}
+  .gift-hd p,.eyebrow{color:#333!important;border-color:#999!important}
+  body.print-stem .view{display:none!important}
+  body.print-stem .view#v-stem{display:block!important}
+  body.print-stem .stem-card{display:none!important}
+  body.print-stem .stem-card.printing{display:block!important;border:none!important;box-shadow:none!important}
+  .tl-sol{display:none!important}
+}
+</style>
+</head>
+<body>
+<header class="gift-hd">
+  <div class="wrap">
+    <div class="eyebrow">QUÀ TẶNG CHUYÊN MÔN • CHẠY OFFLINE 100%</div>
+    <h1>Kính Tặng Cô Giáo Lê Thị Ngọc Bích · Trường THCS Phan Bội Châu</h1>
+    <p>Cổng Học Liệu Vật Lý THCS (Lớp 6–9 · KNTT) — Thí Nghiệm • Thực Tiễn Cuộc Sống • Trò Chơi • STEM</p>
+  </div>
+</header>
+
+<div class="sticky-bar no-p">
+  <div class="bar-in">
+    <div class="bar-row">
+      <div class="g-pills" role="group" aria-label="Bộ lọc khối lớp">
+        <button class="gp on" data-g="89">⭐ Lớp 8 &amp; 9 (Trọng tâm)</button>
+        <button class="gp" data-g="8">Lớp 8</button>
+        <button class="gp" data-g="9">Lớp 9</button>
+        <button class="gp" data-g="6">Lớp 6</button>
+        <button class="gp" data-g="7">Lớp 7</button>
+        <button class="gp" data-g="all">Cả 4 khối</button>
+      </div>
+      <div class="tools">
+        <button class="ib" id="btn-tv" title="Chế độ Smart Tivi (20px)">📺 Tivi</button>
+        <button class="ib" id="btn-dark" title="Chế độ Sáng / Tối">🌙</button>
+      </div>
+    </div>
+    <div class="bar-row">
+      <nav class="nav-pills" aria-label="4 phân hệ chính">
+        <button class="nb on" data-v="labs">🧪 Thí Nghiệm &amp; Đời Sống</button>
+        <button class="nb" data-v="exam">📝 Bài Tập Thực Tiễn</button>
+        <button class="nb" data-v="zerog">🚀 Săn Bẫy Zero-G</button>
+        <button class="nb" data-v="stem">🛠️ Dự Án STEM</button>
+      </nav>
+      <span class="muted">Ký hiệu chuẩn SI: Ω, µA, m³, kg/m³, Δl, kWh, °</span>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="view on" id="v-labs">
+    <div class="lab-grid" id="lab-grid"></div>
+  </section>
+
+  <section class="view" id="v-exam">
+    <div class="card no-p" style="margin-bottom:14px">
+      <div class="muted" style="margin-bottom:8px">Chọn đề luyện tập thực tiễn theo khối lớp (24 đề chuẩn Seeded PRNG):</div>
+      <div class="ex-grid" id="ex-grid"></div>
+    </div>
+    <div class="card" id="ex-paper"></div>
+  </section>
+
+  <section class="view" id="v-zerog">
+    <div class="card">
+      <div class="row sp" style="margin-bottom:10px">
+        <div><h2 style="margin:0;font-size:1.15em">🚀 Trò Chơi Săn Bẫy Vật Lý Đời Sống Zero-G (g = 0)</h2><span class="muted">40 mệnh đề đánh thẳng vào các ngộ nhận Vật lý ngoài đời (4 bộ theo khối lớp)</span></div>
+        <div class="row"><button class="btn ba bsm" id="zg-pause">⏸ Tạm dừng</button><button class="btn bsm" id="zg-reset">↻ Chơi lại</button></div>
+      </div>
+      <div class="zg-decks" id="zg-decks"></div>
+      <div class="row" style="margin-bottom:10px">
+        <span class="badge" id="zg-score">Điểm: 0</span>
+        <span class="badge b-g7" id="zg-combo">Combo: x1</span>
+        <span class="badge b-g6" id="zg-left">Còn lại: 10 thẻ</span>
+      </div>
+      <div class="zg-arena" id="zg-arena"><div class="zg-gates"><div class="zg-gate g-ok" id="gate-ok">✅ CỔNG CHUẨN XÁC (ĐÚNG)</div><div class="zg-gate g-bad" id="gate-bad">⚠️ CỔNG CẢM BẪY (SAI)</div></div></div>
+      <div class="row sp mt">
+        <button class="btn bp" id="zg-send-ok" style="flex:1">✅ Đưa thẻ chọn vào CỔNG ĐÚNG</button>
+        <button class="btn bdg" id="zg-send-bad" style="flex:1">⚠️ Đưa thẻ chọn vào CỔNG BẪY (SAI)</button>
+      </div>
+      <div class="zg-fb" id="zg-fb">🚀 Sẵn sàng! Kéo thẻ vào đúng cổng hoặc bấm nút bên dưới.</div>
+    </div>
+  </section>
+
+  <section class="view" id="v-stem">
+    <div class="stem-grid" id="stem-grid"></div>
+  </section>
+</main>
+
+<footer class="no-p">
+  <div>Kính chúc <b>Cô giáo Lê Thị Ngọc Bích</b> cùng tập thể giáo viên, học sinh <b>Trường THCS Phan Bội Châu</b> sức khỏe, hạnh phúc và thật nhiều tiết dạy Vật lý – STEM thăng hoa!</div>
+  <div style="margin-top:6px">Biên soạn &amp; Trao tặng: <b>Thầy giáo Nguyễn Tiến Túc</b> — Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình</div>
+</footer>
+
+<div class="modal-bg no-p" id="m-drill" role="dialog" aria-modal="true"><div class="modal"><div class="row sp" style="margin-bottom:10px"><h3 style="margin:0">🎯 Luyện Lại Câu Sai Có Mục Tiêu</h3><button class="btn bsm" data-close="m-drill">✕ Đóng</button></div><div id="m-drill-body"></div></div></div>
+<div class="modal-bg no-p" id="m-decode" role="dialog" aria-modal="true"><div class="modal"><div class="row sp" style="margin-bottom:10px"><h3 style="margin:0">📥 Tra Cứu Mã Báo Cáo Zalo</h3><button class="btn bsm" data-close="m-decode">✕ Đóng</button></div><p class="muted" style="margin-top:0">Dán mã học sinh gửi (VD: <code>VL8-DE01-8.50D-SAI:C3,C7</code>) để giải mã ngay.</p><div class="row"><input type="text" id="dec-in" style="flex:1;padding:8px 11px;border-radius:9px;border:1.5px solid var(--bd2);background:var(--s2)" placeholder="Dán mã báo cáo..."><button class="btn bp" id="dec-go">Giải mã</button></div><div id="dec-out" class="mt"></div></div></div>
+<div class="toast no-p" id="toast" role="status" aria-live="polite"></div>
+<script>
+(()=>{
+"use strict";
+const LABS = [{"id": 1, "g": 8, "title": "1. Lực đẩy Archimedes (F_A = d · V)", "q": "Vì sao con tàu bằng sắt nặng hàng nghìn tấn vẫn nổi trên mặt biển?", "decode": "Thép nặng hơn nước (7 800 kg/m³ > 1 000 kg/m³), nhưng thân tàu được thiết kế RỖNG để chiếm thể tích nước rất lớn V ⇒ Lực đẩy Archimedes F_A = d·V tăng đủ lớn cân bằng với trọng lượng P của tàu!"}, {"id": 2, "g": 8, "title": "2. Áp suất chất lỏng (p = d · h)", "q": "Vì sao chân đập thủy điện phải xây dày hơn rất nhiều so với mặt đập?", "decode": "Áp suất chất lỏng p = d·h tỉ lệ thuận với độ sâu h. Càng xuống sâu gần chân đập, áp suất nước đè lên thành đập càng khổng lồ nên chân đập phải xây thật dày để chịu lực!"}, {"id": 3, "g": 8, "title": "3. Đòn bẩy & Moment lực (F₁·d₁ = F₂·d₂)", "q": "Cầm kìm, búa nhổ đinh hay đẩy xe cút kít thế nào để tốn ít sức nhất?", "decode": "Khi tăng cánh tay đòn d₁ (cầm xa điểm tựa O hơn), lực cần tác dụng F₁ = (F₂·d₂)/d₁ giảm đi tương ứng. Đó là lí do tay cầm kìm, cờ-lê và càng xe cút kít luôn được làm dài!"}, {"id": 4, "g": 8, "title": "4. Mạch điện an toàn gia đình & Aptomat", "q": "Vì sao bật cùng lúc bếp từ, bình nóng lạnh và điều hòa hay bị nhảy aptomat?", "decode": "Các thiết bị gia đình mắc SONG SONG cùng hiệu điện thế 220 V nên dòng tổng I = I₁ + I₂ + ... = P_tổng / 220. Khi bật quá nhiều thiết bị công suất lớn, I vượt dòng định mức aptomat (VD: 20 A) khiến aptomat tự ngắt để chống cháy nổ!"}, {"id": 5, "g": 9, "title": "5. Định luật Ohm (I = U / R) & Biến trở Dimmer", "q": "Núm vặn dimmer điều chỉnh độ sáng đèn học hoạt động như thế nào?", "decode": "Bên trong núm vặn là một biến trở mắc nối tiếp với đèn. Khi vặn tăng điện trở R, theo Định luật Ohm I = U / R thì cường độ dòng điện I giảm → đèn tối dịu lại; giảm R thì I tăng → đèn sáng mạnh hơn!"}, {"id": 6, "g": 9, "title": "6. Công suất & Hóa đơn tiền điện (A = P · t)", "q": "Mỗi tháng gia đình tốn bao nhiêu kWh điện cho điều hòa, tủ lạnh và đèn LED?", "decode": "1 số điện = 1 kWh = 1 000 W · 1 h. Đổi công suất từ W sang kW rồi nhân số giờ dùng trong tháng sẽ ra đúng số điện gia đình phải trả. Thay đèn sợi đốt bằng đèn LED giúp tiết kiệm tới 80% điện năng!"}, {"id": 7, "g": 9, "title": "7. Khúc xạ ánh sáng (n₁·sin i = n₂·sin r)", "q": "Vì sao nhìn chiếc đũa cắm vào cốc nước thấy như bị gãy và đáy hồ trông nông hơn thực tế?", "decode": "Khi tia sáng truyền từ nước (n ≈ 1,33) ra không khí (n ≈ 1), tia sáng bị gãy khúc lệch xa pháp tuyến. Mắt nhìn theo đường kéo dài của tia ló nên thấy ảnh ảo của phần đũa chìm và đáy hồ bị nâng lên nông hơn thực tế!"}, {"id": 8, "g": 9, "title": "8. Thấu kính Hội tụ – Phân kì & Mắt người", "q": "Kính cận và kính lão giúp học sinh và người lớn tuổi nhìn rõ bảng như thế nào?", "decode": "Mắt cận hội tụ ảnh TRƯỚC võng mạc → đeo thấu kính PHÂN KÌ làm tia sáng loe ra nhẹ để ảnh lùi đúng về võng mạc. Mắt lão (viễn) hội tụ ảnh SAU võng mạc → đeo thấu kính HỘI TỤ kéo ảnh về đúng võng mạc!"}, {"id": 9, "g": 6, "title": "9. Lực ma sát & An toàn đường trơn", "q": "Vì sao lốp xe phải có khía rãnh và mặt đường ướt khó phanh hơn nhiều?", "decode": "Khía rãnh trên lốp giúp thoát nước và tăng ma sát bám đường. Trên mặt đường ướt hoặc đóng băng, hệ số ma sát giảm mạnh khiến lực hãm nhỏ đi, xe trượt dài hơn nhiều trước khi dừng hẳn!"}, {"id": 10, "g": 6, "title": "10. Biến dạng lò xo & Lực kế (Δl = l - l₀)", "q": "Cân đồng hồ lò xo ngoài chợ đo khối lượng hàng hóa bằng cách nào?", "decode": "Trong giới hạn đàn hồi, độ dãn Δl của lò xo tỉ lệ thuận với trọng lượng P = 10·m của vật treo. Nhờ vậy, vạch chia trên lực kế và cân đồng hồ được chia đều cực kỳ trực quan!"}, {"id": 11, "g": 7, "title": "11. Tốc độ & Khoảng cách an toàn giao thông (v = s / t)", "q": "Giữ khoảng cách an toàn khi đi xe đạp, xe máy trời mưa như thế nào?", "decode": "Đổi tốc độ từ km/h sang m/s (chia 3,6). Chỉ trong 1 giây phản xạ, xe chạy 36 km/h đã đi được 10 m! Khi trời mưa đường trơn, quãng đường phanh tăng gần gấp đôi nên cần giữ khoảng cách gấp rưỡi đến gấp đôi bình thường."}, {"id": 12, "g": 7, "title": "12. Phản xạ âm, Tiếng vang & Gương phẳng", "q": "Vì sao nói trong phòng trống bị vang còn rạp chiếu phim phải ốp tường sần sùi?", "decode": "Ta nghe được tiếng vang khi âm phản xạ tới tai chậm hơn âm trực tiếp ít nhất 1/15 giây (khoảng cách tường tối thiểu s = 340·(1/15)/2 ≈ 11,3 m). Rạp chiếu phim ốp vật liệu mềm, sần sùi (xốp, rèm nhung) để HẤP THỤ âm và chống vang!"}];
+const STEMS = [{"id": 1, "g": 8, "title": "Tàu ngầm mini lặn/nổi bằng ống tiêm & chai nhựa", "prob": "Thiết kế mô hình tàu ngầm có thể tự lặn xuống đáy chậu nước và nổi lên mặt nước theo ý muốn bằng cách thay đổi trọng lượng riêng trung bình (ứng dụng Lực đẩy Archimedes).", "mats": ["1 chai nhựa 330 ml có nắp", "1 ống tiêm y tế 20 ml + dây truyền dịch (ống nhựa mềm)", "3–4 đai ốc hoặc viên sỏi làm dằn đáy", "Băng dính điện, kéo"], "svgType": "sub", "rubric": [["Nguyên lí Archimedes đúng (lặn khi hút nước, nổi khi bơm khí)", 35], ["Kín khí, thao tác bơm/hút mượt không rò nước", 25], ["Thẩm mỹ, cân bằng không bị lật ngang", 20], ["Thuyết trình giải thích rõ F_A và P", 20]]}, {"id": 2, "g": 8, "title": "Bình giữ nhiệt chống thất thoát nhiệt 0 đồng", "prob": "Chế tạo bình giữ nhiệt từ vỏ chai tái chế giữ nước ấm 60°C ít sụt nhiệt nhất sau 30 phút bằng cách hạn chế dẫn nhiệt, đối lưu và bức xạ nhiệt.", "mats": ["1 chai nhựa nhỏ (330 ml) lồng trong 1 chai lớn (1,5 lít)", "Giấy bạc thực phẩm (phản xạ bức xạ nhiệt)", "Xốp vụn / bông gòn / giấy báo vò nhàu (chống dẫn nhiệt)", "Băng dính, nhiệt kế đo kiểm chứng"], "svgType": "thermos", "rubric": [["Giảm nhiệt độ sau 30 phút < 8°C", 35], ["Đủ 3 lớp chống dẫn nhiệt, đối lưu, bức xạ", 25], ["An toàn, gọn đẹp, tái chế 100%", 20], ["Có bảng ghi số liệu đo nhiệt độ theo thời gian", 20]]}, {"id": 3, "g": 9, "title": "Máy chiếu phim mini từ hộp giày & kính lúp", "prob": "Chế tạo máy chiếu phóng to màn hình điện thoại lên tường sáng rõ trong phòng tối (ứng dụng tạo ảnh thật lớn hơn vật của Thấu kính hội tụ khi f < d < 2f).", "mats": ["1 hộp giày bìa cứng tối màu", "1 kính lúp học sinh (f ≈ 10–15 cm)", "Giá đỡ điện thoại bằng bìa cứng trượt được", "Dao rọc giấy, băng dính đen"], "svgType": "proj", "rubric": [["Chiếu được ảnh rõ nét, phóng đại > 3 lần", 35], ["Giải thích đúng vì sao phải đặt điện thoại lộn ngược", 25], ["Cơ chế trượt chỉnh tiêu cự mượt mà", 20], ["Thiết kế kín sáng, thẩm mỹ", 20]]}, {"id": 4, "g": 9, "title": "Mạch đèn học điều chỉnh độ sáng bằng biến trở ruột bút chì", "prob": "Lắp mạch đèn LED mini có thể tăng/giảm độ sáng mượt mà bằng cách trượt dây dẫn dọc theo lõi than chì (ứng dụng Định luật Ohm I = U/R và điện trở phụ thuộc chiều dài l).", "mats": ["1 lõi ruột bút chì 2B dài 10 cm", "2 viên pin AA (3 V) + đế pin", "1 đèn LED 3 V + 2 kẹp cá sấu / dây điện đồng", "Tấm bìa làm bảng mạch"], "svgType": "dimmer", "rubric": [["Đèn sáng rõ và thay đổi độ sáng mượt khi trượt", 35], ["Đấu đúng cực pin/LED, không chập mạch", 25], ["Giải thích đúng R tỉ lệ thuận với chiều dài l", 20], ["Trình bày mạch gọn, an toàn", 20]]}, {"id": 5, "g": 6, "title": "Xe chạy bằng năng lượng dây chun / bóng bay", "prob": "Thiết kế chiếc xe siêu nhẹ chạy được quãng đường xa nhất (> 3 m) chỉ bằng lực đàn hồi của dây chun hoặc phản lực bóng bay (ứng dụng Lực đàn hồi & giảm ma sát trục).", "mats": ["4 nắp chai nhựa làm bánh xe + 2 ống hút + 2 que xiên", "Thân xe bằng bìa các-tông hoặc chai nhựa nhỏ", "3–4 dây chun hoặc 1 quả bóng bay", "Băng dính, kéo"], "svgType": "car", "rubric": [["Xe chạy thẳng đạt quãng đường ≥ 3 mét", 35], ["Trục bánh quay trơn, giảm tốt ma sát trục", 25], ["Vật liệu tái chế, lắp ráp chắc chắn", 20], ["Giải thích rõ vai trò lực đàn hồi & ma sát bám", 20]]}, {"id": 6, "g": 6, "title": "Lực kế cân đồ dùng học tập từ ống tiêm & dây chun", "prob": "Chế tạo lực kế tự vạch chia (0 N → 5 N) để đo chính xác trọng lượng hộp bút, sách giáo khoa bằng dây chun hoặc lò xo bút bi (ứng dụng biến dạng đàn hồi Δl ~ P).", "mats": ["1 vỏ ống tiêm lớn hoặc ống giấy cứng", "1 dây chun tốt hoặc lò xo bút bi dài", "Kẹp giấy uốn thành móc treo, giấy trắng chia vạch", "Các quả cân mẫu (hoặc túi nước 100 g = 1 N)"], "svgType": "spring", "rubric": [["Sai số đo thực tế < 10% so với cân chuẩn", 35], ["Vạch chia đều, dễ đọc đơn vị N và gam", 25], ["Móc treo chắc, lò xo hồi về 0 tốt", 20], ["Giải thích đúng công thức P = 10·m", 20]]}, {"id": 7, "g": 7, "title": "Hộp tiêu âm chống ồn mini cho góc học tập", "prob": "Chế tạo hộp cách âm đặt nguồn phát nhạc (điện thoại) bên trong sao cho cường độ âm đo ngoài hộp giảm mạnh nhất (ứng dụng vật liệu hấp thụ âm kém phản xạ).", "mats": ["1 thùng các-tông nhỏ có nắp kín", "Vỉ đựng trứng bằng giấy (tạo bề mặt gồ ghề tán âm)", "Vải vụn / bông / mút xốp tái chế", "Keo dán, điện thoại cài app đo dB (hoặc nghe đối chứng)"], "svgType": "sound", "rubric": [["Giảm rõ rệt độ to âm thanh khi đậy nắp", 35], ["Kết hợp đúng bề mặt gồ ghề + vật liệu xốp mềm", 25], ["Hộp kín khít, tái chế sạch đẹp", 20], ["Giải thích rõ phản xạ âm và hấp thụ âm", 20]]}, {"id": 8, "g": 7, "title": "Kính tiềm vọng quan sát góc khuất giao thông", "prob": "Lắp kính tiềm vọng giúp nhìn qua tường cao hoặc góc khuất nhờ 2 gương phẳng đặt song song nghiêng góc 45° (ứng dụng Định luật phản xạ ánh sáng i = i').", "mats": ["2 hộp sữa tươi 1 lít rỗng (hoặc ống bìa vuông)", "2 mảnh gương phẳng nhỏ (5 × 7 cm)", "Thước đo góc 45°, băng dính, kéo"], "svgType": "peri", "rubric": [["Nhìn rõ vật qua chướng ngại vật, ảnh không méo", 35], ["Lắp chính xác 2 gương song song góc 45°", 25], ["Ống chắc chắn, an toàn mép gương", 20], ["Vẽ đúng đường truyền tia sáng trên báo cáo", 20]]}];
+const ZG_DECKS = [{"id": 0, "g": 8, "name": "Bộ Lớp 8: Áp suất, Đòn bẩy & Điện", "cards": [{"q": "Con tàu bằng sắt nổi được vì sắt nhẹ hơn nước.", "ok": false, "exp": "Bẫy! Sắt nặng hơn nước nhiều, tàu nổi nhờ thiết kế rỗng làm lực đẩy Archimedes F_A = d·V rất lớn."}, {"q": "Áp suất chất lỏng tăng khi độ sâu h tăng (p = d·h).", "ok": true, "exp": "Đúng! Vì thế chân đập thủy điện phải xây rất dày."}, {"q": "Lực đẩy Archimedes phụ thuộc vào thể tích phần chất lỏng bị vật chiếm chỗ.", "ok": true, "exp": "Đúng! F_A = d·V với V là thể tích phần chìm."}, {"q": "Vật nhúng càng sâu trong nước thì lực đẩy Archimedes càng tăng mãi.", "ok": false, "exp": "Bẫy! Khi đã chìm hoàn toàn, V không đổi nên F_A không đổi theo độ sâu!"}, {"q": "Cầm cờ-lê càng xa con ốc thì vặn càng nhẹ vì cánh tay đòn lớn hơn.", "ok": true, "exp": "Đúng! Moment lực M = F·d, d lớn giúp giảm lực F."}, {"q": "Bật nhiều thiết bị công suất lớn cùng ổ cắm dễ gây quá tải nhảy aptomat.", "ok": true, "exp": "Đúng! Mắc song song làm dòng tổng I tăng vọt."}, {"q": "Áp suất có đơn vị là N/m² (hay Pascal — Pa).", "ok": true, "exp": "Đúng! p = F / S, 1 Pa = 1 N/m²."}, {"q": "Đi giày cao gót nhọn gây áp suất lên sàn nhỏ hơn đi giày đế bằng.", "ok": false, "exp": "Bẫy! Diện tích tiếp xúc S nhỏ → áp suất p = F/S lớn hơn rất nhiều!"}, {"q": "Kim loại dẫn nhiệt tốt hơn không khí và xốp.", "ok": true, "exp": "Đúng! Nên tay cầm xoong làm bằng nhựa/gỗ cách nhiệt."}, {"q": "Aptomat giúp tự động ngắt mạch khi dòng điện vượt quá mức an toàn.", "ok": true, "exp": "Đúng! Thiết bị bảo vệ chống cháy nổ cực quan trọng."}]}, {"id": 1, "g": 9, "name": "Bộ Lớp 9: Ohm, Điện năng & Quang học", "cards": [{"q": "Theo Định luật Ohm, I tỉ lệ thuận với U và tỉ lệ nghịch với R (I = U/R).", "ok": true, "exp": "Đúng! Khi tăng R của biến trở thì I giảm, đèn tối đi."}, {"q": "1 số điện trên công tơ điện gia đình tương ứng với 1 kWh.", "ok": true, "exp": "Đúng! 1 kWh = 3 600 000 J."}, {"q": "Đèn ghi 220V – 20W nghĩa là mỗi giờ đèn tiêu thụ 20 số điện.", "ok": false, "exp": "Bẫy! Phải đổi 20 W = 0,02 kW → mỗi giờ chỉ tiêu thụ 0,02 số điện!"}, {"q": "Khi tia sáng truyền từ không khí vào nước, góc khúc xạ r nhỏ hơn góc tới i.", "ok": true, "exp": "Đúng! Vì nước chiết quang hơn không khí (n₂ > n₁)."}, {"q": "Mắt cận thị cần đeo thấu kính phân kì để nhìn rõ vật ở xa.", "ok": true, "exp": "Đúng! Kính phân kì đưa ảnh lùi về đúng võng mạc."}, {"q": "Kính lúp dùng để phóng đại chữ nhỏ là một thấu kính phân kì.", "ok": false, "exp": "Bẫy! Kính lúp là THẤU KÍNH HỘI TỤ tiêu cự ngắn."}, {"q": "Điện trở của dây dẫn tỉ lệ thuận với chiều dài dây (R = ρ·l/S).", "ok": true, "exp": "Đúng! Dây càng dài thì điện trở càng lớn."}, {"q": "Thay bóng đèn sợi đốt bằng đèn LED giúp giảm hóa đơn tiền điện.", "ok": true, "exp": "Đúng! LED có hiệu suất phát sáng cao, ít tỏa nhiệt hao phí."}, {"q": "Nhìn xuống đáy bể bơi ta thấy đáy bể có vẻ SÂU hơn thực tế.", "ok": false, "exp": "Bẫy! Do khúc xạ ánh sáng, đáy bể trông NÔNG hơn thực tế."}, {"q": "Đơn vị của điện trở là Ohm (Ω) và công suất là Watt (W).", "ok": true, "exp": "Đúng! Ký hiệu chuẩn quốc tế SI."}]}, {"id": 2, "g": 6, "name": "Bộ Lớp 6: Lực, Ma sát & Lò xo", "cards": [{"q": "Lực ma sát luôn luôn có hại và cần loại bỏ hoàn toàn.", "ok": false, "exp": "Bẫy! Không có ma sát nghỉ ta không thể đi bộ hay cầm bút viết được!"}, {"q": "Khía rãnh trên lốp xe giúp tăng độ bám và thoát nước khi trời mưa.", "ok": true, "exp": "Đúng! Tăng ma sát giúp phanh an toàn hơn."}, {"q": "Trong giới hạn đàn hồi, độ dãn của lò xo tỉ lệ thuận với khối lượng vật treo.", "ok": true, "exp": "Đúng! Nguyên lí chế tạo cân đồng hồ lò xo và lực kế."}, {"q": "Một vật có khối lượng 2 kg thì có trọng lượng khoảng 20 N.", "ok": true, "exp": "Đúng! P = 10·m = 10·2 = 20 N."}, {"q": "Khối lượng và trọng lượng là hai đại lượng hoàn toàn giống nhau.", "ok": false, "exp": "Bẫy! Khối lượng (kg) đo lượng chất; trọng lượng (N) là độ lớn lực hút Trái Đất."}, {"q": "Bôi dầu mỡ vào xích xe đạp giúp giảm ma sát và đạp nhẹ hơn.", "ok": true, "exp": "Đúng! Giảm ma sát trượt có hại giữa các mắt xích."}, {"q": "Đơn vị đo lực trong hệ SI là kilôgam (kg).", "ok": false, "exp": "Bẫy! Đơn vị đo lực là Newton (N)."}, {"q": "Cân đồng hồ lò xo thực chất đo trọng lượng rồi quy đổi vạch chia ra kg.", "ok": true, "exp": "Đúng! Dựa vào P = 10·m."}, {"q": "Lực hấp dẫn là lực tiếp xúc.", "ok": false, "exp": "Bẫy! Lực hấp dẫn (và lực từ) là lực KHÔNG tiếp xúc."}, {"q": "Kéo dãn lò xo quá giới hạn đàn hồi thì lò xo không trở về chiều dài ban đầu.", "ok": true, "exp": "Đúng! Khi đó lò xo bị biến dạng dẻo (hỏng lực kế)."}]}, {"id": 3, "g": 7, "name": "Bộ Lớp 7: Tốc độ, Âm thanh & Gương", "cards": [{"q": "Muốn đổi tốc độ từ km/h sang m/s, ta chia cho 3,6.", "ok": true, "exp": "Đúng! VD: 36 km/h = 10 m/s."}, {"q": "Đi xe tốc độ 54 km/h nghĩa là mỗi giây xe đi được 54 mét.", "ok": false, "exp": "Bẫy! 54 km/h = 54 : 3,6 = 15 m/s (mỗi giây đi 15 m)."}, {"q": "Âm thanh truyền được trong chân không ngoài vũ trụ.", "ok": false, "exp": "Bẫy! Âm thanh cần môi trường vật chất (rắn, lỏng, khí), không truyền trong chân không."}, {"q": "Trong rạp chiếu phim, người ta ốp tường sần sùi, xốp mềm để giảm tiếng vang.", "ok": true, "exp": "Đúng! Vật mềm, xốp hấp thụ âm tốt, phản xạ âm kém."}, {"q": "Góc phản xạ luôn bằng góc tới (i' = i) khi ánh sáng chiếu tới gương phẳng.", "ok": true, "exp": "Đúng! Định luật phản xạ ánh sáng."}, {"q": "Ảnh tạo bởi gương phẳng là ảnh ảo, bằng vật và đối xứng qua gương.", "ok": true, "exp": "Đúng! Khoảng cách từ ảnh tới gương bằng từ vật tới gương."}, {"q": "Âm thanh truyền trong không khí nhanh hơn trong chất rắn (thép).", "ok": false, "exp": "Bẫy! Ngược lại: v_rắn > v_lỏng > v_khí."}, {"q": "Tần số dao động càng lớn (đơn vị Hz) thì âm phát ra càng bổng (cao).", "ok": true, "exp": "Đúng! Độ cao của âm phụ thuộc tần số."}, {"q": "Biên độ dao động càng lớn thì âm phát ra càng to (đơn vị dB).", "ok": true, "exp": "Đúng! Độ to phụ thuộc biên độ dao động."}, {"q": "Kính tiềm vọng sử dụng 2 gương phẳng đặt vuông góc 90° với nhau.", "ok": false, "exp": "Bẫy! Hai gương đặt SONG SONG với nhau và nghiêng 45° so với trục ống."}]}];
+const $=id=>document.getElementById(id);
+const LS_KEY="vatly69_ngocbich_pbc_2026_v1";
+
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+const pick=(r,a)=>a[Math.floor(r()*a.length)];
+const rInt=(r,lo,hi)=>lo+Math.floor(r()*(hi-lo+1));
+function shuffle(r,a){const x=a.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;}
+function makeMC(r,q,ans,wrongs,exp){
+  const u=[String(ans)];
+  for(const w of wrongs){const s=String(w);if(s&&!u.includes(s)) u.push(s);if(u.length===4) break;}
+  let k=1;while(u.length<4){const c=String(k++);if(!u.includes(c)) u.push(c);}
+  const opts=shuffle(r,u);return {q,opts,ans:opts.indexOf(String(ans)),exp};
+}
+
+let S={grade:"89",view:"labs",dark:false,tv:false,curEx:"VL8-DE01",exams:{},zgDeck:0};
+function loadS(){try{const raw=localStorage.getItem(LS_KEY);if(raw) Object.assign(S,JSON.parse(raw));}catch(_){}}
+function saveS(){try{localStorage.setItem(LS_KEY,JSON.stringify(S));}catch(_){}}
+let tT=null;
+function toast(m){const e=$("toast");e.textContent=m;e.classList.add("show");clearTimeout(tT);tT=setTimeout(()=>e.classList.remove("show"),2800);}
+function copyText(txt){
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(()=>toast("Đã sao chép mã báo cáo Zalo!")).catch(()=>fbCopy(txt));
+  else fbCopy(txt);
+}
+function fbCopy(txt){const ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Đã sao chép mã báo cáo!");}catch(_){}document.body.removeChild(ta);}
+function matchGrade(g){
+  if(S.grade==="all") return true;
+  if(S.grade==="89") return g===8||g===9;
+  return g===+S.grade;
+}
+
+/* =========================================================================
+   PHÂN HỆ 1: 12 PHÒNG THÍ NGHIỆM SVG ĐỜI SỐNG (DARK-MODE SAFE)
+   ========================================================================= */
+function renderLabs(){
+  const list=LABS.filter(l=>matchGrade(l.g));
+  $("lab-grid").innerHTML=list.map(l=>`
+    <article class="lab-card" id="lab-c-${l.id}">
+      <div class="row sp">
+        <span class="badge b-g${l.g}">Vật lý Lớp ${l.g} · KNTT</span>
+        <span class="muted">Thí nghiệm #${l.id}</span>
+      </div>
+      <h3 style="margin:0;font-size:1.05em">${l.title}</h3>
+      <div class="lab-q">❓ Tình huống đời sống: "${l.q}"</div>
+      <div id="lab-ui-${l.id}"></div>
+      <div class="decode-box"><b>💡 Giải mã đời sống:</b> ${l.decode}</div>
+    </article>`).join("");
+  list.forEach(l=>mountLab(l.id,$("lab-ui-"+l.id)));
+}
+
+function mountLab(id,host){
+  if(id===1){
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Thể tích chìm V: <input type="range" id="l1-v" min="1" max="10" value="5"><span id="l1-vv">5</span> m³</label>
+      <label>Chất lỏng: <select id="l1-d"><option value="10000">Nước ngọt (10 000 N/m³)</option><option value="10300">Nước biển (10 300 N/m³)</option><option value="8000">Dầu (8 000 N/m³)</option></select></label>
+      <label>Trọng lượng tàu P: <input type="range" id="l1-p" min="20" max="90" value="45"><span id="l1-pv">45</span> kN</label>
+    </div><div class="svg-wrap" id="l1-svg"></div><div id="l1-tbl"></div>`;
+    const u=()=>{
+      const V=+$("l1-v").value,d=+$("l1-d").value,P=+$("l1-p").value*1000,FA=d*V;
+      $("l1-vv").textContent=V;$("l1-pv").textContent=P/1000;
+      const fl=FA>=P,yShip=fl?54:92;
+      $("l1-svg").innerHTML=`<svg viewBox="0 0 380 150" width="380" height="150">
+        <rect x="10" y="72" width="360" height="70" rx="8" fill="var(--bll)" stroke="var(--bl)" stroke-width="1.5"/>
+        <polygon points="110,${yShip} 270,${yShip} 250,${yShip+32} 130,${yShip+32}" fill="var(--ac)" stroke="var(--in)" stroke-width="2"/>
+        <rect x="155" y="${yShip-20}" width="70" height="20" rx="3" fill="var(--sf)" stroke="var(--in)" stroke-width="1.8"/>
+        <line x1="190" y1="${yShip+16}" x2="190" y2="${Math.max(12,yShip-30)}" stroke="var(--ok)" stroke-width="3.5"/>
+        <text x="200" y="24" fill="var(--ok)" font-size="12" font-weight="900">F_A = ${(FA/1000).toFixed(1)} kN ↑</text>
+        <text x="190" y="136" fill="var(--in)" font-size="12" font-weight="800" text-anchor="middle">${fl?"✅ TÀU NỔI AN TOÀN (F_A ≥ P)":"⚠️ TÀU CHÌM (F_A < P — Tăng V hoặc giảm tải!)"}</text>
+      </svg>`;
+      $("l1-tbl").innerHTML=`<table class="data-tbl"><tr><th>d (N/m³)</th><th>V (m³)</th><th>F_A = d·V (N)</th><th>Trọng lượng P (N)</th><th>Trạng thái</th></tr><tr><td>${d}</td><td>${V}</td><td><b>${FA}</b></td><td>${P}</td><td><b>${fl?"Nổi":"Chìm"}</b></td></tr></table>`;
+    };
+    $("l1-v").oninput=$("l1-d").onchange=$("l1-p").oninput=u;u();
+  } else if(id===2){
+    host.innerHTML=`<div class="lab-ctrl"><label>Độ sâu h: <input type="range" id="l2-h" min="2" max="50" value="20"><span id="l2-hv">20</span> m</label></div><div class="svg-wrap" id="l2-svg"></div><div id="l2-tbl"></div>`;
+    const u=()=>{
+      const h=+$("l2-h").value,p=10000*h;$("l2-hv").textContent=h;
+      const jet=Math.min(180,30+h*3);
+      $("l2-svg").innerHTML=`<svg viewBox="0 0 380 150" width="380" height="150">
+        <rect x="16" y="22" width="130" height="114" fill="var(--bll)" stroke="var(--bl)"/>
+        <polygon points="146,20 176,20 210,136 146,136" fill="var(--s3)" stroke="var(--in)" stroke-width="2"/>
+        <path d="M196,${35+h*1.8} Q${196+jet*0.6},${35+h*1.8} ${Math.min(368,196+jet)},134" fill="none" stroke="var(--p)" stroke-width="4"/>
+        <text x="80" y="80" fill="var(--bl)" font-size="13" font-weight="800" text-anchor="middle">Hồ chứa h = ${h} m</text>
+        <text x="275" y="42" fill="var(--dg)" font-size="12" font-weight="900">p = ${(p/1000).toFixed(0)} kPa</text>
+      </svg>`;
+      $("l2-tbl").innerHTML=`<table class="data-tbl"><tr><th>d_nước (N/m³)</th><th>Độ sâu h (m)</th><th>Áp suất p = d·h (Pa)</th><th>Đổi sang kPa</th></tr><tr><td>10 000</td><td>${h}</td><td><b>${p} Pa</b></td><td><b>${p/1000} kPa</b></td></tr></table>`;
+    };
+    $("l2-h").oninput=u;u();
+  } else if(id===3){
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Tay đòn d₁: <input type="range" id="l3-d1" min="20" max="100" value="60"><span id="l3-d1v">60</span> cm</label>
+      <label>Trọng lượng vật F₂: <input type="range" id="l3-f2" min="100" max="600" step="50" value="300"><span id="l3-f2v">300</span> N</label>
+    </div><div class="svg-wrap" id="l3-svg"></div><div id="l3-tbl"></div>`;
+    const u=()=>{
+      const d1=+$("l3-d1").value,d2=20,f2=+$("l3-f2").value,f1=+(f2*d2/d1).toFixed(1);
+      $("l3-d1v").textContent=d1;$("l3-f2v").textContent=f2;
+      $("l3-svg").innerHTML=`<svg viewBox="0 0 380 130" width="380" height="130">
+        <polygon points="120,108 106,124 134,124" fill="var(--ac)"/>
+        <line x1="60" y1="98" x2="${120+d1*2.2}" y2="98" stroke="var(--in)" stroke-width="5" stroke-linecap="round"/>
+        <rect x="46" y="62" width="36" height="34" rx="5" fill="var(--dg)"/><text x="64" y="83" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">${f2}N</text>
+        <circle cx="${120+d1*2.2}" cy="98" r="7" fill="var(--ok)"/>
+        <text x="${120+d1*1.1}" y="86" fill="var(--p)" font-size="12" font-weight="800" text-anchor="middle">d₁ = ${d1} cm</text>
+        <text x="190" y="32" fill="var(--ok)" font-size="13" font-weight="900" text-anchor="middle">Lực cần kéo F₁ = ${f1} N (Lợi ${(d1/d2).toFixed(1)} lần về lực!)</text>
+      </svg>`;
+      $("l3-tbl").innerHTML=`<table class="data-tbl"><tr><th>F₂ (N)</th><th>d₂ (cm)</th><th>d₁ (cm)</th><th>F₁ = F₂·d₂/d₁ (N)</th></tr><tr><td>${f2}</td><td>${d2}</td><td>${d1}</td><td><b>${f1} N</b></td></tr></table>`;
+    };
+    $("l3-d1").oninput=$("l3-f2").oninput=u;u();
+  } else if(id===4){
+    const devs=[["Bếp từ",2000],["Bình nóng lạnh",2500],["Điều hòa",1100],["Đèn LED",40]];
+    const on=[true,false,false,true];
+    host.innerHTML=`<div class="lab-ctrl">${devs.map((d,i)=>`<label><input type="checkbox" data-dv="${i}" ${on[i]?"checked":""}> ${d[0]} (${d[1]}W)</label>`).join("")}</div><div class="svg-wrap" id="l4-svg"></div><div id="l4-tbl"></div>`;
+    const u=()=>{
+      const P=devs.reduce((a,d,i)=>a+(on[i]?d[1]:0),0),I=+(P/220).toFixed(2),trip=I>20;
+      const pct=Math.min(100,(I/25)*100);
+      $("l4-svg").innerHTML=`<svg viewBox="0 0 380 120" width="380" height="120">
+        <rect x="20" y="42" width="340" height="28" rx="14" fill="var(--s3)" stroke="var(--bd2)"/>
+        <rect x="20" y="42" width="${Math.max(12,pct*3.4)}" height="28" rx="14" fill="${trip?"var(--dg)":"var(--ok)"}"/>
+        <line x1="${20+(20/25)*340}" y1="30" x2="${20+(20/25)*340}" y2="82" stroke="var(--dg)" stroke-width="2.5" stroke-dasharray="4,3"/>
+        <text x="190" y="24" fill="${trip?"var(--dg)":"var(--ok)"}" font-size="14" font-weight="900" text-anchor="middle">${trip?"⚡ QUÁ TẢI! APTOMAT 20 A ĐÃ NHẢY NGẮT MẠCH!":"✅ AN TOÀN — Dòng tổng I = "+I+" A ≤ 20 A"}</text>
+        <text x="292" y="98" fill="var(--dg)" font-size="11" font-weight="800" text-anchor="middle">Ngưỡng 20 A</text>
+      </svg>`;
+      $("l4-tbl").innerHTML=`<table class="data-tbl"><tr><th>U (V)</th><th>Tổng P (W)</th><th>I = P / U (A)</th><th>Aptomat 20 A</th></tr><tr><td>220 V</td><td>${P} W</td><td><b>${I} A</b></td><td><b>${trip?"NGẮT MẠCH":"Đang đóng"}</b></td></tr></table>`;
+    };
+    host.querySelectorAll("[data-dv]").forEach(c=>c.onchange=()=>{on[+c.dataset.dv]=c.checked;u();});u();
+  } else if(id===5){
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Hiệu điện thế U: <input type="range" id="l5-u" min="3" max="24" value="12"><span id="l5-uv">12</span> V</label>
+      <label>Biến trở R: <input type="range" id="l5-r" min="4" max="40" value="12"><span id="l5-rv">12</span> Ω</label>
+    </div><div class="svg-wrap" id="l5-svg"></div><div id="l5-tbl"></div>`;
+    const u=()=>{
+      const U=+$("l5-u").value,R=+$("l5-r").value,I=+(U/R).toFixed(2),glow=Math.min(1,I/2);
+      $("l5-uv").textContent=U;$("l5-rv").textContent=R;
+      $("l5-svg").innerHTML=`<svg viewBox="0 0 380 130" width="380" height="130">
+        <rect x="40" y="26" width="300" height="78" rx="10" fill="none" stroke="var(--p)" stroke-width="2.6"/>
+        <circle cx="190" cy="26" r="22" fill="rgba(245,158,11,${(0.15+glow*0.85).toFixed(2)})" stroke="var(--ac)" stroke-width="2.4"/>
+        <text x="190" y="31" fill="var(--in)" font-size="12" font-weight="900" text-anchor="middle">💡</text>
+        <rect x="140" y="92" width="100" height="22" rx="5" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/>
+        <text x="190" y="107" fill="var(--p)" font-size="12" font-weight="800" text-anchor="middle">R = ${R} Ω</text>
+        <text x="190" y="72" fill="var(--in)" font-size="13" font-weight="900" text-anchor="middle">I = U / R = ${I} A (${(I*1000).toFixed(0)} mA)</text>
+      </svg>`;
+      $("l5-tbl").innerHTML=`<table class="data-tbl"><tr><th>U (V)</th><th>R (Ω)</th><th>I = U/R (A)</th><th>Công suất P = U·I (W)</th></tr><tr><td>${U}</td><td>${R}</td><td><b>${I} A</b></td><td><b>${(U*I).toFixed(1)} W</b></td></tr></table>`;
+    };
+    $("l5-u").oninput=$("l5-r").oninput=u;u();
+  } else if(id===6){
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Điều hòa (1000W): <input type="range" id="l6-ac" min="0" max="10" value="4"><span id="l6-acv">4</span> h/ngày</label>
+      <label>Đèn LED (20W): <input type="range" id="l6-ld" min="0" max="12" value="5"><span id="l6-ldv">5</span> h/ngày</label>
+    </div><div class="svg-wrap" id="l6-svg"></div><div id="l6-tbl"></div>`;
+    const u=()=>{
+      const h1=+$("l6-ac").value,h2=+$("l6-ld").value;
+      $("l6-acv").textContent=h1;$("l6-ldv").textContent=h2;
+      const k1=+(1*h1*30).toFixed(1),k2=+(0.02*h2*30).toFixed(1),k3=36; // Tủ lạnh 36 kWh/tháng
+      const tot=+(k1+k2+k3).toFixed(1),money=Math.round(tot*2200);
+      const maxK=Math.max(10,k1,k2,k3);
+      $("l6-svg").innerHTML=`<svg viewBox="0 0 380 135" width="380" height="135">
+        <rect x="45" y="${105-(k1/maxK)*75}" width="64" height="${(k1/maxK)*75}" rx="5" fill="var(--dg)"/><text x="77" y="124" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Điều hòa</text><text x="77" y="${98-(k1/maxK)*75}" fill="var(--dg)" font-size="11" font-weight="900" text-anchor="middle">${k1} kWh</text>
+        <rect x="155" y="${105-(k3/maxK)*75}" width="64" height="${(k3/maxK)*75}" rx="5" fill="var(--bl)"/><text x="187" y="124" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Tủ lạnh</text><text x="187" y="${98-(k3/maxK)*75}" fill="var(--bl)" font-size="11" font-weight="900" text-anchor="middle">${k3} kWh</text>
+        <rect x="265" y="${105-Math.max(6,(k2/maxK)*75)}" width="64" height="${Math.max(6,(k2/maxK)*75)}" rx="5" fill="var(--ok)"/><text x="297" y="124" fill="var(--in)" font-size="11" font-weight="800" text-anchor="middle">Đèn LED</text><text x="297" y="${98-Math.max(6,(k2/maxK)*75)}" fill="var(--ok)" font-size="11" font-weight="900" text-anchor="middle">${k2} kWh</text>
+      </svg>`;
+      $("l6-tbl").innerHTML=`<table class="data-tbl"><tr><th>Tổng điện 30 ngày</th><th>Đơn giá tham khảo</th><th>Tiền điện ước tính</th></tr><tr><td><b>${tot} kWh</b></td><td>2 200 đ/kWh</td><td><b>${money.toLocaleString("vi-VN")} đ</b></td></tr></table>`;
+    };
+    $("l6-ac").oninput=$("l6-ld").oninput=u;u();
+  } else if(id===7){
+    host.innerHTML=`<div class="lab-ctrl">
+      <label>Góc tới i: <input type="range" id="l7-i" min="10" max="75" value="45"><span id="l7-iv">45</span>°</label>
+      <label>Môi trường 2: <select id="l7-n"><option value="1.33">Nước (n = 1,33)</option><option value="1.5">Thủy tinh (n = 1,50)</option></select></label>
+    </div><div class="svg-wrap" id="l7-svg"></div><div id="l7-tbl"></div>`;
+    const u=()=>{
+      const iDeg=+$("l7-i").value,n2=+$("l7-n").value;$("l7-iv").textContent=iDeg;
+      const sinR=Math.sin(iDeg*Math.PI/180)/n2,rDeg=+(Math.asin(sinR)*180/Math.PI).toFixed(1);
+      const xIn=190-70*Math.sin(iDeg*Math.PI/180),yIn=75-70*Math.cos(iDeg*Math.PI/180);
+      const xOut=190+70*Math.sin(rDeg*Math.PI/180),yOut=75+70*Math.cos(rDeg*Math.PI/180);
+      $("l7-svg").innerHTML=`<svg viewBox="0 0 380 150" width="380" height="150">
+        <rect x="10" y="75" width="360" height="68" fill="var(--bll)" stroke="var(--bl)"/>
+        <line x1="190" y1="8" x2="190" y2="142" stroke="var(--mu)" stroke-width="1.5" stroke-dasharray="4,4"/>
+        <line x1="${xIn.toFixed(1)}" y1="${yIn.toFixed(1)}" x2="190" y2="75" stroke="var(--ac)" stroke-width="3"/>
+        <line x1="190" y1="75" x2="${xOut.toFixed(1)}" y2="${yOut.toFixed(1)}" stroke="var(--dg)" stroke-width="3"/>
+        <text x="58" y="28" fill="var(--in)" font-size="12" font-weight="800">Không khí (n₁ = 1)</text>
+        <text x="58" y="130" fill="var(--bl)" font-size="12" font-weight="800">n₂ = ${n2}</text>
+        <text x="278" y="42" fill="var(--ac)" font-size="12" font-weight="800">i = ${iDeg}°</text>
+        <text x="278" y="118" fill="var(--dg)" font-size="12" font-weight="800">r = ${rDeg}° (&lt; i)</text>
+      </svg>`;
+      $("l7-tbl").innerHTML=`<table class="data-tbl"><tr><th>Góc tới i</th><th>n₂</th><th>sin i / sin r</th><th>Góc khúc xạ r</th></tr><tr><td>${iDeg}°</td><td>${n2}</td><td>${n2}</td><td><b>${rDeg}°</b></td></tr></table>`;
+    };
+    $("l7-i").oninput=$("l7-n").onchange=u;u();
+  } else if(id===8){
+    host.innerHTML=`<div class="lab-ctrl"><label>Trạng thái mắt: <select id="l8-m"><option value="myo">Mắt cận (chưa đeo kính — ảnh trước võng mạc)</option><option value="myo_fix">Mắt cận ĐEO KÍNH PHÂN KÌ (rõ nét!)</option><option value="hyp_fix">Mắt lão ĐEO KÍNH HỘI TỤ (rõ nét!)</option></select></label></div><div class="svg-wrap" id="l8-svg"></div>`;
+    const u=()=>{
+      const m=$("l8-m").value,fx=m==="myo"?265:312;
+      const lens=m==="myo"?"":(m==="myo_fix"?`<path d="M126,34 Q138,70 126,106 L142,106 Q130,70 142,34 Z" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/>`:`<ellipse cx="134" cy="70" rx="8" ry="36" fill="var(--al)" stroke="var(--ac)" stroke-width="2"/>`);
+      $("l8-svg").innerHTML=`<svg viewBox="0 0 380 140" width="380" height="140">
+        <circle cx="255" cy="70" r="57" fill="var(--sf)" stroke="var(--in)" stroke-width="2.2"/>
+        <ellipse cx="204" cy="70" rx="7" ry="26" fill="var(--bll)" stroke="var(--bl)" stroke-width="2"/>
+        ${lens}
+        <line x1="20" y1="50" x2="204" y2="50" stroke="var(--ac)" stroke-width="2.2"/><line x1="20" y1="90" x2="204" y2="90" stroke="var(--ac)" stroke-width="2.2"/>
+        <line x1="204" y1="50" x2="${fx}" y2="70" stroke="var(--dg)" stroke-width="2.2"/><line x1="204" y1="90" x2="${fx}" y2="70" stroke="var(--dg)" stroke-width="2.2"/>
+        <circle cx="${fx}" cy="70" r="4.5" fill="${fx===312?"var(--ok)":"var(--dg)"}"/>
+        <text x="190" y="134" fill="${fx===312?"var(--ok)":"var(--dg)"}" font-size="12" font-weight="900" text-anchor="middle">${fx===312?"✅ Ảnh hội tụ ĐÚNG VÕNG MẠC → Nhìn rõ bảng!":"⚠️ Ảnh rơi TRƯỚC võng mạc → Nhìn mờ vật ở xa!"}</text>
+      </svg>`;
+    };
+    $("l8-m").onchange=u;u();
+  } else if(id===9){
+    host.innerHTML=`<div class="lab-ctrl"><label>Mặt đường: <select id="l9-s"><option value="0.7">Nhựa khô (μ = 0,7)</option><option value="0.35">Đường mưa ướt (μ = 0,35)</option><option value="0.15">Đường trơn bùn/băng (μ = 0,15)</option></select></label></div><div class="svg-wrap" id="l9-svg"></div><div id="l9-tbl"></div>`;
+    const u=()=>{
+      const mu=+$("l9-s").value,dist=+(5/mu).toFixed(1),bar=Math.min(300,dist*8);
+      $("l9-svg").innerHTML=`<svg viewBox="0 0 380 110" width="380" height="110">
+        <line x1="20" y1="78" x2="360" y2="78" stroke="var(--in)" stroke-width="3"/>
+        <rect x="${24+bar-34}" y="46" width="44" height="24" rx="6" fill="var(--p)"/>
+        <line x1="24" y1="92" x2="${24+bar}" y2="92" stroke="var(--dg)" stroke-width="4"/>
+        <text x="190" y="28" fill="var(--in)" font-size="13" font-weight="900" text-anchor="middle">Quãng đường trượt phanh ≈ ${dist} m (μ = ${mu})</text>
+      </svg>`;
+      $("l9-tbl").innerHTML=`<table class="data-tbl"><tr><th>Hệ số ma sát μ</th><th>Mức bám đường</th><th>Quãng đường phanh</th></tr><tr><td>${mu}</td><td>${mu>=0.7?"Tốt":mu>=0.35?"Kém":"Rất nguy hiểm"}</td><td><b>${dist} m</b></td></tr></table>`;
+    };
+    $("l9-s").onchange=u;u();
+  } else if(id===10){
+    host.innerHTML=`<div class="lab-ctrl"><label>Khối lượng treo m: <input type="range" id="l10-m" min="0" max="5" step="0.5" value="2"><span id="l10-mv">2</span> kg</label></div><div class="svg-wrap" id="l10-svg"></div><div id="l10-tbl"></div>`;
+    const u=()=>{
+      const m=+$("l10-m").value,P=+(m*10).toFixed(1),dl=+(m*2).toFixed(1),l=10+dl;
+      $("l10-mv").textContent=m;
+      const yEnd=32+l*5;
+      $("l10-svg").innerHTML=`<svg viewBox="0 0 380 155" width="380" height="155">
+        <line x1="130" y1="16" x2="250" y2="16" stroke="var(--in)" stroke-width="4"/>
+        <line x1="190" y1="16" x2="190" y2="${yEnd}" stroke="var(--p)" stroke-width="4" stroke-dasharray="6,3"/>
+        <rect x="164" y="${yEnd}" width="52" height="26" rx="5" fill="var(--ac)"/><text x="190" y="${yEnd+17}" fill="#fff" font-size="12" font-weight="900" text-anchor="middle">${m} kg</text>
+        <text x="275" y="70" fill="var(--p)" font-size="12" font-weight="800">l₀ = 10 cm</text>
+        <text x="275" y="92" fill="var(--dg)" font-size="12" font-weight="800">Δl = ${dl} cm</text>
+        <text x="275" y="114" fill="var(--in)" font-size="12" font-weight="800">P = ${P} N</text>
+      </svg>`;
+      $("l10-tbl").innerHTML=`<table class="data-tbl"><tr><th>m (kg)</th><th>P = 10·m (N)</th><th>Độ dãn Δl (cm)</th><th>Chiều dài l = l₀+Δl</th></tr><tr><td>${m}</td><td><b>${P} N</b></td><td><b>${dl} cm</b></td><td>${l} cm</td></tr></table>`;
+    };
+    $("l10-m").oninput=u;u();
+  } else if(id===11){
+    host.innerHTML=`<div class="lab-ctrl"><label>Tốc độ v: <input type="range" id="l11-v" min="18" max="72" step="9" value="36"><span id="l11-vv">36</span> km/h</label></div><div class="svg-wrap" id="l11-svg"></div><div id="l11-tbl"></div>`;
+    const u=()=>{
+      const vkm=+$("l11-v").value,vms=+(vkm/3.6).toFixed(1),safe=Math.round(vms*2.2);
+      $("l11-vv").textContent=vkm;
+      $("l11-svg").innerHTML=`<svg viewBox="0 0 380 110" width="380" height="110">
+        <line x1="20" y1="72" x2="360" y2="72" stroke="var(--in)" stroke-width="3"/>
+        <rect x="26" y="42" width="48" height="24" rx="6" fill="var(--p)"/><text x="50" y="58" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">Xe</text>
+        <line x1="78" y1="54" x2="${Math.min(345,78+safe*5)}" y2="54" stroke="var(--ac)" stroke-width="4" stroke-dasharray="6,4"/>
+        <text x="190" y="26" fill="var(--in)" font-size="13" font-weight="900" text-anchor="middle">${vkm} km/h = ${vms} m/s → Khoảng cách an toàn ≥ ${safe} m</text>
+      </svg>`;
+      $("l11-tbl").innerHTML=`<table class="data-tbl"><tr><th>v (km/h)</th><th>v (m/s)</th><th>Quãng đường 1 giây phản xạ</th><th>Khoảng cách an toàn trời mưa</th></tr><tr><td>${vkm}</td><td><b>${vms} m/s</b></td><td>${vms} m</td><td><b>≥ ${safe} m</b></td></tr></table>`;
+    };
+    $("l11-v").oninput=u;u();
+  } else {
+    host.innerHTML=`<div class="lab-ctrl"><label>Khoảng cách tới tường s: <input type="range" id="l12-s" min="5" max="34" value="17"><span id="l12-sv">17</span> m</label></div><div class="svg-wrap" id="l12-svg"></div><div id="l12-tbl"></div>`;
+    const u=()=>{
+      const s=+$("l12-s").value,t=+(2*s/340).toFixed(3),echo=t>=1/15;
+      $("l12-sv").textContent=s;
+      $("l12-svg").innerHTML=`<svg viewBox="0 0 380 115" width="380" height="115">
+        <circle cx="48" cy="64" r="16" fill="var(--p)"/><text x="48" y="69" fill="#fff" font-size="14" text-anchor="middle">🗣️</text>
+        <rect x="${90+s*7.5}" y="22" width="12" height="80" fill="var(--in)"/>
+        <line x1="68" y1="56" x2="${88+s*7.5}" y2="56" stroke="var(--ac)" stroke-width="2.5"/>
+        <line x1="${88+s*7.5}" y1="72" x2="68" y2="72" stroke="var(--dg)" stroke-width="2.5" stroke-dasharray="5,3"/>
+        <text x="190" y="18" fill="${echo?"var(--dg)":"var(--ok)"}" font-size="12.5" font-weight="900" text-anchor="middle">${echo?"🔊 CÓ TIẾNG VANG (t = "+t+" s ≥ 0,067 s)":"✅ KHÔNG TIẾNG VANG (t = "+t+" s < 0,067 s)"}</text>
+      </svg>`;
+      $("l12-tbl").innerHTML=`<table class="data-tbl"><tr><th>Khoảng cách s</th><th>v_âm không khí</th><th>t = 2s / v</th><th>Kết luận</th></tr><tr><td>${s} m</td><td>340 m/s</td><td><b>${t} s</b></td><td><b>${echo?"Có tiếng vang":"Không vang"}</b></td></tr></table>`;
+    };
+    $("l12-s").oninput=u;u();
+  }
+}
+
+/* =========================================================================
+   PHÂN HỆ 2: 24 ĐỀ THỰC TIỄN SINH NGẪU NHIÊN (8 L8 + 8 L9 + 4 L6 + 4 L7)
+   ========================================================================= */
+const EXAM_LIST=[];
+[8,9,6,7].forEach(g=>{const n=(g===8||g===9)?8:4;for(let i=1;i<=n;i++) EXAM_LIST.push({g,num:i,code:`VL${g}-DE${String(i).padStart(2,"0")}`});});
+
+function genPhysicsQ(r,g,idx){
+  if(g===8){
+    if(idx===0){const V=rInt(r,2,8);const FA=10000*V;return makeMC(r,`Một phao nổi chiếm thể tích nước ngọt V = ${V} m³ (d = 10 000 N/m³). Lực đẩy Archimedes tác dụng lên phao là:`,`${FA} N`,[`${FA/10} N`,`${FA*10} N`,`${10000+V} N`],`F_A = d·V = 10 000 · ${V} = ${FA} N.`);}
+    if(idx===1){const h=rInt(r,5,25);const p=10000*h;return makeMC(r,`Áp suất của nước hồ (d = 10 000 N/m³) tác dụng lên đáy đập ở độ sâu h = ${h} m là:`,`${p} Pa`,[`${p/10} Pa`,`${p/100} Pa`,`${h*100} Pa`],`p = d·h = 10 000 · ${h} = ${p} Pa.`);}
+    if(idx===2){const F=rInt(r,4,12)*100,S=pick(r,[2,4,5]);return makeMC(r,`Một thùng hàng nặng ${F} N đặt trên diện tích tiếp xúc S = ${S} m². Áp suất tác dụng lên sàn nhà là:`,`${F/S} Pa`,[`${F*S} Pa`,`${F+S} Pa`,`${F/S*10} Pa`],`p = F / S = ${F} / ${S} = ${F/S} Pa.`);}
+    if(idx===3){const F=rInt(r,2,9)*10,d=pick(r,[20,30,40,50]);const M=+(F*d/100).toFixed(1);return makeMC(r,`Dùng cờ-lê có cánh tay đòn d = ${d} cm để tác dụng lực vuông góc F = ${F} N. Moment lực là (chú ý đổi cm → m):`,`${M} N·m`,[`${F*d} N·m`,`${(M*10).toFixed(1)} N·m`,`${(F/d).toFixed(1)} N·m`],`Đổi d = ${d} cm = ${d/100} m ⇒ M = F·d = ${F}·${d/100} = ${M} N·m.`);}
+    if(idx===4){const m=rInt(r,2,8)*100,V=pick(r,[200,400,500]);const D=+(m/V).toFixed(2);return makeMC(r,`Một khối kim loại có khối lượng ${m} g và thể tích ${V} cm³. Khối lượng riêng của kim loại đó là:`,`${D} g/cm³`,[`${(D*10).toFixed(1)} g/cm³`,`${(V/m).toFixed(2)} g/cm³`,`${m+V} g/cm³`],`D = m / V = ${m} / ${V} = ${D} g/cm³.`);}
+    const bank=[
+      ["Vì sao chân đập thủy điện phải xây dày hơn mặt đập?","Vì áp suất chất lỏng tăng theo độ sâu h",["Vì nước ở đáy nhẹ hơn","Vì áp suất ở mặt thoáng lớn nhất","Để tiết kiệm bê tông"],"p = d·h càng sâu áp suất càng lớn."],
+      ["Khi bật cùng lúc bếp từ, bình nóng lạnh và điều hòa, aptomat nhảy vì:","Tổng cường độ dòng điện vượt mức định mức",["Hiệu điện thế giảm về 0","Điện trở dây tăng vô hạn","Tần số điện thay đổi"],"Các thiết bị mắc song song nên dòng tổng tăng mạnh."],
+      ["Vật chìm hoàn toàn trong nước, khi hạ sâu thêm thì lực đẩy Archimedes:","Không thay đổi",["Tăng lên mãi","Giảm về 0","Bằng trọng lượng vật"],"F_A = d·V, khi chìm hoàn toàn V không đổi."],
+      ["Dụng cụ nào hoạt động dựa trên nguyên tắc đòn bẩy lợi về lực?","Kìm cắt dây và búa nhổ đinh",["Nhiệt kế thủy ngân","Ampe kế","Gương phẳng"],"Kìm, búa nhổ đinh đều tăng cánh tay đòn d₁ để giảm lực F₁."],
+      ["Chất nào sau đây cách nhiệt tốt nhất để làm lớp lót bình giữ nhiệt?","Chân không / không khí khô trong xốp",["Đồng","Nhôm","Sắt"],"Kim loại dẫn nhiệt tốt; xốp/chân không cách nhiệt rất tốt."]
+    ];
+    const [q,a,ws,e]=bank[(idx-5)%bank.length];return makeMC(r,q,a,ws,e);
+  }
+  if(g===9){
+    if(idx===0){const U=pick(r,[6,12,18,24]),R=pick(r,[3,6,12]);return makeMC(r,`Đặt hiệu điện thế U = ${U} V vào hai đầu điện trở R = ${R} Ω. Cường độ dòng điện qua điện trở là:`,`${+(U/R).toFixed(2)} A`,[`${U*R} A`,`${+(R/U).toFixed(2)} A`,`${U+R} A`],`Định luật Ohm: I = U / R = ${U} / ${R} = ${+(U/R).toFixed(2)} A.`);}
+    if(idx===1){const P=pick(r,[500,1000,1500,2000]),t=rInt(r,2,5);const A=+(P/1000*t).toFixed(2);return makeMC(r,`Một bếp điện công suất P = ${P} W hoạt động liên tục trong ${t} giờ. Điện năng tiêu thụ (đổi W → kW) là:`,`${A} kWh`,[`${P*t} kWh`,`${(A*10).toFixed(1)} kWh`,`${+(P/1000).toFixed(2)} kWh`],`Đổi P = ${P} W = ${P/1000} kW ⇒ A = P·t = ${P/1000}·${t} = ${A} kWh.`);}
+    if(idx===2){const r1=rInt(r,4,10),r2=rInt(r,6,14);return makeMC(r,`Hai điện trở R₁ = ${r1} Ω và R₂ = ${r2} Ω mắc nối tiếp. Điện trở tương đương của đoạn mạch là:`,`${r1+r2} Ω`,[`${Math.abs(r1-r2)||1} Ω`,`${r1*r2} Ω`,`${+((r1*r2)/(r1+r2)).toFixed(1)} Ω`],`Mắc nối tiếp: R_tđ = R₁ + R₂ = ${r1} + ${r2} = ${r1+r2} Ω.`);}
+    if(idx===3){const U=pick(r,[12,24,220]),I=pick(r,[0.5,1,2,3]);return makeMC(r,`Một thiết bị hoạt động ở hiệu điện thế U = ${U} V với dòng điện I = ${I} A. Công suất điện của thiết bị là:`,`${U*I} W`,[`${+(U/I).toFixed(1)} W`,`${U+I} W`,`${U*I*10} W`],`Công suất P = U · I = ${U} · ${I} = ${U*I} W.`);}
+    if(idx===4){const n=pick(r,[1.33,1.5]),c=300000;return makeMC(r,`Chiết suất tuyệt đối của một môi trường trong suốt là n = ${n}. Khi tia sáng truyền từ không khí vào môi trường này thì:`,`Góc khúc xạ r nhỏ hơn góc tới i`,["Góc khúc xạ r lớn hơn góc tới i","Tia sáng truyền thẳng không đổi hướng","Không có tia khúc xạ"],"Truyền từ môi trường chiết suất nhỏ sang lớn thì tia khúc xạ lệch gần pháp tuyến (r < i).");}
+    const bank=[
+      ["Để khắc phục tật cận thị, học sinh cần đeo loại kính nào?","Thấu kính phân kì",["Thấu kính hội tụ","Gương phẳng","Lăng kính"],"Kính phân kì đưa ảnh lùi về đúng võng mạc."],
+      ["Núm vặn dimmer làm đèn học tối dần là do:","Tăng điện trở R làm giảm cường độ dòng điện I",["Giảm điện trở R về 0","Ngắt nguồn điện 220 V","Tăng công suất đèn"],"Theo I = U/R, tăng R thì I giảm."],
+      ["Chiếc đũa cắm vào cốc nước trông như bị gãy là do hiện tượng:","Khúc xạ ánh sáng",["Phản xạ âm","Nhiễm điện","Tán sắc nhiệt"],"Ánh sáng gãy khúc tại mặt phân cách nước – không khí."],
+      ["Đơn vị nào sau đây đo điện năng tiêu thụ trên công tơ điện gia đình?","kWh (kilôoát giờ)",["Watt (W)","Ohm (Ω)","Ampere (A)"],"1 số điện = 1 kWh."],
+      ["Khi muốn phóng to màn hình điện thoại lên tường làm máy chiếu mini, ta dùng:","Thấu kính hội tụ (kính lúp)",["Thấu kính phân kì","Gương cầu lồi","Tấm kính phẳng"],"Thấu kính hội tụ đặt f < d < 2f tạo ảnh thật phóng đại."]
+    ];
+    const [q,a,ws,e]=bank[(idx-5)%bank.length];return makeMC(r,q,a,ws,e);
+  }
+  if(g===6){
+    if(idx<5){
+      const m=rInt(r,2,12);
+      if(idx===0) return makeMC(r,`Một túi gạo có khối lượng ${m} kg. Trọng lượng của túi gạo đó là:`,`${m*10} N`,[`${m} N`,`${m*100} N`,`${m/10} N`],`P = 10·m = 10·${m} = ${m*10} N.`);
+      if(idx===1){const l0=10,dl=rInt(r,2,8);return makeMC(r,`Một lò xo dài tự nhiên l₀ = ${l0} cm. Khi treo vật, lò xo dài ${l0+dl} cm. Độ dãn Δl của lò xo là:`,`${dl} cm`,[`${l0+dl} cm`,`${l0-dl} cm`,`${l0*dl} cm`],`Δl = l - l₀ = ${l0+dl} - ${l0} = ${dl} cm.`);}
+      if(idx===2) return makeMC(r,`Đổi đơn vị: ${m*100} g bằng bao nhiêu kilôgam (kg)?`,`${m/10} kg`,[`${m} kg`,`${m*10} kg`,`${m/100} kg`],`1 kg = 1 000 g ⇒ ${m*100} g = ${m/10} kg.`);
+      if(idx===3) return makeMC(r,`Dụng cụ nào dùng để đo trực tiếp độ lớn của lực trong phòng thí nghiệm?`,`Lực kế`,["Nhiệt kế","Đồng hồ bấm giây","Thước dây"],"Lực kế đo trực tiếp lực (đơn vị N).");
+      return makeMC(r,`Vì sao người ta làm khía rãnh sâu trên mặt lốp xe máy, ô tô?`,`Tăng lực ma sát bám đường chống trơn trượt`,["Giảm trọng lượng xe","Làm giảm ma sát","Tăng tốc độ gió"],"Khía rãnh thoát nước và tăng ma sát bám mặt đường.");
+    }
+    const bank=[
+      ["Lực nào sau đây là lực KHÔNG tiếp xúc?","Lực hút của Trái Đất và lực nam châm",["Lực đẩy xe cút kít","Lực kéo dây cung","Lực ma sát khi phanh"],"Lực hấp dẫn và lực từ tác dụng qua khoảng cách."],
+      ["Bôi dầu nhớt vào xích xe đạp nhằm mục đích:","Giảm ma sát trượt có hại",["Tăng ma sát","Tăng trọng lượng xích","Làm nóng xích"],"Dầu nhớt bôi trơn giúp giảm ma sát."],
+      ["Đơn vị đo lực trong hệ đo lường SI là:","Newton (N)",["Kilôgam (kg)","Mét (m)","Giây (s)"],"Kí hiệu đơn vị lực là N."],
+      ["Khi trời mưa đường trơn, quãng đường phanh xe so với đường khô sẽ:","Dài hơn nhiều",["Ngắn hơn","Không đổi","Bằng 0"],"Đường ướt làm giảm ma sát hãm."],
+      ["Trọng lực có phương và chiều như thế nào?","Phương thẳng đứng, chiều hướng về tâm Trái Đất",["Phương nằm ngang","Chiều hướng lên trời","Nghiêng 45°"],"Trọng lực luôn hút vật thẳng đứng xuống dưới."]
+    ];
+    const [q,a,ws,e]=bank[(idx-5)%bank.length];return makeMC(r,q,a,ws,e);
+  }
+  // Lớp 7
+  if(idx<5){
+    if(idx===0){const v=pick(r,[18,36,54,72]);return makeMC(r,`Đổi tốc độ ${v} km/h sang đơn vị m/s:`,`${v/3.6} m/s`,[`${v*3.6} m/s`,`${v} m/s`,`${v/10} m/s`],`Chia cho 3,6: ${v} : 3,6 = ${v/3.6} m/s.`);}
+    if(idx===1){const v=rInt(r,4,10),t=rInt(r,5,15);return makeMC(r,`Một học sinh đạp xe với tốc độ ${v} m/s trong ${t} giây. Quãng đường đi được là:`,`${v*t} m`,[`${+(v/t).toFixed(1)} m`,`${v+t} m`,`${v*t*2} m`],`s = v · t = ${v} · ${t} = ${v*t} m.`);}
+    if(idx===2){const s=pick(r,[17,34,51,68]);return makeMC(r,`Người đứng cách vách đá ${s} m hét to (v_âm = 340 m/s). Thời gian từ lúc hét đến lúc nghe tiếng vang là:`,`${+(2*s/340).toFixed(2)} s`,[`${+(s/340).toFixed(2)} s`,`${s} s`,`${+(340/s).toFixed(1)} s`],`Âm đi cả 2 chiều (2s): t = 2·${s} / 340 = ${+(2*s/340).toFixed(2)} s.`);}
+    if(idx===3){const i=rInt(r,20,70);return makeMC(r,`Chiếu tia sáng tới gương phẳng với góc tới i = ${i}°. Góc phản xạ i' bằng:`,`${i}°`,[`${90-i}°`,`${180-i}°`,`${i*2}°`],`Theo Định luật phản xạ ánh sáng: i' = i = ${i}°.`);}
+    return makeMC(r,`Môi trường nào KHÔNG truyền được âm thanh?`,`Chân không`,["Không khí","Nước biển","Thanh thép"],"Âm thanh không truyền qua chân không.");
+  }
+  const bank=[
+    ["Rạp chiếu phim ốp tường bằng mút xốp, rèm nhung nhằm:","Hấp thụ âm thanh, giảm tiếng vang",["Tăng tiếng vang","Phản xạ âm mạnh hơn","Tăng tốc độ âm"],"Vật liệu mềm, xốp hấp thụ âm tốt."],
+    ["Độ cao (trầm/bổng) của âm phụ thuộc vào đại lượng nào?","Tần số dao động (Hz)",["Biên độ dao động","Tốc độ gió","Màu sắc nguồn âm"],"Tần số càng lớn âm càng bổng."],
+    ["Độ to của âm được đo bằng đơn vị nào?","Đề-xi-ben (dB)",["Héc (Hz)","Mét trên giây (m/s)","Newton (N)"],"Độ to của âm đo bằng dB."],
+    ["Ảnh của một vật qua gương phẳng có tính chất:","Ảnh ảo, lớn bằng vật, đối xứng qua gương",["Ảnh thật nhỏ hơn vật","Ảnh ảo lớn gấp đôi vật","Ảnh ngược chiều"],"Tính chất cơ bản ảnh tạo bởi gương phẳng."],
+    ["Trong kính tiềm vọng, hai gương phẳng được đặt:","Song song nhau và nghiêng 45° so với trục ống",["Vuông góc nhau","Chồng khít lên nhau","Nghiêng 10°"],"Đặt song song nghiêng 45° giúp tia sáng đổi hướng 90° hai lần."]
+  ];
+  const [q,a,ws,e]=bank[(idx-5)%bank.length];return makeMC(r,q,a,ws,e);
+}
+
+function genExam(code){
+  const meta=EXAM_LIST.find(x=>x.code===code)||EXAM_LIST[0];
+  const r=mulberry32(20260900+meta.g*1000+meta.num*7919);
+  const mc=[];for(let i=0;i<10;i++) mc.push(genPhysicsQ(r,meta.g,i));
+  let tl=[];
+  if(meta.g===8){
+    const V=rInt(r,2,6),h=rInt(r,8,20);
+    tl=[
+      {pts:2.5,title:"Bài 1 (2,5 điểm) — Thực tiễn Tàu thủy & Lực đẩy Archimedes:",body:`Một chiếc xà lan chở cát nổi trên sông (d = 10 000 N/m³) có thể tích phần chìm là V = ${V} m³.<br>a) Tính độ lớn lực đẩy Archimedes tác dụng lên xà lan. (1,5đ)<br>b) Giải thích vì sao khi đổ thêm cát, xà lan lại chìm sâu hơn. (1,0đ)`,svg:`<svg viewBox="0 0 320 90" width="320" height="90"><rect x="10" y="42" width="300" height="40" fill="var(--bll)" stroke="var(--bl)"/><polygon points="90,32 230,32 215,58 105,58" fill="var(--ac)" stroke="var(--in)" stroke-width="2"/><text x="160" y="76" fill="var(--in)" font-size="12" font-weight="800" text-anchor="middle">V_chìm = ${V} m³ · d = 10 000 N/m³</text></svg>`,sol:`<b>a)</b> F_A = d·V = 10 000 · ${V} = <b>${10000*V} N</b>.<br><b>b)</b> Đổ thêm cát làm trọng lượng P tăng ⇒ để cân bằng (F_A = P), xà lan phải chìm sâu hơn để tăng thể tích chiếm chỗ V.`},
+      {pts:2.5,title:"Bài 2 (2,5 điểm) — Đập thủy điện & Áp suất chất lỏng:",body:`Một đập thủy điện chắn hồ nước sâu h = ${h} m (d = 10 000 N/m³).<br>a) Tính áp suất nước tác dụng lên chân đập. (1,5đ)<br>b) Tính áp lực tác dụng lên cửa xả rộng 2 m² đặt sát chân đập. (1,0đ)`,svg:"",sol:`<b>a)</b> p = d·h = 10 000 · ${h} = <b>${10000*h} Pa</b>.<br><b>b)</b> F = p·S = ${10000*h} · 2 = <b>${20000*h} N</b>.`}
+    ];
+  } else if(meta.g===9){
+    const U=pick(r,[12,24]),R=pick(r,[4,6,8]),P=pick(r,[1000,1500]),h=rInt(r,2,5);
+    tl=[
+      {pts:2.5,title:"Bài 1 (2,5 điểm) — Định luật Ohm & Đèn học:",body:`Một mạch đèn học dùng nguồn U = ${U} V mắc nối tiếp với điện trở tổng R = ${R} Ω.<br>a) Tính cường độ dòng điện I chạy qua mạch. (1,5đ)<br>b) Tính công suất tiêu thụ P của mạch. (1,0đ)`,svg:`<svg viewBox="0 0 320 90" width="320" height="90"><rect x="40" y="16" width="240" height="58" rx="8" fill="none" stroke="var(--p)" stroke-width="2.4"/><text x="160" y="50" fill="var(--in)" font-size="13" font-weight="800" text-anchor="middle">U = ${U} V · R = ${R} Ω</text></svg>`,sol:`<b>a)</b> I = U/R = ${U}/${R} = <b>${+(U/R).toFixed(2)} A</b>.<br><b>b)</b> P = U·I = ${U}·${+(U/R).toFixed(2)} = <b>${+(U*U/R).toFixed(1)} W</b>.`},
+      {pts:2.5,title:"Bài 2 (2,5 điểm) — Tính hóa đơn tiền điện gia đình:",body:`Một điều hòa công suất ${P} W chạy mỗi ngày ${h} giờ trong 30 ngày.<br>a) Tính điện năng tiêu thụ trong 30 ngày ra kWh. (1,5đ)<br>b) Tính tiền điện phải trả biết giá 2 200 đ/kWh. (1,0đ)`,svg:"",sol:`<b>a)</b> Đổi ${P} W = ${P/1000} kW ⇒ A = ${P/1000}·${h}·30 = <b>${+(P/1000*h*30).toFixed(1)} kWh</b>.<br><b>b)</b> Tiền điện = ${(P/1000*h*30*2200).toLocaleString("vi-VN")} đồng.`}
+    ];
+  } else if(meta.g===6){
+    const m=rInt(r,3,9);
+    tl=[
+      {pts:2.5,title:"Bài 1 (2,5 điểm) — Cân đồng hồ lò xo:",body:`Treo túi hoa quả khối lượng m = ${m} kg vào cân lò xo.<br>a) Tính trọng lượng P của túi hoa quả. (1,5đ)<br>b) Biết cứ 10 N lò xo dãn 2 cm, tính độ dãn Δl. (1,0đ)`,svg:"",sol:`<b>a)</b> P = 10·m = <b>${m*10} N</b>.<br><b>b)</b> Δl = ${m}·2 = <b>${m*2} cm</b>.`},
+      {pts:2.5,title:"Bài 2 (2,5 điểm) — Ma sát trong đời sống:",body:`Nêu 2 ví dụ lực ma sát có ích và 2 cách giảm lực ma sát có hại trên chiếc xe đạp.`,svg:"",sol:`Ma sát có ích: ma sát giữa lốp xe với mặt đường, ma sát ở má phanh. Giảm ma sát có hại: tra dầu vào xích, dùng ổ bi ở trục bánh xe.`}
+    ];
+  } else {
+    const v=pick(r,[36,54]),s=pick(r,[17,34]);
+    tl=[
+      {pts:2.5,title:"Bài 1 (2,5 điểm) — Tốc độ & An toàn giao thông:",body:`Một xe máy chạy với tốc độ ${v} km/h.<br>a) Đổi tốc độ ra m/s. (1,0đ)<br>b) Tính quãng đường xe đi được trong 20 giây. (1,5đ)`,svg:"",sol:`<b>a)</b> v = ${v}/3,6 = <b>${v/3.6} m/s</b>.<br><b>b)</b> s = v·t = ${v/3.6}·20 = <b>${v/3.6*20} m</b>.`},
+      {pts:2.5,title:"Bài 2 (2,5 điểm) — Tiếng vang thực tế:",body:`Đứng cách vách núi ${s} m và hét to (v_âm = 340 m/s). Tính thời gian nghe tiếng vang và giải thích có nghe rõ tiếng vang không.`,svg:"",sol:`t = 2·${s}/340 = <b>${+(2*s/340).toFixed(2)} s</b> ≥ 0,067 s ⇒ <b>Có nghe rõ tiếng vang!</b>`}
+    ];
+  }
+  return {code:meta.code,g:meta.g,num:meta.num,title:`Đề Thực Tiễn Vật Lý ${meta.g} · Số ${String(meta.num).padStart(2,"0")}`,mc,tl};
+}
+
+function genVariant(code,qIdx,salt){
+  const meta=EXAM_LIST.find(x=>x.code===code)||EXAM_LIST[0];
+  return genPhysicsQ(mulberry32(20269999+meta.g*100+qIdx*37+salt*997),meta.g,qIdx);
+}
+
+function buildReportCode(ex,st){
+  let mcP=0;const wrong=[];
+  ex.mc.forEach((q,i)=>{if(st.mc[i]===q.ans) mcP+=0.5;else wrong.push("C"+(i+1));});
+  const tlP=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);
+  const tail=wrong.length?`SAI:${wrong.join(",")}`:"FULL";
+  return `${ex.code}-${(mcP+tlP).toFixed(2)}D-${tail}`;
+}
+function parseReportCode(raw){
+  const m=String(raw||"").trim().toUpperCase().match(/^(VL[6789]-DE\d{2})-(\d+(?:\.\d+)?)D-(FULL|SAI:[C0-9,]+)$/);
+  if(!m) return null;
+  if(!EXAM_LIST.some(x=>x.code===m[1])) return null;
+  return {code:m[1],pts:parseFloat(m[2]),wrong:m[3]==="FULL"?[]:m[3].slice(4).split(",").filter(Boolean)};
+}
+
+const EX_CACHE={};
+const getEx=c=>EX_CACHE[c]||(EX_CACHE[c]=genExam(c));
+function getExState(c){if(!S.exams[c]) S.exams[c]={mc:{},tl:[0,0],sub:false};return S.exams[c];}
+
+function renderExams(){
+  const vis=EXAM_LIST.filter(e=>matchGrade(e.g));
+  if(!vis.some(e=>e.code===S.curEx)) S.curEx=vis[0].code;
+  $("ex-grid").innerHTML=vis.map(e=>{
+    const st=S.exams[e.code],done=!!(st&&st.sub);
+    let sub=`Lớp ${e.g}`;
+    if(done){const ex=getEx(e.code);const m=ex.mc.reduce((a,q,i)=>a+(st.mc[i]===q.ans?0.5:0),0);const t=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);sub=`${(m+t).toFixed(2)}đ`;}
+    return `<button class="ex g${e.g} ${e.code===S.curEx?"cur":""} ${done?"done":""}" data-ec="${e.code}"><b>${e.code}</b><small>${sub}</small></button>`;
+  }).join("");
+  $("ex-grid").querySelectorAll("[data-ec]").forEach(b=>b.onclick=()=>{S.curEx=b.dataset.ec;saveS();renderExams();});
+
+  const ex=getEx(S.curEx),st=getExState(S.curEx),letters=["A","B","C","D"];
+  const wrongIdx=[];let mcP=0;
+  ex.mc.forEach((q,i)=>{if(st.mc[i]===q.ans) mcP+=0.5;else wrongIdx.push(i);});
+  const tlP=(st.tl||[]).reduce((a,b)=>a+(Number(b)||0),0);
+
+  let html=`<div class="row sp" style="padding-bottom:10px;border-bottom:2px solid var(--bd)">
+    <div><span class="badge b-g${ex.g}">${ex.code} · VẬT LÝ LỚP ${ex.g}</span><h3 style="margin:5px 0 0">${ex.title}</h3></div>
+    <div class="row no-p"><button class="btn ba bsm" id="btn-open-dec">📥 Tra cứu mã Zalo</button><button class="btn bsm" id="btn-ex-rst">↻ Làm lại</button><button class="btn bsm" id="btn-ex-prt">🖨️ In A4</button></div>
+  </div>`;
+  if(st.sub){
+    const rc=buildReportCode(ex,st);
+    html+=`<div class="res-box"><div class="row sp"><div><b>🎉 KẾT QUẢ ${ex.code}:</b> Trắc nghiệm <b>${mcP.toFixed(2)}/5,00đ</b> · Tự luận <b>${tlP.toFixed(2)}/5,00đ</b> · Tổng <b>${(mcP+tlP).toFixed(2)}/10,00đ</b></div>
+      ${wrongIdx.length?`<button class="btn ba bsm no-p" id="btn-drill">🎯 Luyện lại ${wrongIdx.length} câu sai</button>`:`<span class="badge b-g6">🏆 Trắc nghiệm 10/10!</span>`}</div>
+      <div class="row mt"><span class="code-pill" id="rep-code">${rc}</span><button class="btn bp bsm no-p" id="btn-cp">📋 Sao chép mã Zalo</button></div></div>`;
+  }
+  html+=`<div class="sec-title"><span>PHẦN I. TRẮC NGHIỆM THỰC TIỄN (5,0đ — 10 câu × 0,5đ)</span></div>`;
+  ex.mc.forEach((q,i)=>{
+    const ch=st.mc[i],cls=st.sub?(ch===q.ans?"q-item ok":"q-item bad"):"q-item";
+    html+=`<div class="${cls}"><div><b>Câu ${i+1}:</b> ${q.q}</div><div class="opts">${q.opts.map((o,oi)=>{
+      let oc="opt";if(st.sub){if(oi===q.ans) oc+=" right";else if(oi===ch) oc+=" wrong";}else if(oi===ch) oc+=" sel";
+      return `<button class="${oc}" data-qi="${i}" data-oi="${oi}" ${st.sub?"disabled":""}><span class="ok-k">${letters[oi]}</span><span>${o}</span></button>`;
+    }).join("")}</div>${st.sub?`<div class="exp-box"><b>Giải thích:</b> ${q.exp}</div>`:""}</div>`;
+  });
+  html+=`<div class="sec-title"><span>PHẦN II. TỰ LUẬN THỰC TẾ (5,0đ — 2 bài)</span></div>`;
+  ex.tl.forEach((t,i)=>{
+    const v=Number(st.tl[i])||0;
+    html+=`<div class="q-item"><div class="row sp"><b>${t.title}</b><button class="btn bsm no-p" data-sol="${i}">👁 Xem / Ẩn lời giải</button></div>
+      <div class="mt">${t.body}</div>${t.svg?`<div class="svg-wrap">${t.svg}</div>`:""}
+      <div class="tl-sol" id="sol-${i}">${t.sol}</div>
+      <div class="tl-grade no-p"><span>Tự chấm Bài ${i+1}:</span><input type="range" min="0" max="${t.pts}" step="0.25" value="${v}" data-tl="${i}"><span id="tv-${i}">${v.toFixed(2)} / ${t.pts.toFixed(2)}đ</span></div></div>`;
+  });
+  if(!st.sub) html+=`<div class="row sp mt no-p"><span class="muted">Đã chọn ${Object.keys(st.mc).length}/10 câu TN.</span><button class="btn bp" id="btn-sub">✅ Nộp bài &amp; Chấm điểm</button></div>`;
+  $("ex-paper").innerHTML=html;
+
+  $("btn-ex-rst").onclick=()=>{S.exams[S.curEx]={mc:{},tl:[0,0],sub:false};saveS();renderExams();};
+  $("btn-ex-prt").onclick=()=>{document.body.classList.remove("print-stem");window.print();};
+  $("btn-open-dec").onclick=()=>{$("m-decode").classList.add("open");$("dec-in").focus();};
+  $("ex-paper").querySelectorAll("[data-qi]").forEach(b=>b.onclick=()=>{if(st.sub) return;st.mc[+b.dataset.qi]=+b.dataset.oi;saveS();renderExams();});
+  $("ex-paper").querySelectorAll("[data-sol]").forEach(b=>b.onclick=()=>$("sol-"+b.dataset.sol).classList.toggle("open"));
+  $("ex-paper").querySelectorAll("[data-tl]").forEach(inp=>inp.oninput=()=>{const i=+inp.dataset.tl;st.tl[i]=parseFloat(inp.value);$("tv-"+i).textContent=`${st.tl[i].toFixed(2)} / ${ex.tl[i].pts.toFixed(2)}đ`;saveS();if(st.sub){$("rep-code").textContent=buildReportCode(ex,st);renderExams();}});
+  const sb=$("btn-sub");if(sb) sb.onclick=()=>{st.sub=true;saveS();renderExams();toast(`🎉 Đã nộp ${ex.code}!`);};
+  const cp=$("btn-cp");if(cp) cp.onclick=()=>copyText($("rep-code").textContent);
+  const dr=$("btn-drill");if(dr) dr.onclick=()=>openDrill(ex.code,wrongIdx);
+}
+
+let drSt={code:"",list:[],pos:0,salt:0,curQ:null};
+function openDrill(code,list){drSt={code,list,pos:0,salt:0,curQ:getEx(code).mc[list[0]]};$("m-drill").classList.add("open");renderDrill();}
+function renderDrill(){
+  const {code,list,pos,curQ}=drSt,qi=list[pos],letters=["A","B","C","D"];
+  $("m-drill-body").innerHTML=`<div class="row sp" style="margin-bottom:10px"><span class="badge">Câu sai ${pos+1}/${list.length} (Gốc: Câu ${qi+1})</span><button class="btn ba bsm" id="dr-var">✨ Sinh biến thể số liệu mới</button></div>
+    <div class="q-item"><div>${curQ.q}</div><div class="opts">${curQ.opts.map((o,i)=>`<button class="opt" data-di="${i}"><span class="ok-k">${letters[i]}</span><span>${o}</span></button>`).join("")}</div><div id="dr-fb" class="exp-box" style="display:none"></div></div>
+    <div class="row sp mt"><button class="btn bsm" id="dr-p" ${pos===0?"disabled":""}>← Câu trước</button><button class="btn bp bsm" id="dr-n" ${pos>=list.length-1?"disabled":""}>Câu tiếp →</button></div>`;
+  $("m-drill-body").querySelectorAll("[data-di]").forEach(b=>b.onclick=()=>{const oi=+b.dataset.di;$("m-drill-body").querySelectorAll("[data-di]").forEach((x,i)=>{x.disabled=true;if(i===curQ.ans) x.classList.add("right");else if(i===oi) x.classList.add("wrong");});const fb=$("dr-fb");fb.style.display="block";fb.innerHTML=(oi===curQ.ans?"<b>✅ Chính xác!</b> ":"<b>❌ Chưa đúng!</b> ")+curQ.exp;});
+  $("dr-var").onclick=()=>{drSt.salt++;drSt.curQ=genVariant(code,qi,drSt.salt);renderDrill();toast("✨ Đã sinh biến thể số liệu mới!");};
+  $("dr-p").onclick=()=>{if(pos>0){drSt.pos--;drSt.salt=0;drSt.curQ=getEx(code).mc[list[drSt.pos]];renderDrill();}};
+  $("dr-n").onclick=()=>{if(pos<list.length-1){drSt.pos++;drSt.salt=0;drSt.curQ=getEx(code).mc[list[drSt.pos]];renderDrill();}};
+}
+
+/* =========================================================================
+   PHÂN HỆ 3: ZERO-G (40 THẺ BẪY VẬT LÝ ĐỜI SỐNG)
+   ========================================================================= */
+let zg={raf:null,paused:false,score:0,combo:1,items:[],selId:null,drag:null};
+function renderZgDecks(){
+  $("zg-decks").innerHTML=ZG_DECKS.map(d=>`<button class="tc-b ${d.id===S.zgDeck?"on":""}" data-dk="${d.id}">${d.name}</button>`).join("");
+  $("zg-decks").querySelectorAll("[data-dk]").forEach(b=>b.onclick=()=>{S.zgDeck=+b.dataset.dk;saveS();initZeroG();});
+}
+function updateZgHud(){$("zg-score").textContent=`Điểm: ${zg.score}`;$("zg-combo").textContent=`Combo: x${zg.combo}`;$("zg-left").textContent=`Còn lại: ${zg.items.length} thẻ`;}
+function stopZeroG(){if(zg.raf){cancelAnimationFrame(zg.raf);zg.raf=null;}}
+function initZeroG(){
+  stopZeroG();renderZgDecks();
+  const arena=$("zg-arena");arena.querySelectorAll(".zg-card").forEach(e=>e.remove());
+  zg.paused=false;zg.score=0;zg.combo=1;zg.items=[];zg.selId=null;zg.drag=null;
+  $("zg-pause").textContent="⏸ Tạm dừng";
+  const W=arena.clientWidth||760,H=arena.clientHeight||440,deck=ZG_DECKS[S.zgDeck]||ZG_DECKS[0];
+  deck.cards.forEach((c,i)=>{
+    const el=document.createElement("div");el.className="zg-card";el.textContent=c.q;
+    const item={id:i,card:c,el,x:Math.min(Math.max(12,20+(i%3)*Math.max(170,(W-240)/2.5)+Math.random()*20),Math.max(20,W-225)),y:Math.min(Math.max(12,18+Math.floor(i/3)*76+Math.random()*14),Math.max(20,H-170)),vx:(Math.random()>0.5?1:-1)*(0.45+Math.random()*0.6),vy:(Math.random()>0.5?1:-1)*(0.35+Math.random()*0.5)};
+    el.style.left=item.x+"px";el.style.top=item.y+"px";
+    el.onpointerdown=e=>{e.preventDefault();zg.selId=item.id;zg.items.forEach(it=>it.el.classList.toggle("sel",it.id===item.id));el.classList.add("drag");el.setPointerCapture(e.pointerId);const r=arena.getBoundingClientRect();zg.drag={item,ox:e.clientX-r.left-item.x,oy:e.clientY-r.top-item.y};};
+    el.onpointermove=e=>{if(!zg.drag||zg.drag.item!==item) return;const r=arena.getBoundingClientRect();item.x=Math.max(6,Math.min(r.width-el.offsetWidth-6,e.clientX-r.left-zg.drag.ox));item.y=Math.max(6,Math.min(r.height-el.offsetHeight-6,e.clientY-r.top-zg.drag.oy));el.style.left=item.x+"px";el.style.top=item.y+"px";const inZ=item.y+el.offsetHeight>r.height-78,isL=(item.x+el.offsetWidth/2)<r.width/2;$("gate-ok").classList.toggle("hot",inZ&&isL);$("gate-bad").classList.toggle("hot",inZ&&!isL);};
+    const endD=()=>{if(!zg.drag||zg.drag.item!==item) return;el.classList.remove("drag");const r=arena.getBoundingClientRect();const inZ=item.y+el.offsetHeight>r.height-78,isL=(item.x+el.offsetWidth/2)<r.width/2;$("gate-ok").classList.remove("hot");$("gate-bad").classList.remove("hot");zg.drag=null;if(inZ) judgeZeroG(item,isL);};
+    el.onpointerup=endD;el.onpointercancel=endD;arena.appendChild(el);zg.items.push(item);
+  });
+  if(zg.items.length){zg.selId=zg.items[0].id;zg.items[0].el.classList.add("sel");}
+  updateZgHud();$("zg-fb").className="zg-fb";$("zg-fb").textContent=`🚀 Đã nạp ${deck.name} (10 thẻ). Kéo thả hoặc bấm nút phân loại!`;
+  if(S.view==="zerog") loopZeroG();
+}
+function judgeZeroG(item,choseTrue){
+  const fb=$("zg-fb");
+  if(item.card.ok===choseTrue){const gain=100*zg.combo;zg.score+=gain;zg.combo=Math.min(5,zg.combo+1);item.el.remove();zg.items=zg.items.filter(x=>x.id!==item.id);zg.selId=zg.items.length?zg.items[0].id:null;if(zg.selId!==null) zg.items[0].el.classList.add("sel");fb.className="zg-fb ok";fb.textContent=`✅ +${gain}đ (Combo x${zg.combo})! ${item.card.exp}`;}
+  else{zg.score=Math.max(0,zg.score-30);zg.combo=1;item.y=Math.max(20,item.y-120);item.vy=-1.5;item.vx=(Math.random()>0.5?1:-1)*1.2;fb.className="zg-fb bad";fb.textContent=`⚠️ Sai cổng (-30đ, reset Combo)! ${item.card.exp}`;}
+  updateZgHud();
+}
+function loopZeroG(){
+  if(S.view!=="zerog"){stopZeroG();return;}
+  if(!zg.paused){
+    const arena=$("zg-arena"),W=arena.clientWidth||760,H=arena.clientHeight||440,maxY=H-86;
+    for(const it of zg.items){if(zg.drag&&zg.drag.item===it) continue;const cw=it.el.offsetWidth||200,ch=it.el.offsetHeight||68;it.x+=it.vx;it.y+=it.vy;if(it.x<8){it.x=8;it.vx=Math.abs(it.vx);}if(it.x+cw>W-8){it.x=W-cw-8;it.vx=-Math.abs(it.vx);}if(it.y<8){it.y=8;it.vy=Math.abs(it.vy);}if(it.y+ch>maxY){it.y=maxY-ch;it.vy=-Math.abs(it.vy);}it.el.style.left=it.x+"px";it.el.style.top=it.y+"px";}
+  }
+  zg.raf=requestAnimationFrame(loopZeroG);
+}
+
+/* =========================================================================
+   PHÂN HỆ 4: 8 DỰ ÁN STEM VẬT LIỆU 0 ĐỒNG (CHUẨN CV 5512)
+   ========================================================================= */
+function svgStem(t){
+  const map={
+    sub:`<rect x="65" y="42" width="170" height="50" rx="22" fill="var(--pl)" stroke="var(--p)" stroke-width="2.4"/><line x1="235" y1="67" x2="310" y2="26" stroke="var(--ac)" stroke-width="3"/><text x="150" y="72" fill="var(--in)" font-size="12" font-weight="800" text-anchor="middle">Chai nhựa + Ống tiêm khí</text>`,
+    thermos:`<rect x="115" y="18" width="130" height="90" rx="14" fill="var(--s3)" stroke="var(--in)" stroke-width="2"/><rect x="135" y="28" width="90" height="70" rx="10" fill="var(--al)" stroke="var(--ac)" stroke-width="2"/><text x="180" y="67" fill="var(--in)" font-size="11.5" font-weight="800" text-anchor="middle">Giấy bạc + Xốp</text>`,
+    proj:`<rect x="35" y="24" width="190" height="78" rx="8" fill="var(--s3)" stroke="var(--in)" stroke-width="2"/><ellipse cx="225" cy="63" rx="8" ry="26" fill="var(--pl)" stroke="var(--p)" stroke-width="2.4"/><line x1="233" y1="50" x2="340" y2="28" stroke="var(--ac)" stroke-width="2"/><line x1="233" y1="76" x2="340" y2="98" stroke="var(--ac)" stroke-width="2"/><text x="125" y="67" fill="var(--in)" font-size="11.5" font-weight="800" text-anchor="middle">Hộp giày + ĐT + Kính lúp</text>`,
+    dimmer:`<rect x="45" y="54" width="260" height="14" rx="4" fill="var(--in)"/><circle cx="175" cy="61" r="9" fill="var(--ac)"/><text x="175" y="34" fill="var(--p)" font-size="12" font-weight="800" text-anchor="middle">Con trượt trên ruột bút chì 2B (R ~ l)</text>`,
+    car:`<rect x="85" y="42" width="160" height="30" rx="6" fill="var(--pl)" stroke="var(--p)" stroke-width="2"/><circle cx="115" cy="78" r="16" fill="var(--ac)"/><circle cx="215" cy="78" r="16" fill="var(--ac)"/><text x="165" y="61" fill="var(--in)" font-size="11.5" font-weight="800" text-anchor="middle">Xe dây chun / bóng bay</text>`,
+    spring:`<line x1="180" y1="16" x2="180" y2="78" stroke="var(--p)" stroke-width="4" stroke-dasharray="6,3"/><rect x="150" y="78" width="60" height="26" rx="5" fill="var(--ac)"/><text x="180" y="95" fill="#fff" font-size="11" font-weight="800" text-anchor="middle">Móc treo</text>`,
+    sound:`<rect x="90" y="20" width="180" height="84" rx="10" fill="var(--s3)" stroke="var(--in)" stroke-width="2.2"/><rect x="108" y="34" width="144" height="56" rx="6" fill="var(--al)" stroke="var(--ac)" stroke-dasharray="4,3"/><text x="180" y="66" fill="var(--in)" font-size="11.5" font-weight="800" text-anchor="middle">Vỉ trứng + Mút tiêu âm</text>`,
+    peri:`<polyline points="120,24 120,96 240,96" fill="none" stroke="var(--in)" stroke-width="22" stroke-linejoin="round"/><line x1="106" y1="34" x2="134" y2="16" stroke="var(--p)" stroke-width="4"/><line x1="226" y1="106" x2="254" y2="86" stroke="var(--p)" stroke-width="4"/><text x="180" y="20" fill="var(--p)" font-size="11.5" font-weight="800" text-anchor="middle">2 Gương song song 45°</text>`
+  };
+  return `<svg viewBox="0 0 360 120" width="360" height="120">${map[t]||""}</svg>`;
+}
+
+function renderStems(){
+  const list=STEMS.filter(s=>matchGrade(s.g));
+  $("stem-grid").innerHTML=list.map(s=>`
+    <article class="stem-card" id="stem-c-${s.id}">
+      <div class="row sp">
+        <span class="badge b-g${s.g}">STEM Lớp ${s.g} · Chuẩn CV 5512</span>
+        <button class="btn bp bsm no-p" data-pstem="${s.id}">🖨️ In phiếu giao việc STEM</button>
+      </div>
+      <h3 style="margin:0">${s.title}</h3>
+      <div><b>🎯 Bài toán thực tế:</b> ${s.prob}</div>
+      <div><b>♻️ Vật liệu 0 đồng:</b> ${s.mats.join(" · ")}</div>
+      <div class="svg-wrap">${svgStem(s.svgType)}</div>
+      <table class="rub-tbl"><tr><th>Tiêu chí đánh giá (Rubric 100 điểm)</th><th style="width:76px;text-align:center">Điểm</th></tr>
+        ${s.rubric.map(r=>`<tr><td>${r[0]}</td><td style="text-align:center"><b>${r[1]}</b></td></tr>`).join("")}
+      </table>
+    </article>`).join("");
+  $("stem-grid").querySelectorAll("[data-pstem]").forEach(b=>b.onclick=()=>{
+    const id=+b.dataset.pstem;
+    document.querySelectorAll(".stem-card").forEach(c=>c.classList.toggle("printing",c.id==="stem-c-"+id));
+    document.body.classList.add("print-stem");
+    window.print();
+    setTimeout(()=>document.body.classList.remove("print-stem"),300);
+  });
+}
+
+/* ---------- NAVIGATION & INIT ---------- */
+function setView(v){
+  S.view=v;saveS();
+  document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+  document.querySelectorAll(".nb").forEach(b=>b.classList.toggle("on",b.dataset.v===v));
+  if(v==="zerog"){if(!zg.items.length) initZeroG();else if(!zg.raf) loopZeroG();}
+  else stopZeroG();
+}
+function setGrade(g){
+  S.grade=g;saveS();
+  document.querySelectorAll(".gp").forEach(b=>b.classList.toggle("on",b.dataset.g===g));
+  renderLabs();renderExams();renderStems();
+}
+function applyTheme(){
+  document.documentElement.classList.toggle("dark",!!S.dark);
+  document.documentElement.classList.toggle("tv",!!S.tv);
+  $("btn-dark").textContent=S.dark?"☀️":"🌙";
+  $("btn-tv").classList.toggle("on",!!S.tv);
+}
+function init(){
+  loadS();applyTheme();
+  document.querySelectorAll(".gp").forEach(b=>b.onclick=()=>setGrade(b.dataset.g));
+  document.querySelectorAll(".nb").forEach(b=>b.onclick=()=>setView(b.dataset.v));
+  $("btn-dark").onclick=()=>{S.dark=!S.dark;saveS();applyTheme();};
+  $("btn-tv").onclick=()=>{S.tv=!S.tv;saveS();applyTheme();toast(S.tv?"📺 Chế độ Smart Tivi (20px)":"Cỡ chữ tiêu chuẩn (16px)");};
+  $("zg-pause").onclick=()=>{zg.paused=!zg.paused;$("zg-pause").textContent=zg.paused?"▶ Tiếp tục":"⏸ Tạm dừng";};
+  $("zg-reset").onclick=()=>initZeroG();
+  $("zg-send-ok").onclick=()=>{const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];if(it) judgeZeroG(it,true);};
+  $("zg-send-bad").onclick=()=>{const it=zg.items.find(x=>x.id===zg.selId)||zg.items[0];if(it) judgeZeroG(it,false);};
+  document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$(b.dataset.close).classList.remove("open"));
+  $("dec-go").onclick=()=>{
+    const r=parseReportCode($("dec-in").value),out=$("dec-out");
+    if(!r){out.innerHTML=`<div class="lab-q">❌ Mã không hợp lệ! Ví dụ: <code>VL8-DE01-8.50D-SAI:C3,C7</code></div>`;return;}
+    out.innerHTML=`<div class="res-box"><b>✅ Đã giải mã: ${r.code}</b><br>• Điểm số: <b>${r.pts.toFixed(2)}/10,00đ</b> · Câu sai: <b>${r.wrong.length?r.wrong.join(", "):"Không có!"}</b><div class="mt"><button class="btn bp bsm" id="dec-j">🚀 Mở ngay ${r.code}</button></div></div>`;
+    $("dec-j").onclick=()=>{$("m-decode").classList.remove("open");S.grade="all";S.curEx=r.code;saveS();setGrade("all");setView("exam");};
+  };
+  setGrade(S.grade||"89");
+  setView(S.view||"labs");
+}
+window.__VL69__={LABS,STEMS,ZG_DECKS,EXAM_LIST,genExam,genVariant,buildReportCode,parseReportCode};
+init();
+})();
+</script>
+</body>
+</html>
