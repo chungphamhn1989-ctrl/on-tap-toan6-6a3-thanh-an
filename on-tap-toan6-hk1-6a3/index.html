@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=2,viewport-fit=cover">
-<meta name="description" content="Ôn tập Cuối HK1 Toán 6 (2026–2027) lớp 6A3 Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình — SGK Kết nối tri thức với cuộc sống. 30 đề thi thử chuẩn ma trận, ôn 5 chương kèm 5 phòng thí nghiệm SVG và trạm săn bẫy phi trọng lực Zero-G chạy Offline 100%.">
-<title>Ôn Tập Cuối HK1 Toán 6 · 6A3 THCS Thành An (2026–2027)</title>
+<meta name="description" content="Ôn tập Cuối HK1 Toán 6 V3 (2026–2027) lớp 6A3 Trường THCS Thành An, Phường Trường Thi, Tỉnh Ninh Bình — SGK Kết nối tri thức. Bộ V3 mới gồm 30 đề thi thử mức độ Khá – Giỏi chuẩn Ma trận sửa đổi 14/12 (Sở GDĐT Ninh Bình · Cụm CM số 02), giữ nguyên 30 đề cơ bản V1–V2, 5 chương SGK, 5 phòng thí nghiệm SVG và trạm săn bẫy Zero-G chạy Offline 100%.">
+<title>Ôn Tập Cuối HK1 Toán 6 · V3 Khá – Giỏi · 6A3 THCS Thành An (2026–2027)</title>
 <style>
 /* =========================================================================
    DESIGN SYSTEM V2 — 3 ANTI-GLARE WEATHER THEMES · SMART TV 26PX · MOBILE 48PX
@@ -245,7 +245,26 @@ html[data-theme="night"] .ib.on{color:#0F172A}
 .stitle{margin:0 0 10px;font-size:1.1em;font-weight:800;letter-spacing:-.01em}
 .mtitle{margin:6px 0 4px;font-size:1.22em;font-weight:800;letter-spacing:-.01em;line-height:1.28}
 
-/* MODULE 1: 30 EXAMS */
+/* MODULE 1: 30 EXAMS (V3 KHÁ – GIỎI + V1–V2 CƠ BẢN) */
+.bkbar{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  margin-bottom:12px;padding-bottom:12px;border-bottom:1.5px solid var(--bd);
+}
+.bkb{
+  flex:1 1 240px;border:1.5px solid var(--bd);background:var(--s2);color:var(--in);
+  padding:9px 13px;border-radius:10px;font-weight:800;font-size:.88em;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;
+  transition:border-color .14s;
+}
+.bkb:hover{border-color:var(--p)}
+.bkb.on{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.16)}
+html[data-theme="night"] .bkb.on{color:#07141d}
+.bktag{
+  font-size:.76em;font-weight:800;padding:2px 8px;border-radius:99px;
+  background:var(--ac);color:#fff;
+}
+html[data-theme="night"] .bktag{color:#0F172A}
+.bkb.on .bktag{background:rgba(255,255,255,.22);color:inherit}
 .prog-strip{
   margin-top:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
   font-size:.82em;color:var(--mu);
@@ -525,7 +544,8 @@ footer{
   .fgrp{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:4px}
   .sb{min-height:48px;min-width:48px;padding:6px 4px;font-size:.8em}
   .ib{min-height:48px;min-width:48px;padding:8px 10px}
-  .btn,.bs,.fb,.st-b,.tc-b{min-height:48px;min-width:48px;padding:10px 12px}
+  .btn,.bs,.fb,.st-b,.tc-b,.bkb{min-height:48px;min-width:48px;padding:10px 12px}
+  .bkbar{gap:8px}
   .tli{min-height:44px;display:flex;align-items:center}
   .opt{min-height:50px;padding:11px 12px}
   .opts{gap:10px}
@@ -590,8 +610,8 @@ footer{
     <div class="brand">
       <div class="bmark" aria-hidden="true">6A3</div>
       <div>
-        <h1>Ôn Tập Cuối HK1 Toán 6 · 6A3 THCS Thành An</h1>
-        <small>P. Trường Thi, Ninh Bình · KNTT 2026–2027 · Offline 100%</small>
+        <h1>Ôn Tập Cuối HK1 Toán 6 · V3 · 6A3 THCS Thành An</h1>
+        <small>P. Trường Thi, Ninh Bình · Ma trận 14/12 (2026–2027) · Offline 100%</small>
       </div>
     </div>
     <nav class="nav" aria-label="3 phân hệ chính">
@@ -623,6 +643,10 @@ footer{
   <!-- PHÂN HỆ 1: 30 ĐỀ THI THỬ -->
   <section class="view on" id="v-exams">
     <div class="card no-p">
+      <div class="bkbar" role="group" aria-label="Chọn bộ 30 đề thi thử">
+        <button type="button" class="bkb on" data-bk="v3" aria-pressed="true">🌟 Bộ V3: 30 Đề Khá – Giỏi <span class="bktag">Mới · Ma trận 14/12</span></button>
+        <button type="button" class="bkb" data-bk="v1" aria-pressed="false">📘 Bộ V1–V2: 30 Đề Cơ bản</button>
+      </div>
       <div class="row btw">
         <div class="row">
           <button type="button" class="fb on" data-f="all">Tất cả 30 đề</button>
@@ -636,7 +660,7 @@ footer{
         </div>
       </div>
       <div class="prog-strip">
-        <span>Tiến độ 30 đề (<strong>30% NB · 30% TH · 40% VD</strong>):</span>
+        <span id="pbarLabel">Tiến độ 30 đề V3 Khá – Giỏi (<strong>30% NB · 30% TH · 40% VD · Ma trận 14/12</strong>):</span>
         <div class="pbar"><div class="pbar-fill" id="pbarFill" style="width:0%"></div></div>
         <strong id="pbarText">0/30 đã nộp</strong>
       </div>
@@ -645,7 +669,7 @@ footer{
 
     <div class="print-banner" id="printBanner">
       <div><strong>TRƯỜNG THCS THÀNH AN — LỚP 6A3</strong><br>Phường Trường Thi, Tỉnh Ninh Bình · Năm học 2026–2027</div>
-      <div style="text-align:right"><strong>ĐỀ ÔN TẬP CUỐI HỌC KÌ I — MÔN TOÁN 6</strong><br>Thời gian: 90 phút · Họ tên HS: ......................................</div>
+      <div style="text-align:right"><strong id="pbTit">ĐỀ ÔN TẬP CUỐI HỌC KÌ I — TOÁN 6 (V3 KHÁ – GIỎI)</strong><br>Thời gian: 90 phút · Họ tên HS: ......................................</div>
     </div>
 
     <div class="card" id="ehost"></div>
@@ -726,12 +750,14 @@ footer{
 /* ===== 1. DOM, STORAGE & UTILITY HELPERS ===== */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const SK="toan6_6a3_thanhan_2026_v1";
-const S=(()=>{try{return JSON.parse(localStorage.getItem(SK))||{e:{},p:{}}}catch{return{e:{},p:{}}}})();
-if(!S.e)S.e={};if(!S.p)S.p={};
-/* Di cư cấu hình V1 → V2 (Zero-Regression) */
+const S=(()=>{try{return JSON.parse(localStorage.getItem(SK))||{e:{},e3:{},p:{}}}catch{return{e:{},e3:{},p:{}}}})();
+if(!S.e)S.e={};if(!S.e3)S.e3={};if(!S.p)S.p={};
+/* Di cư cấu hình V1/V2 → V3 (Zero-Regression) */
 if(!S.p.th)S.p.th=S.p.dk?"night":"sun";
 if(!S.p.fs)S.p.fs=S.p.tv?"tv":"md";
 if(typeof S.p.snd!=="boolean")S.p.snd=false;
+if(!["v3","v1"].includes(S.p.bk))S.p.bk="v3";
+if(!S.p.le3)S.p.le3=1;
 const save=()=>{try{localStorage.setItem(SK,JSON.stringify(S))}catch{}};
 
 let tT=0;
@@ -903,7 +929,8 @@ function drawCertificate(cv,rawName,ex,st){
   ctx.restore();
 
   ctx.fillStyle="#334155";ctx.font="700 21px system-ui,'Segoe UI',Arial,sans-serif";
-  ctx.fillText("CHỨNG NHẬN HOÀN THÀNH XUẤT SẮC ÔN TẬP CUỐI HỌC KÌ I — MÔN TOÁN 6",W/2,306);
+  const isV3=ex.bank==="v3";
+  ctx.fillText(isV3?"CHỨNG NHẬN HOÀN THÀNH XUẤT SẮC BỘ V3 KHÁ – GIỎI CUỐI HK1 — TOÁN 6":"CHỨNG NHẬN HOÀN THÀNH XUẤT SẮC ÔN TẬP CUỐI HỌC KÌ I — MÔN TOÁN 6",W/2,306);
 
   ctx.fillStyle="#475569";ctx.font="italic 24px Georgia,'Times New Roman',serif";
   ctx.fillText("Trân trọng khen tặng em:",W/2,364);
@@ -931,7 +958,7 @@ function drawCertificate(cv,rawName,ex,st){
   ctx.restore();
 
   ctx.fillStyle="#111827";ctx.font="800 25px system-ui,'Segoe UI',Arial,sans-serif";
-  ctx.fillText(`Đã hoàn thành xuất sắc Đề thi thử số ${p2(ex.id)}  (Mã: ${ex.code})`,W/2,562);
+  ctx.fillText(isV3?`Đã hoàn thành xuất sắc Đề Khá – Giỏi số ${p2(ex.id)}  (Mã: ${ex.code})`:`Đã hoàn thành xuất sắc Đề thi thử số ${p2(ex.id)}  (Mã: ${ex.code})`,W/2,562);
   const scLine=tl>0
     ?`Trắc nghiệm: ${st.sc.toFixed(2).replace(".",",")}/2,00đ  ·  Tự luận: ${tl.toFixed(2).replace(".",",")}/8,00đ  ·  Tổng: ${tot.toFixed(2).replace(".",",")}/10,00đ`
     :`Thành tích: Đạt tuyệt đối 8/8 câu Trắc nghiệm (${st.sc.toFixed(2).replace(".",",")}/2,00đ)`;
@@ -945,7 +972,7 @@ function drawCertificate(cv,rawName,ex,st){
   ctx.lineWidth=1.8;ctx.beginPath();ctx.arc(0,0,59,0,Math.PI*2);ctx.stroke();
   ctx.fillStyle="#B91C1C";ctx.font="900 21px system-ui,Arial,sans-serif";ctx.fillText("LỚP 6A3",0,-13);
   ctx.font="800 11px system-ui,Arial,sans-serif";ctx.fillText("THCS THÀNH AN",0,8);
-  ctx.fillStyle="#D97706";ctx.font="800 11.5px system-ui,Arial,sans-serif";ctx.fillText("★ XUẤT SẮC ★",0,28);
+  ctx.fillStyle="#D97706";ctx.font="800 11.5px system-ui,Arial,sans-serif";ctx.fillText(isV3?"★ KHÁ – GIỎI ★":"★ XUẤT SẮC ★",0,28);
   ctx.restore();
 
   /* Ngày hoàn thành & chữ ký đồng hành (phải) */
@@ -959,7 +986,8 @@ function drawCertificate(cv,rawName,ex,st){
 
 function openCertModal(ex,st){
   const initNm=(S.p.nm||"").replace(/"/g,"&quot;");
-  modal(`🏆 Giấy Khen 6A3 — Đề số ${p2(ex.id)}`,`
+  const lbl=ex.bank==="v3"?`Đề Khá – Giỏi số ${p2(ex.id)}`:`Đề số ${p2(ex.id)}`;
+  modal(`🏆 Giấy Khen 6A3 — ${lbl}`,`
     <p class="mu" style="margin-top:0">Nhập họ tên học sinh để tự động in lên Giấy khen điện tử (1200×850px) và tải ảnh PNG chất lượng cao.</p>
     <div class="row" style="margin-bottom:12px">
       <input id="certName" class="sin" type="text" maxlength="60" value="${initNm}" placeholder="Nhập họ và tên học sinh (VD: Nguyễn Minh An)..." aria-label="Họ và tên học sinh">
@@ -980,7 +1008,7 @@ function openCertModal(ex,st){
     try{
       const slug=normVi(inp.value.trim()||"hoc-sinh-6a3").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"hoc-sinh-6a3";
       const a=document.createElement("a");
-      a.download=`Giay-Khen-6A3-DE${p2(ex.id)}-${slug}.png`;
+      a.download=`Giay-Khen-${ex.code}-${slug}.png`;
       a.href=cv.toDataURL("image/png");
       document.body.appendChild(a);a.click();document.body.removeChild(a);
       SFX.ting();
@@ -1268,10 +1296,401 @@ function genExam(id){
   ]};
 }
 
-/* ===== 4. MODULE 1 UI: 30 EXAMS, TIMER, RUBRIC, DRILL & SYNC ===== */
-let curId=S.p.le||1,curF="all",curEx=null,tInt=null,tRun=false,gridCol=false;
+/* ===== 3B. V3 KHÁ – GIỎI 30-EXAM GENERATOR (MA TRẬN SỬA ĐỔI 14/12 · SEED 20261214 + id*9973) ===== */
+function svgB5V3(kind,p){
+  if(kind===0){
+    const{L,W,w}=p,sc=Math.min(250/L,126/W),rw=Math.round(L*sc),rh=Math.round(W*sc),pw=Math.max(16,Math.round(w*sc));
+    const x0=Math.round((380-rw)/2),y0=28,px=x0+Math.round((rw-pw)/2),py=y0+Math.round((rh-pw)/2);
+    return`<svg viewBox="0 0 380 212" width="380" height="212" role="img" aria-label="Sân HCN dài ${L}m rộng ${W}m có 2 lối đi chữ thập rộng ${w}m"><rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" fill="rgba(22,163,74,.14)" stroke="var(--in)" stroke-width="2"/><rect x="${x0}" y="${py}" width="${rw}" height="${pw}" fill="rgba(234,88,12,.22)" stroke="var(--ac)" stroke-width="1.6"/><rect x="${px}" y="${y0}" width="${pw}" height="${rh}" fill="rgba(234,88,12,.22)" stroke="var(--ac)" stroke-width="1.6"/><rect x="${px}" y="${py}" width="${pw}" height="${pw}" fill="rgba(200,30,30,.28)" stroke="var(--dg)" stroke-width="1.8" stroke-dasharray="3 2"/>${tx(x0-12,y0+4,"A")}${tx(x0+rw+5,y0+4,"B")}${tx(x0+rw+5,y0+rh+6,"C")}${tx(x0-12,y0+rh+6,"D")}<text x="${px+pw/2}" y="${y0-8}" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ac)">${w} m</text><text x="${x0+rw+18}" y="${py+pw/2+4}" text-anchor="start" font-size="11.5" font-weight="700" fill="var(--ac)">${w} m</text><text x="${x0+rw/2}" y="${y0+rh+24}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Chiều dài AB = ${L} m</text><text x="${x0-8}" y="${y0+rh/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--p)">${W} m</text><text x="190" y="203" text-anchor="middle" font-size="11.5" fill="var(--mu)">Hai lối đi chữ thập rộng ${w} m (phần giao ${w}×${w} m²)</text></svg>`;
+  }
+  if(kind===1){
+    const{L,W,a,b,g}=p,sc=Math.min(240/L,122/W),rw=Math.round(L*sc),rh=Math.round(W*sc),aw=Math.round(a*sc),bh=Math.round(b*sc),gw=Math.max(22,Math.round(g*sc));
+    const x0=Math.round((380-rw)/2),y0=28,xCut=x0+rw-aw,yCut=y0+bh,gx=x0+Math.round((rw-gw)/2);
+    return`<svg viewBox="0 0 380 212" width="380" height="212" role="img" aria-label="Mảnh đất chữ L bao ngoài ${L}m×${W}m khoét góc ${a}m×${b}m chừa cổng ${g}m"><rect x="${xCut}" y="${y0}" width="${aw}" height="${bh}" fill="none" stroke="var(--mu)" stroke-width="1.4" stroke-dasharray="4 3"/><polygon points="${x0},${y0} ${xCut},${y0} ${xCut},${yCut} ${x0+rw},${yCut} ${x0+rw},${y0+rh} ${x0},${y0+rh}" fill="rgba(15,118,110,.18)" stroke="var(--p)" stroke-width="2.2"/><line x1="${gx}" y1="${y0+rh}" x2="${gx+gw}" y2="${y0+rh}" stroke="var(--ac)" stroke-width="5" stroke-linecap="round"/><text x="${(x0+xCut)/2}" y="${y0-8}" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--in)">${L-a} m</text><text x="${(xCut+x0+rw)/2}" y="${y0-8}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--mu)">(${a} m)</text><text x="${x0+rw+7}" y="${(y0+yCut)/2+4}" font-size="11" font-weight="700" fill="var(--mu)">(${b} m)</text><text x="${x0+rw+7}" y="${(yCut+y0+rh)/2+4}" font-size="11.5" font-weight="700" fill="var(--in)">${W-b} m</text><text x="${x0-8}" y="${y0+rh/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--p)">${W} m</text><text x="${x0+rw/2}" y="${y0+rh+24}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Đáy dưới = ${L} m (Cổng ${g} m)</text><text x="190" y="203" text-anchor="middle" font-size="11.5" fill="var(--mu)">Mảnh đất hình chữ L (khoét góc ${a} m × ${b} m)</text></svg>`;
+  }
+  if(kind===2){
+    const{L,W,d1,d2}=p,sc=Math.min(250/L,126/W),rw=Math.round(L*sc),rh=Math.round(W*sc),dw1=Math.round(d1*sc),dw2=Math.round(d2*sc);
+    const x0=Math.round((380-rw)/2),y0=28,cx=x0+rw/2,cy=y0+rh/2;
+    return`<svg viewBox="0 0 380 212" width="380" height="212" role="img" aria-label="Sân HCN ${L}m×${W}m có bồn hoa hình thoi đường chéo ${d1}m và ${d2}m"><rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" fill="rgba(148,163,184,.16)" stroke="var(--in)" stroke-width="2"/><polygon points="${cx},${cy-dw2/2} ${cx+dw1/2},${cy} ${cx},${cy+dw2/2} ${cx-dw1/2},${cy}" fill="rgba(15,118,110,.26)" stroke="var(--p)" stroke-width="2.2"/><line x1="${cx-dw1/2}" y1="${cy}" x2="${cx+dw1/2}" y2="${cy}" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="4 3"/><line x1="${cx}" y1="${cy-dw2/2}" x2="${cx}" y2="${cy+dw2/2}" stroke="var(--ac)" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="${cx}" y="${cy-8}" width="8" height="8" fill="none" stroke="var(--ac)" stroke-width="1.2"/><text x="${cx+10}" y="${cy-dw2/2-5}" font-size="11.5" font-weight="700" fill="var(--ac)">d₂=${d2}m</text><text x="${cx+dw1/2+4}" y="${cy+4}" font-size="11.5" font-weight="700" fill="var(--ac)">d₁=${d1}m</text><text x="${cx}" y="${y0+rh+24}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Sân HCN dài ${L} m</text><text x="${x0-8}" y="${cy+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--p)">${W} m</text><text x="190" y="203" text-anchor="middle" font-size="11.5" fill="var(--mu)">Bồn hoa hình thoi (d₁ = ${d1} m, d₂ = ${d2} m)</text></svg>`;
+  }
+  const{L,a,h1,h2,s}=p,H=h1+h2,sc=Math.min(240/L,122/H),rw=Math.round(L*sc),aw=Math.round(a*sc),rh1=Math.round(h1*sc),rh2=Math.round(h2*sc);
+  const x0=Math.round((380-rw)/2),yTop=30,yMid=yTop+rh2,yBot=yMid+rh1,xa=x0+Math.round((rw-aw)/2);
+  return`<svg viewBox="0 0 380 212" width="380" height="212" role="img" aria-label="Hình ghép HCN ${L}m×${h1}m và hình thang cân đáy nhỏ ${a}m cao ${h2}m cạnh bên ${s}m"><rect x="${x0}" y="${yMid}" width="${rw}" height="${rh1}" fill="rgba(15,118,110,.17)" stroke="var(--p)" stroke-width="2"/><polygon points="${xa},${yTop} ${xa+aw},${yTop} ${x0+rw},${yMid} ${x0},${yMid}" fill="rgba(234,88,12,.22)" stroke="var(--ac)" stroke-width="2"/><line x1="${xa}" y1="${yTop}" x2="${xa}" y2="${yMid}" stroke="var(--dg)" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="${xa}" y="${yMid-8}" width="8" height="8" fill="none" stroke="var(--dg)" stroke-width="1.2"/><text x="${x0+rw/2}" y="${yTop-8}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--ac)">${a} m</text><text x="${xa+6}" y="${(yTop+yMid)/2+4}" font-size="11.5" font-weight="700" fill="var(--dg)">h=${h2}m</text><text x="${x0+rw+6}" y="${(yTop+yMid)/2+2}" font-size="11.5" font-weight="700" fill="var(--ac)">${s} m</text><text x="${x0-8}" y="${(yMid+yBot)/2+4}" text-anchor="end" font-size="12" font-weight="700" fill="var(--p)">${h1} m</text><text x="${x0+rw/2}" y="${yBot+20}" text-anchor="middle" font-size="12" font-weight="700" fill="var(--p)">Đáy HCN = ${L} m</text><text x="190" y="203" text-anchor="middle" font-size="11" fill="var(--mu)">Hình thang cân (${a}m, ${L}m; bên ${s}m) + HCN (${L}×${h1}m)</text></svg>`;
+}
+
+function g3Q1(r,v){
+  if(v===0){
+    const a=ri(r,3,9),b=a+ri(r,4,7),el=Array.from({length:b-a},(_,i)=>a+1+i);
+    if(r()<.5)return mkMC(r,1,"NB","Chương I",`Cho tập hợp A = {x ∈ ℕ | ${a} < x ≤ ${b}}. Số phần tử của A là:`,`${el.length} phần tử`,[`${el.length+1} phần tử`,`${el.length-1} phần tử`,`${el.length+2} phần tử`],`Do ${a} < x ≤ ${b} nên không lấy ${a}, lấy ${b}: A = {${el.join("; ")}} ⇒ ${b} − ${a} = ${el.length} phần tử.`);
+    const m=pk(r,[8,10,12,14]),ev=Array.from({length:m/2},(_,i)=>2*(i+1));
+    return mkMC(r,1,"NB","Chương I",`Cho B = {x ∈ ℕ* | x ≤ ${m} và x là số chẵn}. Tập B viết theo cách liệt kê là:`,`B = {${ev.join("; ")}}`,[`B = {0; ${ev.join("; ")}}`,`B = {${ev.slice(0,-1).join("; ")}}`,`B = {0; ${ev.slice(0,-1).join("; ")}}`],`Vì x ∈ ℕ* (không có số 0) và x ≤ ${m} (lấy cả ${m}) ⇒ B = {${ev.join("; ")}}.`);
+  }
+  if(v===1){
+    const bank=[
+      ["20262027",["0","2","6","7"],"2","9"],
+      ["19892026",["0","1","2","6","8","9"],"8","5"],
+      ["24062026",["0","2","4","6"],"4","7"],
+      ["3505357",["0","3","5","7"],"5","4"],
+      ["4084089",["0","4","8","9"],"8","6"]
+    ],[num,digs,inD,outD]=pk(r,bank);
+    if(r()<.5)return mkMC(r,1,"NB","Chương I",`Gọi M là tập hợp các chữ số của số tự nhiên ${num}. Số phần tử của M là:`,`${digs.length} phần tử`,[`${num.length} phần tử`,`${digs.length+1} phần tử`,`${digs.length-1} phần tử`],`Mỗi phần tử trong tập hợp chỉ liệt kê 1 lần: M = {${digs.join("; ")}} ⇒ ${digs.length} phần tử.`);
+    return mkMC(r,1,"NB","Chương I",`Gọi M là tập hợp các chữ số của số ${num}. Khẳng định nào SAI?`,`${outD} ∈ M`,[`${inD} ∈ M`,`${outD} ∉ M`,`0 ∈ M`],`M = {${digs.join("; ")}} không chứa chữ số ${outD} nên "${outD} ∈ M" là khẳng định SAI.`);
+  }
+  const pairs=[["XIV",14,"XIX",19],["XVI",16,"XXI",21],["XIX",19,"XXIV",24],["XXIV",24,"XXIX",29]];
+  const[r1,v1,r2,v2]=pk(r,pairs),el=Array.from({length:v2-v1},(_,i)=>v1+1+i);
+  return mkMC(r,1,"NB","Chương I",`Cho tập hợp C = {x ∈ ℕ | ${r1} < x ≤ ${r2}} (với ${r1}, ${r2} là số La Mã). Viết C theo cách liệt kê là:`,`C = {${el.join("; ")}}`,[`C = {${v1}; ${el.join("; ")}}`,`C = {${el.slice(0,-1).join("; ")}}`,`C = {${v1}; ${el.slice(0,-1).join("; ")}}`],`${r1} = ${v1} và ${r2} = ${v2}; do ${v1} < x ≤ ${v2} nên C = {${el.join("; ")}}.`);
+}
+
+function g3Q2(r,v){
+  if(v===0){
+    const trComp=[39,49,51,57,63,77,87,91,93],prs=[29,31,37,41,43,47,53,59,61,67,71,73,79,83,89];
+    const p=pk(r,prs),c1=pk(r,trComp),c2=pk(r,trComp.filter(x=>x!==c1));
+    if(r()<.5)return mkMC(r,2,"NB","Chương II",`Trong các số 1; ${c1}; ${p}; ${c2}, số nào là số nguyên tố?`,`${p}`,[`${c1}`,`${c2}`,"1"],`${p} chỉ có 2 ước là 1 và ${p}. Còn 1 không phải SNT; ${c1} = ${fPF(pf(c1))}, ${c2} = ${fPF(pf(c2))} đều là hợp số.`);
+    const p2v=pk(r,prs.filter(x=>x!==p));
+    return mkMC(r,2,"NB","Chương II",`Trong dãy số: 0; 1; 2; ${p}; ${c1}; ${c2}; ${p2v} có bao nhiêu số nguyên tố?`,"3 số",["4 số","2 số","5 số"],`Chỉ có 3 số nguyên tố là 2; ${p}; ${p2v} (vì 0 và 1 không phải SNT; ${c1} = ${fPF(pf(c1))} và ${c2} = ${fPF(pf(c2))} là hợp số).`);
+  }
+  if(v===1){
+    const k=pk(r,[6,8,9,12,15]),arr=[2*k,3*k,4*k];
+    return mkMC(r,2,"NB","Chương II",`Tập hợp các bội tự nhiên của ${k} lớn hơn ${k} và không vượt quá ${4*k} là:`,`{${arr.join("; ")}}`,[`{${k}; ${arr.join("; ")}}`,`{0; ${k}; ${arr.join("; ")}}`,`{${arr.slice(0,-1).join("; ")}}`],`B(${k}) = {0; ${k}; ${2*k}; ${3*k}; ${4*k}; ...}. Lấy các số > ${k} và ≤ ${4*k} được {${arr.join("; ")}}.`);
+  }
+  const n=pk(r,[18,20,24,28,30,36]),ds=pDiv(n),gt2=ds.filter(x=>x>2);
+  return mkMC(r,2,"NB","Chương II",`Số lượng các ước tự nhiên lớn hơn 2 của ${n} là:`,`${gt2.length} ước`,[`${ds.length} ước`,`${gt2.length-1} ước`,`${gt2.length+1} ước`],`Ư(${n}) = {${ds.join("; ")}}. Các ước lớn hơn 2 là {${gt2.join("; ")}} ⇒ có ${gt2.length} ước.`);
+}
+
+function g3Q3(r,v){
+  if(v===0){
+    const a=ri(r,4,8),b=ri(r,2,6),cnt=a+b;
+    if(r()<.5)return mkMC(r,3,"NB","Chương III",`Tập hợp K = {x ∈ ℤ | −${a} < x ≤ ${b}} có bao nhiêu phần tử?`,`${cnt} phần tử`,[`${cnt+1} phần tử`,`${cnt-1} phần tử`,`${cnt-2} phần tử`],`Từ −${a-1} đến ${b} (có cả số 0): (${b} − (−${a-1})) + 1 = ${cnt} phần tử.`);
+    return mkMC(r,3,"NB","Chương III",`Tập hợp M = {x ∈ ℤ | −${a} ≤ x < ${b}} có bao nhiêu phần tử?`,`${cnt} phần tử`,[`${cnt+1} phần tử`,`${cnt-1} phần tử`,`${cnt-2} phần tử`],`Từ −${a} đến ${b-1} (gồm cả 0): ${a} số âm + số 0 + ${b-1} số dương = ${cnt} phần tử.`);
+  }
+  if(v===1){
+    const k=ri(r,14,49);
+    if(r()<.5)return mkMC(r,3,"NB","Chương III",`Số đối của số nguyên −(−${k}) là:`,`−${k}`,[`${k}`,"0",`−${k+1}`],`Ta có −(−${k}) = ${k}, nên số đối của nó là −${k}.`);
+    const a=ri(r,18,35),b=ri(r,6,a-5),s=-a+b;
+    return mkMC(r,3,"NB","Chương III",`Số đối của kết quả phép tính (−${a}) + ${b} là:`,`${-s}`,[`${fNum(s)}`,`${a+b}`,`−${a+b}`],`(−${a}) + ${b} = ${fNum(s)}, nên số đối của ${fNum(s)} là ${-s}.`);
+  }
+  const sc=pk(r,[
+    ["Tủ cấp đông đặt ở nhiệt độ 18°C dưới 0°C. Số nguyên biểu diễn nhiệt độ tủ là:","−18°C","18°C","−8°C","0°C","18°C dưới 0°C biểu diễn bằng số nguyên âm: −18°C."],
+    ["Nhà toán học Euclid sinh khoảng năm 325 trước Công nguyên. Số nguyên biểu diễn năm đó là:","−325","325","−235","0","Năm trước Công nguyên biểu diễn bằng số nguyên âm: −325."],
+    ["Tàu lặn thăm dò đang ở độ sâu 125 m dưới mực nước biển. Độ cao biểu diễn là:","−125 m","125 m","−25 m","0 m","Dưới mực nước biển biểu diễn bằng số âm: −125 m."],
+    ["Tài khoản ngân hàng ban đầu 0đ, chi trả học phí 350 000đ. Biến động số dư ghi bằng số nguyên là:","−350 000đ","350 000đ","−35 000đ","0đ","Khoản chi/trừ biểu diễn bằng số nguyên âm: −350 000đ."]
+  ]);
+  return mkMC(r,3,"NB","Chương III",sc[0],sc[1],[sc[2],sc[3],sc[4]],sc[5]);
+}
+
+function g3Q4(r,v){
+  if(v===0){
+    const x1=-ri(r,15,29),x2=-ri(r,7,14),x3=-ri(r,1,6),x4=ri(r,2,12);
+    const asc=[x1,x2,x3,0,x4],w1=[x3,x2,x1,0,x4],w2=[x4,0,x3,x2,x1],w3=[0,x3,x2,x1,x4];
+    const fmt=a=>a.map(fNum).join("; ");
+    return mkMC(r,4,"NB","Chương III",`Sắp xếp các số nguyên ${fmt([x2,x4,x1,0,x3])} theo thứ tự TĂNG DẦN được:`,fmt(asc),[fmt(w1),fmt(w2),fmt(w3)],`Trên trục số từ trái sang phải: ${asc.map(fNum).join(" < ")}.`);
+  }
+  if(v===1){
+    const a=ri(r,9,18),b=ri(r,4,8);
+    return mkMC(r,4,"NB","Chương III","Trong các phép tính số nguyên sau, kết quả nào SAI?",`(−${a}) − (−${b}) = −${a+b}`,[`(−${a}) · (−${b}) = ${a*b}`,`(−${a}) + (−${b}) = −${a+b}`,`(−${a}) · ${b} = −${a*b}`],`(−${a}) − (−${b}) = (−${a}) + ${b} = ${fNum(-a+b)}, KHÔNG phải −${a+b}.`);
+  }
+  const a=ri(r,5,9),b=ri(r,3,7),c=ri(r,6,15),val=a*b-c;
+  return mkMC(r,4,"NB","Chương III",`Kết quả phép tính (−${a}) · (−${b}) − ${c} là:`,`${val}`,[`−${a*b+c}`,`−${val}`,`${a*b+c}`],`(−${a}) · (−${b}) = +${a*b}; sau đó ${a*b} − ${c} = ${val}.`);
+}
+
+function g3Q5(r,v){
+  const bk=[
+    ["Tứ giác có hai đường chéo VỪA bằng nhau VỪA vuông góc và cắt nhau tại trung điểm mỗi đường là:","Hình vuông","Hình thoi (tổng quát)","Hình chữ nhật (tổng quát)","Hình bình hành","Hình vuông hội tụ đủ tính chất đường chéo của cả HCN (bằng nhau) và hình thoi (vuông góc)."],
+    ["Hình lục giác đều có cạnh bằng 5 cm. Tổng độ dài 3 đường chéo chính của nó bằng:","30 cm","15 cm","25 cm","20 cm","Mỗi đường chéo chính lục giác đều gấp đôi cạnh (2 · 5 = 10 cm) ⇒ 3 đường chéo chính = 3 · 10 = 30 cm."],
+    ["Hiệu số đo giữa một góc của hình lục giác đều và một góc của tam giác đều là:","60°","30°","90°","45°","Góc lục giác đều = 120°; góc tam giác đều = 60° ⇒ 120° − 60° = 60°."],
+    ["Khẳng định nào ĐÚNG khi so sánh hình thoi và hình bình hành?","Mọi hình thoi đều là hình bình hành","Mọi hình bình hành đều là hình thoi","Hai đường chéo HBH luôn vuông góc như hình thoi","Hình bình hành luôn có 4 cạnh bằng nhau","Hình thoi có các cạnh đối song song và bằng nhau nên mọi hình thoi đều là hình bình hành."],
+    ["Khẳng định nào SAI về hình thang cân (không phải hình chữ nhật)?","Hai đường chéo luôn vuông góc với nhau","Hai cạnh bên bằng nhau","Hai đường chéo bằng nhau","Hai góc kề một đáy bằng nhau","Hình thang cân có 2 cạnh bên bằng nhau và 2 đường chéo bằng nhau, KHÔNG nhất thiết vuông góc."],
+    ["Ghép 2 tam giác đều cạnh 6 cm chung một cạnh tạo thành hình thoi. Chu vi hình thoi đó bằng:","24 cm","36 cm","18 cm","30 cm","Hình thoi tạo thành có 4 cạnh đều bằng 6 cm ⇒ chu vi C = 4 · 6 = 24 cm."]
+  ],it=bk[v%bk.length];
+  return mkMC(r,5,"TH","Chương IV",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+}
+
+function g3Q6(r,v){
+  if(v===0){
+    const d1=2*ri(r,4,9),d2=ri(r,7,15),s=d1*d2/2;
+    return mkMC(r,6,"TH","Chương IV",`Một hình thoi có diện tích ${s} cm² và một đường chéo dài ${d1} cm. Độ dài đường chéo còn lại là:`,`${d2} cm`,[`${(s/d1).toFixed(1).replace(".0","")} cm`,`${d2*2} cm`,`${d2+4} cm`],`Vì S = (d₁ · d₂) : 2 ⇒ d₂ = (2 · ${s}) : ${d1} = ${d2} cm (nhớ nhân 2 trước khi chia!).`);
+  }
+  if(v===1){
+    const a=ri(r,6,11),b=a+2*ri(r,2,5),h=ri(r,5,10),s=(a+b)*h/2;
+    return mkMC(r,6,"TH","Chương IV",`Hình thang cân có diện tích ${s} cm², hai đáy dài ${a} cm và ${b} cm. Chiều cao của hình thang cân là:`,`${h} cm`,[`${Math.max(1,Math.floor(h/2))} cm`,`${h*2} cm`,`${h+3} cm`],`h = (2 · S) : (a + b) = (2 · ${s}) : (${a} + ${b}) = ${2*s} : ${a+b} = ${h} cm.`);
+  }
+  if(r()<.5){
+    const a=ri(r,2,5),h=ri(r,6,14),s=a*10*h;
+    return mkMC(r,6,"TH","Chương IV",`Hình bình hành có cạnh đáy ${a} dm và chiều cao tương ứng ${h} cm. Diện tích hình bình hành là:`,`${s} cm²`,[`${a*h} cm²`,`${s/2} cm²`,`${2*(a*10+h)} cm²`],`Đổi ${a} dm = ${a*10} cm ⇒ S = ${a*10} · ${h} = ${s} cm² (chú ý đổi về cùng đơn vị!).`);
+  }
+  const side=ri(r,7,13),df=ri(r,2,4),L=side+df,W=side-df;
+  return mkMC(r,6,"TH","Chương IV",`Một hình vuông có chu vi bằng chu vi hình chữ nhật dài ${L} cm, rộng ${W} cm. Diện tích hình vuông đó là:`,`${side*side} cm²`,[`${L*W} cm²`,`${4*side} cm²`,`${(side+1)*(side+1)} cm²`],`Chu vi HCN = 2·(${L}+${W}) = ${4*side} cm ⇒ cạnh hình vuông = ${4*side}:4 = ${side} cm ⇒ S = ${side}² = ${side*side} cm².`);
+}
+
+function g3Q7(r,v){
+  const bk=[
+    ["Trong các chữ cái in hoa H, M, N, S, X — nhóm chữ cái có CẢ trục đối xứng và tâm đối xứng là:","H và X","N và S","H và M","M và X","H và X đều có 2 trục ĐX và 1 tâm ĐX; N, S chỉ có tâm ĐX; M chỉ có trục ĐX.",-1],
+    ["Trong các chữ cái in hoa A, E, N, T, Z — nhóm chữ cái CHỈ có tâm đối xứng (không có trục ĐX) là:","N và Z","A và T","E và N","T và Z","Xoay 180° chữ N và Z trùng chính nó nhưng không có trục gấp đôi.",-1],
+    ["Quan sát hình dưới đây. Nhận định ĐÚNG về hình bình hành (≠ HCN, ≠ hình thoi) là:","Có tâm ĐX là giao điểm 2 đường chéo, KHÔNG có trục ĐX","Có 2 trục ĐX là 2 đường chéo và 1 tâm ĐX","Không có trục ĐX, không có tâm ĐX","Có 2 trục ĐX qua trung điểm cạnh đối","HBH tổng quát có 0 trục ĐX và có 1 tâm ĐX (giao điểm hai đường chéo).",3],
+    ["Quan sát biển báo hình tam giác đều dưới đây. Khẳng định ĐÚNG là:","Có 3 trục đối xứng và KHÔNG có tâm đối xứng","Có 3 trục đối xứng và 1 tâm đối xứng","Chỉ có 1 trục đối xứng và 1 tâm đối xứng","Không có trục đối xứng, có 1 tâm đối xứng","Tam giác đều có 3 trục ĐX; khi xoay 180° hình bị lộn ngược nên không có tâm ĐX.",2],
+    ["Quan sát hoa 6 cánh trong lục giác đều dưới đây. Khẳng định ĐÚNG là:","Có 6 trục đối xứng và 1 tâm đối xứng O","Có 3 trục đối xứng và 1 tâm đối xứng O","Có 6 trục đối xứng nhưng không có tâm ĐX","Chỉ có 2 trục đối xứng và 1 tâm đối xứng O","Lục giác đều (và họa tiết 6 cánh đều) có 6 trục ĐX và 1 tâm ĐX O.",0],
+    ["Quan sát họa tiết hình thoi (≠ hình vuông) dưới đây. Khẳng định ĐÚNG là:","Có 2 trục đối xứng là hai đường chéo và 1 tâm đối xứng O","Có 4 trục đối xứng và 1 tâm đối xứng O","Chỉ có 1 trục đối xứng và không có tâm ĐX","Có 2 trục đối xứng nhưng không có tâm ĐX","Hình thoi (≠ vuông) có 2 trục ĐX là hai đường chéo và tâm ĐX O tại giao điểm hai đường chéo.",5]
+  ],it=bk[v%bk.length];
+  return mkMC(r,7,"NB","Chương V",it[0],it[1],[it[2],it[3],it[4]],it[5],it[6]>=0?`<div class="svgw">${svgB6(it[6],false)}</div>`:"");
+}
+
+function g3Q8(r,v){
+  const bk=[
+    ["Tổng số trục đối xứng của 1 hình lục giác đều và 1 hình chữ nhật (dài ≠ rộng) là:","8 trục","10 trục","6 trục","7 trục","Lục giác đều có 6 trục ĐX; HCN (≠ vuông) có 2 trục ĐX ⇒ 6 + 2 = 8 trục."],
+    ["Tổng số trục đối xứng của 1 hình vuông và 1 tam giác đều là:","7 trục","5 trục","6 trục","9 trục","Hình vuông có 4 trục ĐX; tam giác đều có 3 trục ĐX ⇒ 4 + 3 = 7 trục."],
+    ["Sắp xếp các hình: Hình bình hành (≠ HCN/thoi); Hình thang cân (≠ HCN); Hình thoi (≠ vuông); Hình vuông theo số trục ĐX TĂNG DẦN:","HBH → Hình thang cân → Hình thoi → Hình vuông","Hình thang cân → HBH → Hình thoi → Hình vuông","HBH → Hình thoi → Hình thang cân → Hình vuông","Hình thang cân → Hình thoi → Hình vuông → HBH","Số trục ĐX tương ứng là 0 < 1 < 2 < 4."],
+    ["Trong các hình: Tam giác đều; Hình thang cân; Hình bình hành; Hình chữ nhật; Lục giác đều — có bao nhiêu hình CÓ TÂM đối xứng?","3 hình","2 hình","4 hình","5 hình","3 hình có tâm ĐX là: Hình bình hành, Hình chữ nhật, Lục giác đều (tam giác đều & hình thang cân không có tâm ĐX)."],
+    ["Khẳng định nào ĐÚNG về đường chéo của hình chữ nhật (dài ≠ rộng)?","Giao điểm hai đường chéo là tâm ĐX, nhưng đường chéo KHÔNG phải trục ĐX","Mỗi đường chéo đều là trục ĐX của HCN","HCN có 4 trục ĐX gồm 2 đường chéo và 2 đường trung trực","Giao điểm hai đường chéo không phải tâm ĐX","Gấp HCN (≠ vuông) theo đường chéo hai nửa không trùng khít nên đường chéo không là trục ĐX, nhưng giao điểm của chúng là tâm ĐX."],
+    ["Trong các hình: Hình thoi (≠ vuông); Hình vuông; Tam giác đều; Hình bình hành (≠ HCN/thoi) — có bao nhiêu hình có CẢ trục ĐX và tâm ĐX?","2 hình (Hình thoi, Hình vuông)","3 hình (Hình thoi, Hình vuông, Tam giác đều)","1 hình (Hình vuông)","4 hình","Chỉ Hình thoi (2 trục, 1 tâm) và Hình vuông (4 trục, 1 tâm) có cả hai."]
+  ],it=bk[v%bk.length];
+  return mkMC(r,8,"TH","Chương V",it[0],it[1],[it[2],it[3],it[4]],it[5]);
+}
+
+function genExamV3(id){
+  const r=rng32(20261214+id*9973);
+  const mc=[
+    g3Q1(r,(id-1)%3),g3Q2(r,(id-1)%3),g3Q3(r,(id-1)%3),g3Q4(r,(id-1)%3),
+    g3Q5(r,id-1),g3Q6(r,(id-1)%3),g3Q7(r,id-1),g3Q8(r,id-1)
+  ];
+
+  /* Bài 1 (1,25đ) — Chương I */
+  const q1=ri(r,4,9),d1=ri(r,13,24),d2=d1-q1,qt=ri(r,12,32),dv=q1*qt,m1=ri(r,12,26),m2=ri(r,3,7);
+  const in1=qt+m1*m2,ou1=in1+ri(r,55,175);
+  const b1aQ=`${ou1} − [${dv} : (${d1} − ${d2}) + ${m1} · ${m2}]`;
+  const b1aS=[`= ${ou1} − [${dv} : ${q1} + ${m1*m2}]`,`= ${ou1} − [${qt} + ${m1*m2}] = ${ou1} − ${in1} = ${ou1-in1}`];
+
+  const m1b=(id-1)%3;let b1bQ,b1bS,b1bT;
+  if(m1b===0){
+    b1bT="Lũy thừa & phân phối ẩn thừa số 1";
+    const bs=pk(r,[2,3,5]),ep=bs===2?3:2,vl=Math.pow(bs,ep),x1=ri(r,31,67),x2=99-x1;
+    b1bQ=`${bs}${sup(ep)} · ${x1} + ${vl} · ${x2} + ${bs}${sup(ep)} − 2026${sup(0)}`;
+    b1bS=[`Nhận xét: ${vl} = ${bs}${sup(ep)} và ${bs}${sup(ep)} = ${bs}${sup(ep)} · 1; 2026⁰ = 1.`,`= ${vl} · (${x1} + ${x2} + 1) − 1 = ${vl} · 100 − 1 = ${vl*100-1}`];
+  }else if(m1b===1){
+    b1bT="Chia lũy thừa cùng cơ số & phân phối";
+    const bs=pk(r,[2,3,5]),df=bs===2?3:2,n=ri(r,2,4),m=n+df,vl=Math.pow(bs,df),x1=ri(r,33,69),x2=100-x1,c=ri(r,2,5);
+    b1bQ=`${bs}${sup(m)} : ${bs}${sup(n)} · ${x1} + ${vl} · ${x2} − ${c}${sup(2)} · 4 + 2027${sup(0)}`;
+    b1bS=[`= ${bs}${sup(df)} · ${x1} + ${vl} · ${x2} − ${c*c} · 4 + 1`,`= ${vl} · (${x1} + ${x2}) − ${c*c*4} + 1 = ${vl*100} − ${c*c*4} + 1 = ${vl*100-c*c*4+1}`];
+  }else{
+    b1bT="Phân phối hiệu kèm lũy thừa & a⁰ = 1";
+    const bs=pk(r,[3,4,5]),vl=bs*bs,x2=ri(r,28,64),x1=x2+99;
+    b1bQ=`${bs}${sup(2)} · ${x1} − ${vl} · ${x2} + ${bs}${sup(2)} + 2026${sup(0)}`;
+    b1bS=[`= ${vl} · (${x1} − ${x2} + 1) + 1`,`= ${vl} · 100 + 1 = ${vl*100+1}`];
+  }
+
+  /* Bài 2 (1,0đ) — Chương III (Bám sát Bản đặc tả 14/12: cộng/trừ, dấu ngoặc, giao hoán, kết hợp) */
+  const zA=ri(r,68,185),zB=ri(r,28,94),zC=ri(r,19,74);
+  let b2aQ,b2aS;
+  if(id%2===0){
+    b2aQ=`(−${zA}) − (−${zB}) + (−${zC})`;
+    b2aS=[`= (−${zA}) + ${zB} + (−${zC}) = ${fNum(-zA+zB)} + (−${zC}) = ${fNum(-zA+zB-zC)}`];
+  }else{
+    b2aQ=`${zB} − ${zA} − (−${zC})`;
+    b2aS=[`= (${fNum(zB-zA)}) + ${zC} = ${fNum(zB-zA+zC)}`];
+  }
+
+  const m2b=(id-1)%3;let b2bQ,b2bS,b2bT;
+  if(m2b===0){
+    b2bT="Quy tắc dấu ngoặc & triệt tiêu số đối";
+    const yr=pk(r,[2026,2027]),u=ri(r,115,245),v=ri(r,32,88),w=u+100,tl2=ri(r,45,165);
+    b2bQ=`(${yr} − ${u} + ${v}) − (${yr} + ${v} − ${w}) − ${tl2}`;
+    b2bS=[`= ${yr} − ${u} + ${v} − ${yr} − ${v} + ${w} − ${tl2}`,`= (${yr} − ${yr}) + (${v} − ${v}) + (${w} − ${u}) − ${tl2} = 100 − ${tl2} = ${fNum(100-tl2)}`];
+  }else if(m2b===1){
+    b2bT="Bỏ ngoặc lồng nhau & ghép tròn trăm";
+    const a=ri(r,125,365),b=500-a,c=ri(r,210,480),d=ri(r,45,145);
+    b2bQ=`−[(−${a}) − (${b} + ${c})] − (${c} − ${d})`;
+    b2bS=[`= −[−${a} − ${b} − ${c}] − ${c} + ${d}`,`= ${a} + ${b} + ${c} − ${c} + ${d} = (${a} + ${b}) + (${c} − ${c}) + ${d} = 500 + ${d} = ${500+d}`];
+  }else{
+    b2bT="Bỏ ngoặc dấu '−' & nhóm cặp tròn trăm";
+    const a=ri(r,23,77),b=100-a,c=ri(r,112,188),totC=pk(r,[200,300]),d=totC-c,k=ri(r,18,64);
+    b2bQ=`−(${a} − ${c}) − (${b} + ${k}) + (${d} + ${k})`;
+    b2bS=[`= −${a} + ${c} − ${b} − ${k} + ${d} + ${k}`,`= [(−${a}) + (−${b})] + (${c} + ${d}) + [(−${k}) + ${k}] = (−100) + ${totC} + 0 = ${totC-100}`];
+  }
+
+  /* Bài 3 (1,5đ) — Tìm số nguyên x (3c PLC theo ĐÚNG sửa đổi 14/12: chỉ cộng/trừ & quy tắc dấu ngoặc, KHÔNG xét ước âm!) */
+  const x3a=-ri(r,9,42),a3=ri(r,16,58),b3=ri(r,14,49);
+  let b3aQ,b3aS;
+  if(id%2===0){
+    const rh=a3-(x3a+b3);
+    b3aQ=`${a3} − (x + ${b3}) = ${fNum(rh)}`;
+    b3aS=[`x + ${b3} = ${a3} − (${fNum(rh)}) = ${fNum(x3a+b3)}`,`x = ${fNum(x3a+b3)} − ${b3} = ${fNum(x3a)}`];
+  }else{
+    const rh=-a3-(b3-x3a);
+    b3aQ=`(−${a3}) − (${b3} − x) = ${fNum(rh)}`;
+    b3aS=[`${b3} − x = (−${a3}) − (${fNum(rh)}) = ${fNum(b3-x3a)}`,`x = ${b3} − (${fNum(b3-x3a)}) = ${fNum(x3a)}`];
+  }
+
+  const m3b=(id-1)%3;let b3bQ,b3bS;
+  if(m3b===0){
+    const bs=pk(r,[2,3]),x=ri(r,2,bs===2?5:3),add=r()<.6;
+    if(add){
+      const rh=Math.pow(bs,x)*(bs+1);
+      b3bQ=`${bs}<sup>x + 1</sup> + ${bs}<sup>x</sup> = ${rh}`;
+      b3bS=[`${bs}<sup>x</sup> · (${bs} + 1) = ${rh} ⇒ ${bs}<sup>x</sup> · ${bs+1} = ${rh}`,`${bs}<sup>x</sup> = ${rh} : ${bs+1} = ${Math.pow(bs,x)} = ${bs}${sup(x)} ⇒ x = ${x} (thỏa mãn x ∈ ℕ).`];
+    }else{
+      const coef=bs*bs-1,rh=Math.pow(bs,x)*coef;
+      b3bQ=`${bs}<sup>x + 2</sup> − ${bs}<sup>x</sup> = ${rh}`;
+      b3bS=[`${bs}<sup>x</sup> · (${bs}${sup(2)} − 1) = ${rh} ⇒ ${bs}<sup>x</sup> · ${coef} = ${rh}`,`${bs}<sup>x</sup> = ${rh} : ${coef} = ${Math.pow(bs,x)} = ${bs}${sup(x)} ⇒ x = ${x} (thỏa mãn x ∈ ℕ).`];
+    }
+  }else if(m3b===1){
+    const bs=pk(r,[2,3]),ep=bs===2?ri(r,3,5):ri(r,2,4),k=ri(r,1,4),m=ri(r,2,5),c=ri(r,7,27),v=Math.pow(bs,ep),rh=m*v-c;
+    b3bQ=`${m} · ${bs}<sup>x − ${k}</sup> − ${c} = ${rh}`;
+    b3bS=[`${m} · ${bs}<sup>x − ${k}</sup> = ${rh} + ${c} = ${m*v} ⇒ ${bs}<sup>x − ${k}</sup> = ${v} = ${bs}${sup(ep)}`,`x − ${k} = ${ep} ⇒ x = ${ep+k} (thỏa mãn x ∈ ℕ).`];
+  }else{
+    if(r()<.5){
+      const base=ri(r,3,5),k=base%2===0?pk(r,[2,4]):pk(r,[1,3,5]),x=(base+k)/2,c=ri(r,11,39),rh=base*base*base+c;
+      b3bQ=`(2x − ${k})${sup(3)} + ${c} = ${rh}`;
+      b3bS=[`(2x − ${k})${sup(3)} = ${rh} − ${c} = ${base*base*base} = ${base}${sup(3)}`,`2x − ${k} = ${base} ⇒ 2x = ${base+k} ⇒ x = ${x} (thỏa mãn x ∈ ℕ).`];
+    }else{
+      const x=ri(r,2,7),k=ri(r,1,4),base=x+k,m=ri(r,2,4),c=ri(r,5,23),rh=m*base*base-c;
+      b3bQ=`${m} · (x + ${k})${sup(2)} − ${c} = ${rh}`;
+      b3bS=[`(x + ${k})${sup(2)} = (${rh} + ${c}) : ${m} = ${base*base} = ${base}${sup(2)}`,`Vì x ∈ ℕ nên x + ${k} > 0 ⇒ x + ${k} = ${base} ⇒ x = ${x}.`];
+    }
+  }
+
+  const m3c=(id-1)%4;let b3cQ,b3cS,b3cT;
+  if(m3c===0){
+    b3cT="PLC · Dãy số nguyên đan dấu & quy tắc ngoặc";
+    const m=pk(r,[25,30,40,45,50,60]),x=-ri(r,12,62),rh=x+m;
+    b3cQ=`Tìm x ∈ ℤ, biết: x − (1 − 2 + 3 − 4 + ... + ${2*m-1} − ${2*m}) = ${fNum(rh)}`;
+    b3cS=[`Đặt A = 1 − 2 + 3 − 4 + ... + ${2*m-1} − ${2*m}. Có ${2*m} số hạng, nhóm thành ${m} cặp:`,`A = (1 − 2) + (3 − 4) + ... + (${2*m-1} − ${2*m}) = (−1) + (−1) + ... + (−1) = −${m}.`,`Thay vào đề bài: x − (−${m}) = ${fNum(rh)} ⇒ x + ${m} = ${fNum(rh)} ⇒ x = ${fNum(rh)} − ${m} = ${fNum(x)}.`];
+  }else if(m3c===1){
+    b3cT="PLC · Ngoặc vuông lồng dãy chẵn đan dấu";
+    const m=pk(r,[15,20,25,30,35]),x=-ri(r,8,54),rh=-x-2*m;
+    b3cQ=`Tìm x ∈ ℤ, biết: −[x − (2 − 4 + 6 − 8 + ... + ${4*m-2} − ${4*m})] = ${fNum(rh)}`;
+    b3cS=[`Nhóm thành ${m} cặp trong ngoặc tròn: (2 − 4) + (6 − 8) + ... + (${4*m-2} − ${4*m}) = ${m} · (−2) = −${2*m}.`,`Phương trình trở thành: −[x − (−${2*m})] = ${fNum(rh)} ⇒ −(x + ${2*m}) = ${fNum(rh)}.`,`⇒ x + ${2*m} = ${fNum(-rh)} ⇒ x = ${fNum(-rh)} − ${2*m} = ${fNum(x)}.`];
+  }else if(m3c===2){
+    b3cT="PLC · Tổng số nguyên đối nhau & dấu ngoặc";
+    const a=ri(r,12,26),sy=2*a+3,k=ri(r,14,48),yr=pk(r,[2026,2027]),x=-(k+sy);
+    b3cQ=`Gọi S là tổng tất cả các số nguyên y thỏa mãn −${a} ≤ y ≤ ${a+2}. Tìm x ∈ ℤ biết: (${yr} − ${k}) − (${yr} + x) = S`;
+    b3cS=[`Ghép các cặp số đối nhau từ −${a} đến ${a} có tổng bằng 0 ⇒ S = 0 + ${a+1} + ${a+2} = ${sy}.`,`Phá ngoặc vế trái: ${yr} − ${k} − ${yr} − x = ${sy} ⇒ −${k} − x = ${sy}.`,`⇒ x = (−${k}) − ${sy} = ${fNum(x)}.`];
+  }else{
+    b3cT="PLC · Ngoặc lồng 3 tầng triệt tiêu ẩn x";
+    const a=ri(r,15,44),b=ri(r,20,58),c=ri(r,10,36),d=ri(r,12,42),x=(r()<.5?-1:1)*ri(r,7,38),K=a+b-c-d,rh=-x+K;
+    b3cQ=`Tìm x ∈ ℤ, biết: −(x − ${a}) + [${b} − (x + ${c})] − (−x + ${d}) = ${fNum(rh)}`;
+    b3cS=[`Phá từng dấu ngoặc (chú ý đổi dấu khi có dấu '−' đằng trước):`,`−x + ${a} + ${b} − x − ${c} + x − ${d} = ${fNum(rh)}`,`Thu gọn: (−x − x + x) + (${a} + ${b} − ${c} − ${d}) = ${fNum(rh)} ⇒ −x + (${fNum(K)}) = ${fNum(rh)} ⇒ x = ${fNum(K)} − (${fNum(rh)}) = ${fNum(x)}.`];
+  }
+
+  /* Bài 4 (2,0đ) — Chương II (4a Biết, 4b Vận dụng thực tế Khá – Giỏi có giới hạn khoảng / số dư) */
+  const m4a=(id-1)%3;let b4aQ,b4aS;
+  if(m4a===0){
+    const d=pk(r,[3,5,6,7,9]),k1=ri(r,11,29),k2=ri(r,4,15),isD=r()<.65,k3=isD?d*ri(r,3,12):d*ri(r,3,12)+ri(r,1,d-1);
+    b4aQ=`Không tính giá trị cụ thể, xét xem A = ${d} · ${k1} + ${d*k2} − ${k3} có chia hết cho ${d} không? Vì sao?`;
+    b4aS=isD
+      ?[`Ta có ${d} · ${k1} ⋮ ${d}; ${d*k2} ⋮ ${d} và ${k3} ⋮ ${d}.`,`Áp dụng tính chất chia hết của một tổng (hiệu) ⇒ A ⋮ ${d}.`]
+      :[`Ta có ${d} · ${k1} ⋮ ${d}; ${d*k2} ⋮ ${d} nhưng ${k3} không chia hết cho ${d} (dư ${k3%d}).`,`⇒ A không chia hết cho ${d}.`];
+  }else if(m4a===1){
+    const d1=ri(r,2,8),d2=ri(r,1,9),d3=ri(r,0,9),baseSum=d1+d2+d3+5;
+    const sols=[];for(let a=0;a<=9;a++)if((baseSum+a)%9===0)sols.push(a);
+    b4aQ=`Tìm các chữ số a, b để số tự nhiên ${d1}${d2}a${d3}b (có 5 chữ số) chia hết cho cả 5 và 9 nhưng KHÔNG chia hết cho 2.`;
+    b4aS=[`Vì số chia hết cho 5 nhưng không chia hết cho 2 nên chữ số tận cùng b = 5.`,`Để ${d1}${d2}a${d3}5 ⋮ 9 thì tổng chữ số (${d1} + ${d2} + a + ${d3} + 5) = ${baseSum} + a ⋮ 9 ⇒ a ∈ {${sols.join("; ")}}.`];
+  }else{
+    const n=ri(r,10,2026),use9=r()<.65,add=use9?pk(r,[8,17,26]):pk(r,[2,5,8]),div=use9?9:3,sDig=String(add).split("").reduce((x,y)=>x+ +y,0);
+    b4aQ=`Không tính giá trị cụ thể, giải thích vì sao B = 10${sup(n)} + ${add} chia hết cho ${div}?`;
+    b4aS=[`Số 10${sup(n)} gồm 1 chữ số 1 và ${n} chữ số 0 nên 10${sup(n)} + ${add} có tổng các chữ số bằng 1 + ${String(add).split("").join(" + ")} = ${1+sDig}.`,`Vì ${1+sDig} ⋮ ${div} nên theo dấu hiệu chia hết cho ${div}, ta có B ⋮ ${div}.`];
+  }
+
+  const sc4=(id-1)%4;let b4bQ,b4bS,b4bT;
+  if(sc4===0){
+    b4bT="BCNN trong khoảng có dư";
+    const[q1,q2,q3]=pk(r,[[10,12,15],[12,15,18],[8,10,12],[10,12,18],[9,12,15],[8,12,15]]),L=lcm3(q1,q2,q3);
+    const k=L<=120?ri(r,3,5):ri(r,2,3),rem=ri(r,2,Math.min(q1,q2,q3)-2),ans=k*L+rem;
+    const lo=Math.ceil(((k-1)*L+rem+5)/10)*10,hi=Math.floor(((k+1)*L+rem-5)/10)*10;
+    b4bQ=`Khối 6 Trường THCS Thành An có khoảng từ ${lo} đến ${hi} học sinh. Khi xếp hàng ${q1}, hàng ${q2} hay hàng ${q3} đều thừa ra đúng ${rem} học sinh. Tính số học sinh khối 6 của trường.`;
+    b4bS=[`Gọi số HS khối 6 là x (${lo} ≤ x ≤ ${hi}, x ∈ ℕ*). Vì chia ${q1}, ${q2}, ${q3} đều dư ${rem} ⇒ (x − ${rem}) ∈ BC(${q1}, ${q2}, ${q3}).`,`${q1} = ${fPF(pf(q1))}; ${q2} = ${fPF(pf(q2))}; ${q3} = ${fPF(pf(q3))} ⇒ BCNN(${q1}, ${q2}, ${q3}) = ${L}.`,`Do ${lo-rem} ≤ x − ${rem} ≤ ${hi-rem} ⇒ x − ${rem} = ${k*L} ⇒ x = ${ans} học sinh.`];
+  }else if(sc4===1){
+    b4bT="BCNN trong khoảng chia thiếu";
+    const[q1,q2,q3]=pk(r,[[10,12,15],[8,10,12],[9,12,15],[12,15,18],[8,12,15]]),L=lcm3(q1,q2,q3);
+    const k=L<=120?ri(r,3,5):ri(r,2,3),rem=ri(r,2,Math.min(q1,q2,q3)-2),ans=k*L-rem;
+    const lo=Math.ceil(((k-1)*L-rem+5)/10)*10,hi=Math.floor(((k+1)*L-rem-5)/10)*10;
+    b4bQ=`Thư viện Trường THCS Thành An có khoảng từ ${lo} đến ${hi} quyển sách quyên góp. Nếu bó thành từng bó ${q1} quyển, ${q2} quyển hoặc ${q3} quyển thì đều thiếu ${rem} quyển mới đủ bó cuối. Tính số quyển sách đó.`;
+    b4bS=[`Gọi số quyển sách là x (${lo} ≤ x ≤ ${hi}, x ∈ ℕ*). Do đều thiếu ${rem} quyển ⇒ (x + ${rem}) ∈ BC(${q1}, ${q2}, ${q3}).`,`${q1} = ${fPF(pf(q1))}; ${q2} = ${fPF(pf(q2))}; ${q3} = ${fPF(pf(q3))} ⇒ BCNN(${q1}, ${q2}, ${q3}) = ${L}.`,`Do ${lo+rem} ≤ x + ${rem} ≤ ${hi+rem} ⇒ x + ${rem} = ${k*L} ⇒ x = ${ans} quyển sách.`];
+  }else if(sc4===2){
+    b4bT="ƯCLN có số dư";
+    const g=pk(r,[12,15,16,18,20,24]),[c1,c2,c3]=pk(r,[[3,4,5],[4,5,7],[5,6,7],[3,5,8],[5,7,8]]);
+    const n1=g*c1,n2=g*c2,n3=g*c3,r1=ri(r,2,g-4),r2=ri(r,2,g-4),r3=ri(r,2,g-4);
+    const A=n1+r1,B=n2+r2,C=n3+r3;
+    b4bQ=`Chi đội 6A3 chuẩn bị ${A} quyển vở, ${B} bút bi và ${C} thước kẻ để chia đều thành các phần quà. Sau khi chia xong còn thừa lại ${r1} quyển vở, ${r2} bút bi và ${r3} thước kẻ không đủ chia tiếp. Hỏi chia được nhiều nhất bao nhiêu phần quà? Khi đó mỗi phần có mấy quyển vở, bút bi, thước kẻ?`;
+    b4bS=[`Số đồ dùng đã chia đều: ${A} − ${r1} = ${n1} vở; ${B} − ${r2} = ${n2} bút bi; ${C} − ${r3} = ${n3} thước kẻ.`,`Gọi số phần quà nhiều nhất là x (x > ${Math.max(r1,r2,r3)}) ⇒ x = ƯCLN(${n1}, ${n2}, ${n3}).`,`${n1} = ${fPF(pf(n1))}; ${n2} = ${fPF(pf(n2))}; ${n3} = ${fPF(pf(n3))} ⇒ x = ${g} phần quà (thỏa mãn). Mỗi phần gồm ${c1} vở, ${c2} bút bi và ${c3} thước kẻ.`];
+  }else{
+    b4bT="ƯCLN lát gạch hình vuông cạnh lớn nhất";
+    const g=pk(r,[30,40,45,50,60]),[pL,pW]=pk(r,[[9,7],[11,8],[12,7],[13,9],[15,8],[14,9],[11,6]]);
+    const L=g*pL,W=g*pW;
+    b4bQ=`Một phòng học hình chữ nhật dài ${L} cm, rộng ${W} cm cần lát kín bằng các viên gạch hình vuông bằng nhau (không cắt gạch) sao cho độ dài cạnh mỗi viên gạch là số tự nhiên lớn nhất (tính theo cm). Tính độ dài cạnh viên gạch lớn nhất và tổng số viên gạch cần dùng.`;
+    b4bS=[`Gọi cạnh viên gạch lớn nhất là a (cm, a ∈ ℕ*) ⇒ a = ƯCLN(${L}, ${W}).`,`${L} = ${fPF(pf(L))}; ${W} = ${fPF(pf(W))} ⇒ a = ${g} cm.`,`Số viên gạch theo chiều dài: ${L} : ${g} = ${pL}; theo chiều rộng: ${W} : ${g} = ${pW} ⇒ Tổng số gạch: ${pL} · ${pW} = ${pL*pW} viên.`];
+  }
+
+  /* Bài 5 (1,5đ) — Chương IV (5a vẽ hình, 5b hình ghép thực tiễn Khá – Giỏi + SVG động) */
+  const d5=[
+    [`Vẽ hình thoi ABCD có hai đường chéo AC = ${2*ri(r,3,4)} cm và BD = ${2*ri(r,2,3)} cm bằng thước thẳng và êke.`,`Vẽ đoạn AC → xác định trung điểm O của AC → dùng êke vẽ đường thẳng vuông góc AC tại O, lấy OB = OD = BD/2 về hai phía → nối A, B, C, D.`],
+    [`Vẽ hình bình hành MNPQ có MN = ${ri(r,5,7)} cm và MQ = ${ri(r,3,4)} cm bằng thước thẳng và compa.`,`Vẽ đoạn MN và tia Mx lấy MQ → mở compa vẽ cung (Q; MN) cắt cung (N; MQ) tại P → nối PQ, PN.`],
+    [`Vẽ hình chữ nhật ABCD có AB = ${ri(r,6,8)} cm, BC = ${ri(r,3,5)} cm bằng thước thẳng và êke.`,`Vẽ đoạn AB → dùng êke dựng 2 tia vuông góc cùng phía tại A, B lấy AD = BC → nối C với D.`]
+  ][(id-1)%3];
+
+  const k5=(id-1)%4;let b5bQ,b5bS,b5Svg;
+  if(k5===0){
+    const L=ri(r,18,28),W=ri(r,10,16),w=ri(r,2,3),sAll=L*W,sPath=L*w+W*w-w*w,sGrass=sAll-sPath,pr=pk(r,[120000,150000,180000]);
+    b5Svg=svgB5V3(0,{L,W,w});
+    b5bQ=`Sân vườn HCN ABCD dài ${L} m, rộng ${W} m có 2 lối đi chữ thập cắt vuông góc ở giữa, mỗi lối đi rộng ${w} m (như hình). (1) Tính diện tích 2 lối đi (chú ý phần giao ở giữa) và diện tích phần đất trồng cỏ; (2) Tính chi phí lát gạch toàn bộ lối đi biết giá ${vnd(pr)}/m².`;
+    b5bS=[`Diện tích 2 lối đi (trừ 1 lần phần giao hình vuông ${w}×${w}): S_lối = ${L}·${w} + ${W}·${w} − ${w}² = ${L*w} + ${W*w} − ${w*w} = ${sPath} m².`,`Diện tích đất trồng cỏ: S_cỏ = ${L}·${W} − ${sPath} = ${sAll} − ${sPath} = ${sGrass} m² (hoặc (${L}−${w})·(${W}−${w}) = ${sGrass} m²).`,`Chi phí lát gạch lối đi: ${sPath} · ${pr.toLocaleString("vi-VN")} = ${vnd(sPath*pr)}.`];
+  }else if(k5===1){
+    const L=ri(r,16,24),W=ri(r,10,15),a=ri(r,4,7),b=ri(r,3,5),g=pk(r,[2,3,4]),P=2*(L+W),fence=P-g,S=L*W-a*b,pr=pk(r,[150000,180000,200000]);
+    b5Svg=svgB5V3(1,{L,W,a,b,g});
+    b5bQ=`Mảnh đất hình chữ L có kích thước bao ngoài ${L} m × ${W} m, bị khoét 1 góc hình chữ nhật ${a} m × ${b} m (như hình). (1) Tính chu vi mảnh đất và diện tích mảnh đất; (2) Người ta rào kín xung quanh mảnh đất nhưng chừa cửa cổng rộng ${g} m. Tính chi phí làm hàng rào biết giá ${vnd(pr)}/m dài.`;
+    b5bS=[`Chu vi mảnh đất: C = ${L} + ${W} + (${L-a}) + ${b} + ${a} + (${W-b}) = 2·(${L} + ${W}) = ${P} m.`,`Diện tích mảnh đất: S = ${L}·${W} − ${a}·${b} = ${L*W} − ${a*b} = ${S} m².`,`Chiều dài hàng rào (chừa cổng ${g} m): ${P} − ${g} = ${fence} m ⇒ Chi phí: ${fence} · ${pr.toLocaleString("vi-VN")} = ${vnd(fence*pr)}.`];
+  }else if(k5===2){
+    const L=ri(r,16,24),W=ri(r,10,14),d1=2*ri(r,3,5),d2=ri(r,4,W-4),sR=L*W,sTh=d1*d2/2,sYard=sR-sTh,tiles=sYard*4;
+    b5Svg=svgB5V3(2,{L,W,d1,d2});
+    b5bQ=`Khoảng sân HCN dài ${L} m, rộng ${W} m; ở giữa xây 1 bồn hoa hình thoi có hai đường chéo ${d1} m và ${d2} m (như hình). (1) Tính diện tích phần sân còn lại để lát gạch; (2) Cần dùng ít nhất bao nhiêu viên gạch vuông cạnh 50 cm để lát kín phần sân đó (coi mạch vữa không đáng kể)?`;
+    b5bS=[`Diện tích sân HCN: ${L} · ${W} = ${sR} m². Diện tích bồn hoa hình thoi: (${d1} · ${d2}) : 2 = ${sTh} m².`,`Diện tích phần sân lát gạch: S = ${sR} − ${sTh} = ${sYard} m².`,`Đổi 50 cm = 0,5 m ⇒ diện tích 1 viên gạch = 0,25 m² (tức 1 m² cần 4 viên) ⇒ Số viên gạch: ${sYard} · 4 = ${tiles} viên.`];
+  }else{
+    const[dx,h2,s]=pk(r,[[3,4,5],[6,8,10]]),a=2*ri(r,3,6),L=a+2*dx,h1=ri(r,6,10);
+    const P=L+a+2*h1+2*s,sRect=L*h1,sTrap=(L+a)*h2/2,sTot=sRect+sTrap,pr=pk(r,[80000,100000,120000]);
+    b5Svg=svgB5V3(3,{L,a,h1,h2,s});
+    b5bQ=`Mảnh vườn hình ghép gồm phần dưới là HCN dài ${L} m, rộng ${h1} m và phần trên là hình thang cân đáy nhỏ ${a} m, đáy lớn ${L} m, chiều cao ${h2} m, cạnh bên ${s} m (như hình). (1) Tính chu vi bao ngoài và tổng diện tích mảnh vườn; (2) Tính chi phí gieo cỏ toàn bộ mảnh vườn biết giá ${vnd(pr)}/m².`;
+    b5bS=[`Chu vi bao ngoài mảnh vườn: C = ${L} + ${a} + 2·${h1} + 2·${s} = ${P} m.`,`Diện tích HCN: ${L}·${h1} = ${sRect} m²; Diện tích hình thang cân: ((${L}+${a})·${h2}):2 = ${sTrap} m² ⇒ Tổng diện tích: ${sTot} m².`,`Chi phí gieo cỏ: ${sTot} · ${pr.toLocaleString("vi-VN")} = ${vnd(sTot*pr)}.`];
+  }
+
+  /* Bài 6 (0,75đ) — Chương V (CHUẨN 2 Ý 6a 0,25đ & 6b 0,5đ THEO SỬA ĐỔI 14/12!) */
+  const q6aBank=[
+    ["Trong các chữ cái in hoa: T, H, A, N, O, S — hãy chỉ ra chữ cái có CẢ trục đối xứng và tâm đối xứng, và chữ cái CHỈ có tâm đối xứng.","Có cả trục ĐX và tâm ĐX: H, O. Chỉ có tâm ĐX (không trục ĐX): N, S (còn T, A chỉ có trục ĐX)."],
+    ["Trong các chữ cái in hoa: M, I, N, H, X, Z — hãy liệt kê các chữ cái có trục đối xứng và các chữ cái có tâm đối xứng.","Có trục ĐX: M, I, H, X. Có tâm ĐX: I, N, H, X, Z (trong đó N, Z chỉ có tâm ĐX)."],
+    ["Trong các hình ảnh thực tế: biển báo cấm đi ngược chiều (hình tròn có thanh ngang), biển báo tam giác đều, cánh diều cân đối, chữ cái S — hình nào có tâm đối xứng?","Có tâm ĐX: biển báo cấm đi ngược chiều và chữ cái S (biển báo tam giác đều và cánh diều chỉ có trục ĐX, không tâm ĐX)."],
+    ["Trong các chữ cái in hoa: A, E, H, N, O, Z — chữ cái nào có đúng 1 trục đối xứng? Chữ cái nào chỉ có tâm đối xứng?","Có đúng 1 trục ĐX: A (trục dọc), E (trục ngang). Chỉ có tâm ĐX: N, Z (còn H, O có cả 2 trục/vô số trục và tâm ĐX)."],
+    ["Trong các hình ảnh thực tế: viên gạch hoa hình vuông, bông tuyết 6 cánh đều, chiếc lá cân đối, chong chóng 2 cánh — hình nào có trục ĐX mà KHÔNG có tâm ĐX? Hình nào có tâm ĐX mà KHÔNG có trục ĐX?","Có trục ĐX, không tâm ĐX: chiếc lá cân đối. Có tâm ĐX, không trục ĐX: chong chóng 2 cánh."],
+    ["Trong các chữ cái in hoa: B, C, H, I, S, X — phân loại chữ cái chỉ có trục đối xứng và chữ cái có cả trục ĐX lẫn tâm ĐX.","Chỉ có trục ĐX: B, C. Có cả trục ĐX và tâm ĐX: H, I, X (riêng S chỉ có tâm ĐX)."]
+  ][(id-1)%6];
+  const m6=(id-1)%6,d6=[
+    ["hoa 6 cánh trong lục giác đều","Có 6 trục đối xứng (3 đường chéo chính & 3 đường thẳng đi qua trung điểm cặp cạnh đối)","Có tâm đối xứng là tâm O của lục giác đều"],
+    ["gạch bông hình vuông","Có 4 trục đối xứng (2 đường chéo & 2 đường thẳng đi qua trung điểm cặp cạnh đối)","Có tâm đối xứng là giao điểm O của hai đường chéo"],
+    ["biển báo tam giác đều","Có 3 trục đối xứng (3 đường thẳng đi qua mỗi đỉnh và trung điểm cạnh đối diện)","KHÔNG có tâm đối xứng (vì khi xoay 180° quanh tâm hình bị lộn ngược, không trùng khít)"],
+    ["khung hình bình hành (≠ HCN/hình thoi)","Có 0 trục đối xứng (không có đường gấp đôi nào làm hai nửa trùng khít)","Có tâm đối xứng là giao điểm O của hai đường chéo"],
+    ["hình cánh bướm","Có đúng 1 trục đối xứng dọc đi qua thân bướm","KHÔNG có tâm đối xứng (xoay 180° đầu và đuôi đảo ngược)"],
+    ["họa tiết hình thoi (≠ hình vuông)","Có 2 trục đối xứng (chính là 2 đường chéo vuông góc của hình thoi)","Có tâm đối xứng là giao điểm O của hai đường chéo"]
+  ][m6];
+
+  return{id,bank:"v3",code:`6A3-KG${p2(id)}`,mc,essay:[
+    {n:1,pts:1.25,t:"Bài 1 (1,25đ) — Phép tính trên ℕ (Nâng cao)",ps:[{k:"a",p:.5,q:`Tính: ${b1aQ}`,s:b1aS},{k:"b",p:.75,q:`Tính hợp lí (${b1bT}): ${b1bQ}`,s:b1bS}]},
+    {n:2,pts:1,t:"Bài 2 (1,0đ) — Phép tính trên ℤ",ps:[{k:"a",p:.5,q:`Tính: ${b2aQ}`,s:b2aS},{k:"b",p:.5,q:`Tính hợp lí (${b2bT}): ${b2bQ}`,s:b2bS}]},
+    {n:3,pts:1.5,t:`Bài 3 (1,5đ) — Tìm số nguyên x (${b3cT})`,ps:[{k:"a",p:.5,q:`Tìm x ∈ ℤ: ${b3aQ}`,s:b3aS},{k:"b",p:.5,q:`Tìm x ∈ ℕ: ${b3bQ}`,s:b3bS},{k:"c",p:.5,q:b3cQ,s:b3cS}]},
+    {n:4,pts:2,t:`Bài 4 (2,0đ) — Chia hết & Toán thực tế (${b4bT})`,ps:[{k:"a",p:.5,q:b4aQ,s:b4aS},{k:"b",p:1.5,q:b4bQ,s:b4bS}]},
+    {n:5,pts:1.5,t:"Bài 5 (1,5đ) — Toán hình học thực tiễn (Hình ghép)",svg:b5Svg,ps:[{k:"a",p:.5,q:d5[0],s:[d5[1]]},{k:"b",p:1,q:b5bQ,s:b5bS}]},
+    {n:6,pts:.75,t:"Bài 6 (0,75đ) — Tính đối xứng của hình phẳng trong tự nhiên",m6,ps:[
+      {k:"a",p:.25,q:q6aBank[0],s:[q6aBank[1]]},
+      {k:"b",p:.5,q:`Quan sát hình vẽ (${d6[0]}): Chỉ rõ số trục đối xứng (mô tả vị trí các trục) và cho biết hình có tâm đối xứng không, ở vị trí nào?`,s:[`• Trục ĐX: ${d6[1]}.`,`• Tâm ĐX: ${d6[2]}.`]}
+    ]}
+  ]};
+}
+
+/* ===== 4. MODULE 1 UI: V3 KHÁ – GIỎI + V1–V2 CƠ BẢN, TIMER, RUBRIC, DRILL & SYNC ===== */
+const curBank=()=>S.p.bk==="v1"?"v1":"v3";
+const bankStore=()=>curBank()==="v3"?S.e3:S.e;
+const genByBank=(bk,id)=>bk==="v3"?genExamV3(id):genExam(id);
+let curId=(curBank()==="v3"?S.p.le3:S.p.le)||1,curF="all",curEx=null,tInt=null,tRun=false,gridCol=false;
 if(curId<1||curId>30)curId=1;
-const getSt=id=>(S.e[id]||(S.e[id]={a:{},t:5400,sub:false,sc:null,es:{}}));
+const getSt=(id,bk=curBank())=>{
+  const stMap=bk==="v3"?S.e3:S.e;
+  return stMap[id]||(stMap[id]={a:{},t:5400,sub:false,sc:null,es:{}});
+};
 const fClk=s=>`${p2(Math.floor(Math.max(0,s)/60))}:${p2(Math.max(0,s)%60)}`;
 const sumTL=st=>Object.values((st&&st.es)||{}).reduce((x,y)=>x+ +y,0);
 
@@ -1286,17 +1705,26 @@ function setGridCol(col){
 }
 
 function updProg(){
-  let d=0;for(let i=1;i<=30;i++)if(S.e[i]&&S.e[i].sub)d++;
-  $("#hprog").textContent=`Đã nộp: ${d}/30`;
-  const pb=$("#pbarFill"),pt=$("#pbarText");
+  const bk=curBank(),stMap=bankStore();
+  let d=0;for(let i=1;i<=30;i++)if(stMap[i]&&stMap[i].sub)d++;
+  $("#hprog").textContent=`${bk==="v3"?"V3 Khá–Giỏi":"Cơ bản"}: ${d}/30`;
+  const pb=$("#pbarFill"),pt=$("#pbarText"),pl=$("#pbarLabel");
   if(pb)pb.style.width=`${Math.round(d/30*100)}%`;
   if(pt)pt.textContent=`${d}/30 đã nộp`;
+  if(pl)pl.innerHTML=bk==="v3"
+    ?`Tiến độ 30 đề <strong>V3 Khá – Giỏi</strong> (<strong>30% NB · 30% TH · 40% VD · Ma trận 14/12</strong>):`
+    :`Tiến độ 30 đề <strong>V1–V2 Cơ bản</strong> (<strong>30% NB · 30% TH · 40% VD</strong>):`;
+  $$("[data-bk]").forEach(b=>{
+    const on=b.dataset.bk===bk;
+    b.classList.toggle("on",on);b.setAttribute("aria-pressed",String(on));
+  });
 }
 
 function drawGrid(){
+  const stMap=bankStore();
   let h="";
   for(let i=1;i<=30;i++){
-    const st=S.e[i],dn=!!(st&&st.sub),dr=!!(st&&!dn&&(Object.keys(st.a||{}).length||st.t<5400));
+    const st=stMap[i],dn=!!(st&&st.sub),dr=!!(st&&!dn&&(Object.keys(st.a||{}).length||st.t<5400));
     if(curF==="todo"&&dn||curF==="done"&&!dn)continue;
     const tl=sumTL(st);
     const lb=dn?`${st.sc.toFixed(2)}đ${tl>0?"+"+tl.toFixed(1):""}`:(dr?"Nháp":"90'");
@@ -1322,20 +1750,33 @@ function togT(){
   },1000);
 }
 
-function mkSync(id){
-  const st=getSt(id),ex=curEx&&curEx.id===id?curEx:genExam(id),wr=[];
+function mkSync(id,bk=curBank()){
+  const st=getSt(id,bk),ex=(curEx&&curEx.id===id&&((curEx.bank||"v1")===bk))?curEx:genByBank(bk,id),wr=[];
   ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push("C"+(i+1));});
-  const sc=st.sc!=null?st.sc.toFixed(2):"0.00",tl=sumTL(st);
-  return`6A3-DE${p2(id)}-${sc}D${tl>0?"-TL"+tl.toFixed(2):""}${wr.length?"-SAI:"+wr.join(","):"-FULL"}`;
+  const sc=st.sc!=null?st.sc.toFixed(2):"0.00",tl=sumTL(st),pfx=bk==="v3"?"KG":"DE";
+  return`6A3-${pfx}${p2(id)}-${sc}D${tl>0?"-TL"+tl.toFixed(2):""}${wr.length?"-SAI:"+wr.join(","):"-FULL"}`;
 }
 
 function selEx(id,fromUser=false){
-  stopT();curId=id;S.p.le=id;save();curEx=genExam(id);drawGrid();drawEx();
+  const bk=curBank();
+  stopT();curId=id;
+  if(bk==="v3")S.p.le3=id;else S.p.le=id;
+  save();curEx=genByBank(bk,id);drawGrid();drawEx();
   if(fromUser&&window.innerWidth<=768){
     setGridCol(true);
     const eh=$("#ehost");
     if(eh)eh.scrollIntoView({behavior:"smooth",block:"start"});
   }
+}
+
+function setBank(bk){
+  if(!["v3","v1"].includes(bk))return;
+  S.p.bk=bk;
+  const nextId=(bk==="v3"?S.p.le3:S.p.le)||1;
+  curId=(nextId>=1&&nextId<=30)?nextId:1;
+  save();
+  selEx(curId,false);
+  toast(bk==="v3"?"🌟 Đã chuyển sang Bộ V3: 30 Đề Khá – Giỏi (Ma trận 14/12)":"📘 Đã chuyển sang Bộ V1–V2: 30 Đề Cơ bản");
 }
 
 function renderResultActions(ex,st,wr){
@@ -1351,18 +1792,22 @@ function renderResultActions(ex,st,wr){
 }
 
 function drawEx(){
-  const ex=curEx,st=getSt(ex.id),host=$("#ehost"),L=["A","B","C","D"];
+  const ex=curEx,bk=ex.bank==="v3"?"v3":"v1",st=getSt(ex.id,bk),host=$("#ehost"),L=["A","B","C","D"];
   const wr=[];if(st.sub)ex.mc.forEach((q,i)=>{if(st.a[i]!==q.ans)wr.push(i);});
-  const tl=sumTL(st);
+  const tl=sumTL(st),isV3=bk==="v3";
+  const pbTit=$("#pbTit");
+  if(pbTit)pbTit.textContent=isV3?`ĐỀ ÔN TẬP CUỐI HK1 TOÁN 6 (V3 KHÁ – GIỎI · ${ex.code})`:`ĐỀ ÔN TẬP CUỐI HỌC KÌ I — MÔN TOÁN 6 (${ex.code})`;
+
   let h=`<div class="ehead">
     <div>
       <div class="row">
         <span class="bg bg-p">${ex.code}</span>
+        ${isV3?`<span class="bg bg-wn">🌟 V3 Khá – Giỏi · Ma trận 14/12</span>`:`<span class="bg">📘 Bộ Cơ bản V1–V2</span>`}
         <span class="bg">90' · 30% NB · 30% TH · 40% VD</span>
         <span class="bg bg-ok no-p">💾 Tự lưu nháp</span>
       </div>
-      <h2 class="mtitle">ĐỀ KIỂM TRA CUỐI HỌC KÌ I — ĐỀ SỐ ${p2(ex.id)}</h2>
-      <small class="mu">Toán 6 · Lớp 6A3 Trường THCS Thành An · SGK Kết nối tri thức · Chuẩn Sở GDĐT Ninh Bình</small>
+      <h2 class="mtitle">${isV3?`ĐỀ KIỂM TRA CUỐI HK1 (V3 KHÁ – GIỎI) — ĐỀ SỐ ${p2(ex.id)}`:`ĐỀ KIỂM TRA CUỐI HỌC KÌ I — ĐỀ SỐ ${p2(ex.id)}`}</h2>
+      <small class="mu">Toán 6 · Lớp 6A3 Trường THCS Thành An · SGK Kết nối tri thức · Chuẩn Sở GDĐT Ninh Bình${isV3?" (Cụm CM số 02 · Sửa đổi 14/12)":""}</small>
     </div>
     <div class="tbox no-p">
       <span>⏱</span>
@@ -1373,10 +1818,10 @@ function drawEx(){
   </div>`;
 
   if(st.sub){
-    const sc=mkSync(ex.id);
+    const sc=mkSync(ex.id,bk);
     h+=`<div class="rban no-p">
       <div>
-        <strong>Kết quả Đề ${p2(ex.id)}:</strong> TN <strong>${st.sc.toFixed(2)}/2,00đ</strong> (${8-wr.length}/8 đúng)<span id="tlSum">${tl>0?` · TL tự chấm: <strong>${tl.toFixed(2)}/8,00đ</strong> · <strong>Tổng: ${(st.sc+tl).toFixed(2)}/10đ</strong>`:""}</span>
+        <strong>Kết quả ${isV3?"Đề Khá – Giỏi":"Đề"} ${p2(ex.id)}:</strong> TN <strong>${st.sc.toFixed(2)}/2,00đ</strong> (${8-wr.length}/8 đúng)<span id="tlSum">${tl>0?` · TL tự chấm: <strong>${tl.toFixed(2)}/8,00đ</strong> · <strong>Tổng: ${(st.sc+tl).toFixed(2)}/10đ</strong>`:""}</span>
         <div class="row" style="margin-top:6px">
           <span class="mu" style="font-size:.85em">Mã báo cáo:</span>
           <span class="scode" id="scv">${sc}</span>
@@ -1444,8 +1889,11 @@ function drawEx(){
 
   $("#btim").onclick=togT;
   $("#brst").onclick=()=>{
-    if(!confirm(`Làm lại Đề ${p2(ex.id)} từ đầu?`))return;
-    stopT();S.e[ex.id]={a:{},t:5400,sub:false,sc:null,es:{}};save();drawGrid();drawEx();toast("Đã đặt lại Đề "+p2(ex.id));
+    if(!confirm(`Làm lại ${ex.code} từ đầu?`))return;
+    stopT();
+    const stMap=bk==="v3"?S.e3:S.e;
+    stMap[ex.id]={a:{},t:5400,sub:false,sc:null,es:{}};
+    save();drawGrid();drawEx();toast("Đã đặt lại "+ex.code);
   };
   $$(".opt",host).forEach(b=>b.onclick=()=>{
     const qi=+b.dataset.q,oi=+b.dataset.o;st.a[qi]=oi;save();
@@ -1459,7 +1907,7 @@ function drawEx(){
     st.sub=true;st.sc=ok*.25;save();drawGrid();drawEx();
     SFX.submit(ok===8);
     if(ok===8)launchFireworks();
-    toast(`Đề ${p2(ex.id)}: ${ok}/8 đúng (${st.sc.toFixed(2)}đ)`);
+    toast(`${ex.code}: ${ok}/8 đúng (${st.sc.toFixed(2)}đ)`);
   };
   $$("[data-sol]",host).forEach(b=>b.onclick=()=>{
     const p=$(`#sol-${b.dataset.sol}`,host),o=p.classList.toggle("on");
@@ -1483,7 +1931,7 @@ function drawEx(){
     const bi=+inp.dataset.rb;st.es[bi]=+inp.value;
     $(`#rv-${bi}`,host).textContent=(+inp.value).toFixed(2);
     save();drawGrid();
-    const sc=$("#scv");if(sc)sc.textContent=mkSync(ex.id);
+    const sc=$("#scv");if(sc)sc.textContent=mkSync(ex.id,bk);
     const tlEl=$("#tlSum");
     if(tlEl&&st.sub){
       const ntl=sumTL(st);
@@ -1493,22 +1941,22 @@ function drawEx(){
   });
   const cp=$("#bcp");
   if(cp)cp.onclick=()=>{
-    const c=mkSync(ex.id);
+    const c=mkSync(ex.id,bk);
     copyOffline(c,ok=>toast(ok?"✅ Đã sao chép mã: "+c:"Mã báo cáo: "+c));
   };
 }
 
-/* Targeted Mistake Drill Modal */
+/* Targeted Mistake Drill Modal (Supports both V3 Khá – Giỏi and V1–V2 Basic variants) */
 function openDrill(ex,wr){
   let sd=Date.now()%100000,varMode=false;
-  const gs=[gQ1,gQ2,gQ3,gQ4,gQ5,gQ6,gQ7,gQ8],L=["A","B","C","D"];
+  const gs=ex.bank==="v3"?[g3Q1,g3Q2,g3Q3,g3Q4,g3Q5,g3Q6,g3Q7,g3Q8]:[gQ1,gQ2,gQ3,gQ4,gQ5,gQ6,gQ7,gQ8],L=["A","B","C","D"];
   const draw=()=>{
     const its=wr.map(qi=>{
       if(!varMode)return ex.mc[qi];
       const vMax=(qi===4||qi===6||qi===7)?5:2;
       return gs[qi](rng32(sd+qi*997),ri(rng32(sd+qi*31),0,vMax));
     });
-    let h=`<div class="row btw" style="margin-bottom:10px"><span class="bg bg-wn">Luyện ${wr.length} câu sai · Đề ${p2(ex.id)}</span><button type="button" class="btn bs bp" id="bdv">${varMode?"🎲 Đổi biến thể mới":"✨ Sinh biến thể tương tự"}</button></div>`;
+    let h=`<div class="row btw" style="margin-bottom:10px"><span class="bg bg-wn">Luyện ${wr.length} câu sai · ${ex.code}</span><button type="button" class="btn bs bp" id="bdv">${varMode?"🎲 Đổi biến thể mới":"✨ Sinh biến thể tương tự"}</button></div>`;
     its.forEach((q,di)=>{
       h+=`<div class="qc" id="dq-${di}">
         <div class="row" style="margin-bottom:5px"><span class="bg bg-p">Câu ${q.id}</span><span class="bg">${q.ch}</span>${varMode?'<span class="bg bg-wn">Biến thể</span>':""}</div>
@@ -1517,7 +1965,7 @@ function openDrill(ex,wr){
         <div class="exp" id="de-${di}" style="display:none"></div>
       </div>`;
     });
-    modal(`🎯 Luyện câu sai — Đề ${p2(ex.id)}`,h);
+    modal(`🎯 Luyện câu sai — ${ex.code}`,h);
     $("#bdv").onclick=()=>{varMode=true;sd+=137;draw();};
     $$("[data-dq]",$("#mbod")).forEach(b=>b.onclick=()=>{
       const di=+b.dataset.dq,oi=+b.dataset.do,q=its[di];
@@ -1529,18 +1977,18 @@ function openDrill(ex,wr){
   draw();
 }
 
-/* Portable State Sync Lookup + JSON Backup/Restore Modal */
+/* Portable State Sync Lookup + JSON Backup/Restore Modal (Supports V3 KG & V1 DE) */
 $("#bimp").onclick=()=>{
   modal("📥 Tra cứu Mã Báo Cáo & Sao lưu JSON",`
-    <p class="mu" style="margin-top:0">Dán mã học sinh gửi (VD: <code class="mono">6A3-DE01-1.75D-TL6.50-SAI:C4</code> hoặc <code class="mono">6A3-DE01-2.00D-FULL</code>) để xem nhanh kết quả và mở thẳng đúng đề.</p>
+    <p class="mu" style="margin-top:0">Dán mã học sinh gửi — hỗ trợ cả <strong>V3 Khá – Giỏi</strong> (<code class="mono">6A3-KG01-2.00D-FULL</code>) lẫn <strong>Cơ bản</strong> (<code class="mono">6A3-DE01-1.75D-TL6.50-SAI:C4</code>).</p>
     <div class="row" style="margin-bottom:10px">
-      <input id="syin" class="sin mono" placeholder="6A3-DE01-1.75D-TL6.50-SAI:C4">
+      <input id="syin" class="sin mono" placeholder="6A3-KG01-2.00D-TL7.50-FULL">
       <button type="button" class="btn bp" id="syp">Giải mã</button>
     </div>
     <div id="syout"></div>
     <div class="bkp-box">
-      <strong style="display:block;margin-bottom:4px">💾 Sao lưu &amp; Khôi phục toàn bộ tiến độ 30 đề (.json)</strong>
-      <small class="mu" style="display:block;margin-bottom:9px">Xuất hoặc nhập lại toàn bộ trạng thái làm bài, điểm tự chấm và tùy chọn giao diện (localStorage).</small>
+      <strong style="display:block;margin-bottom:4px">💾 Sao lưu &amp; Khôi phục toàn bộ tiến độ (V3 + Cơ bản, .json)</strong>
+      <small class="mu" style="display:block;margin-bottom:9px">Xuất hoặc nhập lại toàn bộ trạng thái làm bài 60 đề (30 đề V3 Khá – Giỏi + 30 đề Cơ bản), điểm tự chấm và tùy chọn giao diện.</small>
       <div class="row">
         <button type="button" class="btn bs" id="bexpj">⬇️ Sao lưu tiến độ</button>
         <button type="button" class="btn bs" id="bimpj">⬆️ Khôi phục</button>
@@ -1549,14 +1997,15 @@ $("#bimp").onclick=()=>{
     </div>
   `);
   const runDecode=()=>{
-    const m=$("#syin").value.trim().toUpperCase().match(/^6A3-DE(\d{2})-(\d+(?:\.\d+)?)D(?:-TL(\d+(?:\.\d+)?))?-(FULL|SAI:[C0-9,]+)$/);
-    if(!m||+m[1]<1||+m[1]>30){
-      $("#syout").innerHTML=`<div class="trap">Mã chưa đúng định dạng (VD: <code>6A3-DE01-1.75D-TL6.50-SAI:C4</code>).</div>`;
+    const m=$("#syin").value.trim().toUpperCase().match(/^6A3-(KG|DE)(\d{2})-(\d+(?:\.\d+)?)D(?:-TL(\d+(?:\.\d+)?))?-(FULL|SAI:[C0-9,]+)$/);
+    if(!m||+m[2]<1||+m[2]>30){
+      $("#syout").innerHTML=`<div class="trap">Mã chưa đúng định dạng (VD: <code>6A3-KG01-1.75D-TL6.50-SAI:C4</code> hoặc <code>6A3-DE01-2.00D-FULL</code>).</div>`;
       return;
     }
-    const de=+m[1],tn=+m[2],tl=m[3]?+m[3]:null;
-    $("#syout").innerHTML=`<div class="qc ok"><strong>Đề số ${p2(de)}</strong> · Trắc nghiệm: <strong>${tn.toFixed(2)}/2,00đ</strong>${tl!==null?` · Tự luận: <strong>${tl.toFixed(2)}/8,00đ</strong> · <strong>Tổng: ${(tn+tl).toFixed(2)}/10đ</strong>`:""}<br>Câu trắc nghiệm sai: <strong>${m[4]==="FULL"?"Không sai câu nào (8/8)!":m[4].replace("SAI:","")}</strong><div style="margin-top:9px"><button type="button" class="btn bs bp" id="opde">Mở Đề ${p2(de)}</button></div></div>`;
-    $("#opde").onclick=()=>{closeM();selEx(de,true);};
+    const bk=m[1]==="KG"?"v3":"v1",de=+m[2],tn=+m[3],tl=m[4]?+m[4]:null;
+    const lbl=bk==="v3"?`Đề V3 Khá – Giỏi số ${p2(de)}`:`Đề Cơ bản số ${p2(de)}`;
+    $("#syout").innerHTML=`<div class="qc ok"><strong>${lbl}</strong> · Trắc nghiệm: <strong>${tn.toFixed(2)}/2,00đ</strong>${tl!==null?` · Tự luận: <strong>${tl.toFixed(2)}/8,00đ</strong> · <strong>Tổng: ${(tn+tl).toFixed(2)}/10đ</strong>`:""}<br>Câu trắc nghiệm sai: <strong>${m[5]==="FULL"?"Không sai câu nào (8/8)!":m[5].replace("SAI:","")}</strong><div style="margin-top:9px"><button type="button" class="btn bs bp" id="opde">Mở ${lbl}</button></div></div>`;
+    $("#opde").onclick=()=>{closeM();S.p.bk=bk;selEx(de,true);};
   };
   $("#syp").onclick=runDecode;
   $("#syin").addEventListener("keydown",e=>{if(e.key==="Enter")runDecode();});
@@ -1565,11 +2014,11 @@ $("#bimp").onclick=()=>{
   $("#bexpj").onclick=()=>{
     try{
       const d=new Date(),ds=`${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}`;
-      const payload={app:"on-tap-toan6-6a3-thanh-an",version:2,storageKey:SK,exportedAt:d.toISOString(),data:S};
+      const payload={app:"on-tap-toan6-6a3-thanh-an",version:3,storageKey:SK,exportedAt:d.toISOString(),data:S};
       const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
       const url=URL.createObjectURL(blob);
       const a=document.createElement("a");
-      a.href=url;a.download=`toan6-6a3-tien-do-${ds}.json`;
+      a.href=url;a.download=`toan6-6a3-v3-tien-do-${ds}.json`;
       document.body.appendChild(a);a.click();document.body.removeChild(a);
       setTimeout(()=>URL.revokeObjectURL(url),1000);
       SFX.ting();
@@ -1577,7 +2026,7 @@ $("#bimp").onclick=()=>{
     }catch{toast("❌ Không thể xuất file sao lưu JSON.");}
   };
 
-  /* Nhập file JSON khôi phục tiến độ */
+  /* Nhập file JSON khôi phục tiến độ (hỗ trợ cả bản sao lưu V2 lẫn V3) */
   $("#bimpj").onclick=()=>$("#fimpj").click();
   $("#fimpj").onchange=ev=>{
     const file=ev.target.files&&ev.target.files[0];
@@ -1587,37 +2036,42 @@ $("#bimp").onclick=()=>{
       try{
         const raw=JSON.parse(String(reader.result||""));
         const src=(raw&&typeof raw==="object"&&raw.data&&typeof raw.data==="object")?raw.data:raw;
-        if(!src||typeof src!=="object"||typeof src.e!=="object"||Array.isArray(src.e)){
+        if(!src||typeof src!=="object"||(typeof src.e!=="object"&&typeof src.e3!=="object")){
           throw new Error("invalid");
         }
-        const cleanE={};
-        let subCount=0;
-        for(let i=1;i<=30;i++){
-          const item=src.e[i]||src.e[String(i)];
-          if(item&&typeof item==="object"){
-            cleanE[i]={
-              a:(item.a&&typeof item.a==="object")?item.a:{},
-              t:(typeof item.t==="number"&&item.t>=0&&item.t<=5400)?item.t:5400,
-              sub:!!item.sub,
-              sc:(typeof item.sc==="number")?item.sc:null,
-              es:(item.es&&typeof item.es==="object")?item.es:{}
-            };
-            if(cleanE[i].sub)subCount++;
+        const sanitizeMap=mp=>{
+          const out={};let cnt=0;
+          if(!mp||typeof mp!=="object"||Array.isArray(mp))return{out,cnt};
+          for(let i=1;i<=30;i++){
+            const item=mp[i]||mp[String(i)];
+            if(item&&typeof item==="object"){
+              out[i]={
+                a:(item.a&&typeof item.a==="object")?item.a:{},
+                t:(typeof item.t==="number"&&item.t>=0&&item.t<=5400)?item.t:5400,
+                sub:!!item.sub,
+                sc:(typeof item.sc==="number")?item.sc:null,
+                es:(item.es&&typeof item.es==="object")?item.es:{}
+              };
+              if(out[i].sub)cnt++;
+            }
           }
-        }
-        S.e=cleanE;
+          return{out,cnt};
+        };
+        const r1=sanitizeMap(src.e),r3=sanitizeMap(src.e3);
+        S.e=r1.out;S.e3=r3.out;
         if(src.p&&typeof src.p==="object"){
           S.p=Object.assign({},S.p,src.p);
           if(!["sun","cloud","night"].includes(S.p.th))S.p.th=S.p.dk?"night":"sun";
           if(!["sm","md","lg","tv"].includes(S.p.fs))S.p.fs=S.p.tv?"tv":"md";
+          if(!["v3","v1"].includes(S.p.bk))S.p.bk="v3";
           S.p.snd=!!S.p.snd;
         }
         save();applyP();
-        const nextId=(S.p.le>=1&&S.p.le<=30)?S.p.le:curId;
-        selEx(nextId,false);
-        $("#syout").innerHTML=`<div class="qc ok"><strong>✅ Khôi phục tiến độ thành công!</strong> Đã nạp dữ liệu 30 đề (<strong>${subCount}/30 đề đã nộp</strong>) từ file <code class="mono">${file.name.replace(/</g,"&lt;")}</code>.</div>`;
+        const nextId=(curBank()==="v3"?S.p.le3:S.p.le)||1;
+        selEx((nextId>=1&&nextId<=30)?nextId:1,false);
+        $("#syout").innerHTML=`<div class="qc ok"><strong>✅ Khôi phục tiến độ thành công!</strong> Đã nạp <strong>V3 Khá – Giỏi: ${r3.cnt}/30</strong> và <strong>Cơ bản: ${r1.cnt}/30</strong> đề đã nộp từ file <code class="mono">${file.name.replace(/</g,"&lt;")}</code>.</div>`;
         SFX.ting();
-        toast(`✅ Đã khôi phục tiến độ (${subCount}/30 đề đã nộp)!`);
+        toast(`✅ Đã khôi phục tiến độ (V3: ${r3.cnt}/30 · Cơ bản: ${r1.cnt}/30)!`);
       }catch{
         $("#syout").innerHTML=`<div class="trap">❌ File JSON không hợp lệ hoặc sai định dạng sao lưu Toán 6 · 6A3.</div>`;
         toast("❌ File sao lưu JSON không hợp lệ!");
@@ -1628,6 +2082,7 @@ $("#bimp").onclick=()=>{
 };
 $("#bprt").onclick=()=>window.print();
 $("#begt").onclick=()=>setGridCol(!gridCol);
+$$("[data-bk]").forEach(b=>b.onclick=()=>setBank(b.dataset.bk));
 $$("[data-f]").forEach(b=>b.onclick=()=>{
   $$("[data-f]").forEach(x=>x.classList.remove("on"));
   b.classList.add("on");curF=b.dataset.f;
@@ -2154,7 +2609,7 @@ $("#bsnd").onclick=()=>{
   else toast("🔇 Đã bật lá chắn im lặng tuyệt đối");
 };
 
-window.__T6__={genExam,CHS,ZG_DECKS};
+window.__T6__={genExam,genExamV3,CHS,ZG_DECKS};
 applyP();
 selEx(curId,false);
 })();
