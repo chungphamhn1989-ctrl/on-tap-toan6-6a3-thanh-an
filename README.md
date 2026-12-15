@@ -7,7 +7,7 @@ Repository được tổ chức tách bạch theo từng thư mục con riêng b
 | STT | Ứng dụng / Học liệu | Đường dẫn trực tiếp |
 | :-: | :--- | :--- |
 | 🏠 | **Trang Cổng Tổng Hợp (Menu chính)** | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/ |
-| 1 | **📐 Ôn Tập Cuối HK1 Toán 6 · Lớp 6A3 THCS Thành An (2026–2027)** *(30 Đề thi thử, 5 Lab SVG, Trạm Săn Bẫy Zero-G)* | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/on-tap-toan6-hk1-6a3/ |
+| 1 | **🤖 Trợ lý AI lớp 6 môn Toán · Lớp 6A3 THCS Thành An (2026–2027)** *(AI gợi ý không lộ đáp án, 30 Đề V3 Khá – Giỏi + 30 Đề Cơ bản, 5 Lab SVG, Zero-G)* | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/on-tap-toan6-hk1-6a3/ |
 | 2 | **🧬 Tự Học Sinh Học 9 · Ôn Thi Chuyên & HSG (KHTN 9)** *(5 Chuyên đề & 5 Lab SVG tương tác, 15 Đề, 50 Thẻ Zero-G)* | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/tu-hoc-sinh-hoc-9/ |
 | 3 | **🎁 Sổ Tay Prompt AI Thực Chiến — Trường THCS Minh Hưng** *(40 mẫu Prompt 5 thành phần + 4 Bí kíp Cầm tay Chỉ việc)* | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/so-tay-prompt-thcs-minh-hung/ |
 | 4 | **🎁 Sổ Tay Prompt AI Thực Chiến (v2.0) — Trường THCS Phan Bội Châu** *(Bộ chọn nhanh Khối 6–9, ĐT/Zalo: 0335.940.968)* | https://chungphamhn1989-ctrl.github.io/on-tap-toan6-6a3-thanh-an/so-tay-prompt-thcs-phan-boi-chau/ |
