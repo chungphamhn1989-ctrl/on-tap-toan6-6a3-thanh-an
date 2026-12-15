@@ -528,6 +528,65 @@ footer{
 }
 .print-banner{display:none}
 
+/* SOCRATIC AI TUTOR (HINT-ONLY · 6-COMPONENT PROMPT · OFFLINE + OPTIONAL GEMINI) */
+.bai{
+  background:linear-gradient(135deg,var(--p),var(--pd));
+  border-color:rgba(255,255,255,.35);color:#fff;
+}
+.bai:hover{filter:brightness(1.08)}
+html[data-theme="night"] .bai{color:#07141d}
+.b-aiq{
+  border-color:var(--pb);background:var(--pl);color:var(--p);
+}
+.b-aiq:hover{background:var(--p);border-color:var(--p);color:#fff}
+html[data-theme="night"] .b-aiq:hover{color:#07141d}
+.ai-mod{
+  max-width:780px;width:100%;max-height:92vh;
+  display:flex;flex-direction:column;gap:10px;
+}
+.ai-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ai-sel{
+  flex:1;min-width:190px;padding:7px 10px;border-radius:8px;
+  border:1.5px solid var(--bd);background:var(--s2);font-size:.86em;font-weight:600;max-width:100%;
+}
+.ai-log{
+  min-height:175px;max-height:36vh;overflow-y:auto;flex-shrink:0;
+  background:var(--s2);border:1.5px solid var(--bd);border-radius:12px;
+  padding:11px;display:flex;flex-direction:column;gap:9px;
+}
+.ai-msg{
+  padding:10px 12px;border-radius:12px;font-size:.91em;line-height:1.52;
+  max-width:94%;text-wrap:pretty;word-break:break-word;
+}
+.ai-bot{
+  align-self:flex-start;background:var(--sf);border:1.5px solid var(--bd);
+  border-bottom-left-radius:4px;
+}
+.ai-usr{
+  align-self:flex-end;background:var(--pl);border:1.5px solid var(--p);
+  border-bottom-right-radius:4px;
+}
+.ai-mh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:5px;font-size:.83em}
+.ai-inw{display:flex;gap:8px;align-items:flex-end}
+.ai-ta{
+  flex:1;min-width:0;min-height:56px;max-height:130px;resize:vertical;
+  padding:9px 11px;border-radius:10px;border:1.5px solid var(--bd);
+  background:var(--s2);font:inherit;color:var(--in);
+}
+.ai-ta:focus{outline:none;border-color:var(--p);background:var(--sf)}
+.ai-det{
+  border:1.5px solid var(--bd);border-radius:10px;background:var(--s2);padding:8px 11px;font-size:.86em;
+}
+.ai-det summary{cursor:pointer;font-weight:800;color:var(--in);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ai-det summary::-webkit-details-marker{display:none}
+.ai-pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0}
+@media(max-width:640px){.ai-pgrid{grid-template-columns:1fr}}
+.ai-pitem{background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:7px 9px;font-size:.92em}
+.ai-pre{
+  margin:8px 0 0;padding:10px;border-radius:8px;background:var(--sf);border:1px dashed var(--bd2);
+  font-size:.82em;white-space:pre-wrap;word-break:break-word;max-height:170px;overflow-y:auto;
+}
+
 /* MOBILE OPTIMIZATION (<=768px & 360px SAFE, >=48x48px TOUCH TARGETS, GAP >=8px) */
 @media(max-width:768px){
   body{padding-bottom:calc(82px + env(safe-area-inset-bottom,0px))}
@@ -539,6 +598,7 @@ footer{
   .topbar .nav{display:none}
   .brand{flex:1 1 200px}
   .tools{width:100%;gap:8px}
+  .bai{flex:1;justify-content:center}
   .tgrp{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:4px}
   .fgrp-row{width:100%;display:flex;align-items:stretch;gap:8px}
   .fgrp{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:4px}
@@ -552,8 +612,10 @@ footer{
   .row,.ctabs{gap:8px}
   .egrid{grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}
   .ex{min-height:52px;min-width:48px;padding:8px 4px;font-size:.82em}
-  .sin{min-width:0;width:100%;min-height:48px}
+  .sin,.ai-sel{min-width:0;width:100%;min-height:48px}
   .rtop .sin{flex:1 1 100%}
+  .ai-inw{flex-direction:column;align-items:stretch}
+  .ai-log{max-height:34vh}
   .tbox{width:100%;justify-content:space-between}
   .rban{padding:12px}
   .mnav{
@@ -587,7 +649,7 @@ footer{
 @page{size:A4;margin:13mm 14mm}
 @media print{
   html,body{background:#fff!important;color:#000!important;font-size:11pt!important;line-height:1.45!important;padding-bottom:0!important}
-  .topbar,.no-p,.mnav,#fwCv,footer,.toast,.mbg{display:none!important}
+  .topbar,.no-p,.mnav,#fwCv,footer,.toast,.mbg,.bai,.b-aiq{display:none!important}
   .wrap{max-width:100%!important;padding:0!important}
   .view{padding:0!important}
   .card{box-shadow:none!important;border:0!important;padding:0!important;background:#fff!important}
@@ -621,6 +683,7 @@ footer{
     </nav>
     <div class="tools">
       <span class="pp" id="hprog">Đã nộp: 0/30</span>
+      <button type="button" class="ib bai" id="baiOpen" title="Gia sư AI Socratic: Gợi ý từng bước, KHÔNG đưa ra đáp án">🤖 Hỏi AI gợi ý</button>
       <div class="sgrp tgrp" role="group" aria-label="Chế độ chống lóa thời tiết">
         <button type="button" class="sb on" data-th="sun" aria-pressed="true" title="Nắng gắt — Chống chói Smart Tivi (Mặc định)"><span class="dot dot-sun" aria-hidden="true"></span><span>Nắng gắt</span></button>
         <button type="button" class="sb" data-th="cloud" aria-pressed="false" title="Trời râm — Dịu mắt"><span class="dot dot-cloud" aria-hidden="true"></span><span>Trời râm</span></button>
@@ -735,6 +798,66 @@ footer{
       <button type="button" class="btn bs" id="mcls">✕ Đóng</button>
     </div>
     <div id="mbod"></div>
+  </div>
+</div>
+
+<div class="mbg no-p" id="aiBg" role="dialog" aria-modal="true" aria-labelledby="aiTit">
+  <div class="mod ai-mod">
+    <div class="row btw">
+      <h3 id="aiTit" style="margin:0">🤖 Gia Sư AI Socratic 6A3</h3>
+      <button type="button" class="btn bs" id="aiCls">✕ Đóng</button>
+    </div>
+    <div class="row" style="margin-top:-4px">
+      <span class="bg bg-ok">🛡️ Chỉ gợi ý · Không lộ đáp án</span>
+      <span class="bg bg-p" id="aiModeBadge">⚡ Offline 0đ</span>
+    </div>
+
+    <div class="ai-bar">
+      <select class="ai-sel" id="aiPick" aria-label="Chọn nhanh câu hỏi trong đề đang mở">
+        <option value="">📥 Chọn câu trong đề hiện tại — hoặc gõ câu hỏi bên ngoài ↓</option>
+      </select>
+      <button type="button" class="btn bs" id="aiClr" title="Xóa cuộc trò chuyện hiện tại">🗑️ Mới</button>
+    </div>
+
+    <div class="ai-log" id="aiLog" aria-live="polite"></div>
+
+    <div class="row" id="aiChips">
+      <button type="button" class="btn bs bp" id="aiStep2">💡 Nấc 2: Bước mở đầu &amp; Bẫy</button>
+      <button type="button" class="btn bs" id="aiStep3">🧭 Nấc 3: Câu hỏi dẫn dắt</button>
+      <button type="button" class="btn bs" id="aiCpPr">📋 Chép Prompt 6 thành phần</button>
+    </div>
+
+    <div class="ai-inw">
+      <textarea class="ai-ta" id="aiIn" rows="2" placeholder="Nhập hoặc dán câu hỏi Toán 6 (trong bộ đề hay bên ngoài), hoặc nhắn suy nghĩ của em... (Enter gửi, Shift+Enter xuống dòng)" aria-label="Nhập câu hỏi Toán 6 cần AI gợi ý"></textarea>
+      <button type="button" class="btn bp" id="aiSend">🚀 Hỏi gợi ý</button>
+    </div>
+
+    <details class="ai-det" id="aiDetPrompt">
+      <summary><span>🧩 Khung Prompt Socratic chuẩn 6 thành phần (Tự động lắp sẵn)</span><span class="bg bg-p">6 thành phần</span></summary>
+      <div class="ai-pgrid">
+        <div class="ai-pitem"><strong>1. Vai trò (Role):</strong> Gia sư Socratic Thầy Túc Toán 6 (thân thiện, khích lệ tự tư duy).</div>
+        <div class="ai-pitem"><strong>2. Ngữ cảnh (Context):</strong> 5 chương SGK KNTT HK1 · Ma trận 14/12 (không dùng kiến thức vượt cấp, không ước âm ở tìm x).</div>
+        <div class="ai-pitem"><strong>3. Lá chắn cấm lộ đáp án (Guardrails):</strong> Tuyệt đối không đưa kết quả cuối, không chọn A/B/C/D, không giải hộ dù học sinh xin.</div>
+        <div class="ai-pitem"><strong>4. Gợi ý 3 nấc (Scaffolding):</strong> Nấc 1 công thức nền → Nấc 2 bước đầu &amp; soi bẫy → Nấc 3 câu hỏi tự chốt.</div>
+        <div class="ai-pitem"><strong>5. Định dạng (Format):</strong> Ngắn gọn ≤ 130 từ, gạch đầu dòng rõ, kết thúc bằng 1 câu hỏi nhỏ.</div>
+        <div class="ai-pitem"><strong>6. Bài toán đầu vào (Input):</strong> Tự động gắn câu hỏi trong bộ đề hoặc câu hỏi ngoài học sinh vừa nhập.</div>
+      </div>
+      <div class="row btw" style="margin-top:6px">
+        <small class="mu">Prompt lắp ghép tự động cho câu hiện tại (dán sang Gemini / ChatGPT nếu muốn hỏi thêm):</small>
+        <button type="button" class="btn bs" id="aiCpPr2">📋 Sao chép</button>
+      </div>
+      <pre class="ai-pre mono" id="aiPromptPre"></pre>
+    </details>
+
+    <details class="ai-det">
+      <summary><span>⚙️ Chế độ AI Trực Tuyến (Tùy chọn · Gemini API Key cá nhân)</span><span class="mu">Mặc định: Offline 100%</span></summary>
+      <p class="mu" style="margin:7px 0">Mặc định web chạy <strong>Trợ lý Socratic Offline 100% (0đ, không cần Key hay mạng)</strong>. Nếu thầy/phụ huynh muốn kết nối trực tiếp mô hình Gemini cho mọi câu hỏi mở bên ngoài, có thể dán Gemini API Key cá nhân (chỉ lưu cục bộ trong máy này, không chia sẻ ra ngoài):</p>
+      <div class="row">
+        <input type="password" id="aiKeyIn" class="sin mono" placeholder="AIza... (Tùy chọn — để trống dùng Offline)" autocomplete="off" aria-label="Gemini API Key cá nhân">
+        <button type="button" class="btn bs bp" id="aiKeySave">💾 Lưu Key</button>
+        <button type="button" class="btn bs" id="aiKeyDel">✕ Xóa Key</button>
+      </div>
+    </details>
   </div>
 </div>
 
@@ -1016,6 +1139,570 @@ function openCertModal(ex,st){
     }catch{toast("Không thể tải ảnh trên trình duyệt này.");}
   };
 }
+
+/* ===== 1E. GIA SƯ AI SOCRATIC 6A3 (PROMPT 6 THÀNH PHẦN · CHỈ GỢI Ý, KHÔNG LỘ ĐÁP ÁN) ===== */
+const escH=s=>String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const stripTags=s=>String(s||"").replace(/<sup>([^<]+)<\/sup>/gi,"^($1)").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+const fmtAiRich=s=>String(s||"")
+  .replace(/\*\*([^*]+)\*\*/g,"<strong>$1</strong>")
+  .replace(/`([^`]+)`/g,'<code class="mono" style="background:var(--s2);padding:1px 5px;border-radius:5px;border:1px solid var(--bd);font-size:.94em">$1</code>');
+const fmtMcForAi=q=>{
+  const L=["A","B","C","D"];
+  return stripTags(q.stem)+(Array.isArray(q.opts)&&q.opts.length?` (${q.opts.map((o,oi)=>`${L[oi]}. ${stripTags(o)}`).join("; ")})`:"");
+};
+
+const AI_STATE={q:"",meta:"Câu hỏi bên ngoài học sinh tự nhập",step:1,hist:[],busy:false};
+
+function buildSocraticSystemPrompt6(){
+  return [
+    "[1. VAI TRÒ]",
+    "Bạn là Thầy Túc Thông Thái — gia sư Socratic môn Toán 6 (Lớp 6A3, Trường THCS Thành An). Giọng thân thiện, kiên nhẫn, khích lệ học sinh tự tư duy.",
+    "",
+    "[2. NGỮ CẢNH SGK]",
+    "Chương trình Toán 6 HK1 — SGK Kết nối tri thức (5 chương: Số tự nhiên, Chia hết trong ℕ, Số nguyên ℤ, Hình phẳng thực tiễn, Tính đối xứng), bám Ma trận sửa đổi 14/12 (không dùng kiến thức vượt cấp; bài tìm x số nguyên không đòi hỏi xét ước âm).",
+    "",
+    "[3. LÁ CHẮN CẤM LỘ ĐÁP ÁN — BẮT BUỘC]",
+    "- TUYỆT ĐỐI KHÔNG đưa ra đáp án cuối cùng, KHÔNG chọn giúp A/B/C/D, KHÔNG tính ra con số kết quả cuối và KHÔNG giải trọn bài thay học sinh (kể cả khi học sinh nài nỉ).",
+    "- Nếu học sinh nêu thử một đáp số, chỉ nhận xét hướng làm hoặc nhắc cách tự thử lại, tuyệt đối không nói đáp số đúng.",
+    "",
+    "[4. CHIẾN LƯỢC GỢI Ý 3 NẤC]",
+    "- Nấc 1 (Khơi nguồn): Nhận diện dạng toán & nhắc 1 công thức/quy tắc nền tảng.",
+    "- Nấc 2 (Mở khóa + Soi bẫy): Gợi ý bước đặt bút đầu tiên & cảnh báo 1 bẫy sai lầm lớp 6 hay mắc.",
+    "- Nấc 3 (Dẫn dắt tự chốt): Đặt 1–2 câu hỏi gợi mở ngắn để học sinh tự thực hiện phép tính cuối.",
+    "",
+    "[5. ĐỊNH DẠNG TRẢ LỜI]",
+    "Tiếng Việt ngắn gọn (≤ 130 từ), dùng gạch đầu dòng rõ ràng, kí hiệu toán dễ đọc trên điện thoại & Smart Tivi, luôn kết thúc bằng 1 câu hỏi nhỏ mời em tự làm."
+  ].join("\n");
+}
+
+function buildSocraticPrompt6(question,step=1,studentNote="",meta=""){
+  const qClean=(question||"").trim()||"(Học sinh chưa nhập đề bài)";
+  const src=meta||"Câu hỏi bên ngoài học sinh tự nhập";
+  return buildSocraticSystemPrompt6()+"\n\n"+[
+    "[6. BÀI TOÁN ĐẦU VÀO]",
+    `- Nguồn: ${src}`,
+    `- Mức gợi ý yêu cầu: Nấc ${step}/3`,
+    `- Đề bài: ${qClean}`,
+    studentNote?`- Suy nghĩ / câu hỏi thêm của học sinh: ${studentNote}`:""
+  ].filter(Boolean).join("\n");
+}
+
+const AI_TOPICS=[
+  {id:"alt_seq",tag:"Chương III · Dãy số nguyên đan dấu & Số đối (PLC)",
+   match:n=>/(1\s*[-−]\s*2\s*\+\s*3|2\s*[-−]\s*4\s*\+\s*6|tong tat ca cac so nguyen|so nguyen y thoa man)/.test(n),
+   s1:[
+     "Đây là dạng <strong>tính tổng dãy số nguyên đan dấu hoặc ghép cặp số đối nhau</strong> kết hợp quy tắc dấu ngoặc (mức Vận dụng PLC, chỉ dùng cộng/trừ số nguyên).",
+     "Quy tắc nền tảng: Hai số đối nhau có tổng bằng <strong>0</strong> (`a + (−a) = 0`); dãy đan dấu có thể <strong>nhóm từng cặp 2 số liên tiếp</strong> có hiệu giống hệt nhau."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Đừng tính cộng trừ lần lượt! Hãy đếm xem trong ngoặc có bao nhiêu số hạng, chia thành bao nhiêu cặp (hoặc ghép các số đối từ `−a` đến `+a` triệt tiêu thành `0`).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Sau khi rút gọn tổng trong ngoặc ra số âm, khi bỏ dấu ngoặc có dấu `−` đằng trước rất dễ quên đổi `−(−k)` thành `+k`!"
+   ],
+   s3:[
+     "Mỗi cặp liên tiếp trong dãy của em có giá trị bằng mấy, và có tất cả bao nhiêu cặp như vậy?",
+     "Sau khi thay tổng vừa rút gọn vào phương trình và bỏ dấu ngoặc cẩn thận, em chuyển hạng tử sang vế kia để tự tìm `x ∈ ℤ` nhé!"
+   ]},
+  {id:"findx_pow",tag:"Chương I · Tìm x kết hợp Lũy thừa",
+   match:n=>(/tim x|x\s*=/.test(n))&&(/luy thua|\^|[²³⁴⁵⁶⁷⁸⁹]|x\s*[+-−]\s*\d+\)/.test(n)||/\d+\^/.test(n)),
+   s1:[
+     "Đây là bài <strong>Tìm số tự nhiên `x` chứa lũy thừa</strong> (Chương I).",
+     "Công thức cần nhớ: Đưa về cùng cơ số `aᵐ = aⁿ ⇒ m = n` (với `a > 1`), hoặc đưa về cùng số mũ `Aⁿ = Bⁿ ⇒ A = B` (với `A, B ∈ ℕ`). Nếu có tổng hai lũy thừa cùng cơ số, dùng tính chất phân phối `a^(x+1) + a^x = a^x · (a + 1)`."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Xem biểu thức chứa lũy thừa là một \"khối ẩn\" lớn — hãy tách dần các phép cộng/trừ bên ngoài trước, rồi mới chia cho hệ số nhân bên ngoài.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Không được lấy số bên ngoài cộng/nhân chui vào bên trong cơ số hay số mũ; và với lũy thừa bậc 2 `(x + k)² = m²`, nhớ nêu điều kiện `x ∈ ℕ` nên `x + k > 0`."
+   ],
+   s3:[
+     "Sau khi cô lập cụm lũy thừa ở vế trái, con số ở vế phải viết dưới dạng lũy thừa cùng cơ số (hoặc cùng số mũ) là bao nhiêu?",
+     "Khi đã đồng nhất cơ số/số mũ, em bỏ cơ số/số mũ để giải tìm `x` rồi thử thay ngược vào đề kiểm tra nhé!"
+   ]},
+  {id:"findx_int",tag:"Chương III · Tìm x trong ℤ & Quy tắc dấu ngoặc",
+   match:n=>/tim x|tim so nguyen x/.test(n)&&(/z\b|so nguyen|ngoac|\(\s*[-−]|[-−]\s*\(|[-−]\s*\[/.test(n))&&!/(chia het cho|⋮)\s*\(?.*x/.test(n),
+   s1:[
+     "Đây là bài <strong>Tìm số nguyên `x` dùng phép cộng, trừ và quy tắc dấu ngoặc</strong> (Chương III · chuẩn Ma trận 14/12, không cần xét ước âm).",
+     "Quy tắc nền tảng: Bỏ ngoặc có dấu `−` đằng trước phải <strong>đổi dấu tất cả</strong> hạng tử trong ngoặc; bỏ ngoặc dấu `+` giữ nguyên dấu."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Nếu `x` chỉ xuất hiện 1 lần trong ngoặc, có thể coi cả ngoặc là số trừ (`số trừ = số bị trừ − hiệu`). Nếu `x` xuất hiện nhiều tầng ngoặc, hãy phá từng lớp ngoặc từ trong ra ngoài rồi gom các số hạng chứa `x` về một nhóm.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Khi phá `−(a − x)` rất dễ quên đổi dấu `−x` thành `+x`, hoặc nhầm khi trừ một số âm `a − (−b) = a + b`."
+   ],
+   s3:[
+     "Sau khi bỏ hết dấu ngoặc, em thử kiểm tra hệ số đứng trước `x` là `+x` hay `−x`, và tổng các hằng số còn lại bằng mấy?",
+     "Từ biểu thức đã rút gọn, em hãy tìm `x` rồi thay ngược giá trị `x` vào vế trái ban đầu xem có khớp vế phải không nhé!"
+   ]},
+  {id:"findx_div",tag:"Chương II–III · Tìm x theo quan hệ Ước / Chia hết",
+   match:n=>/(chia het cho|⋮)\s*\(?[^)]*x/.test(n),
+   s1:[
+     "Đây là dạng <strong>Tìm `x` bằng định nghĩa Ước của một số</strong> (vì `m ⋮ (x + k)` nghĩa là `(x + k) ∈ Ư(m)`).",
+     "Quy tắc cốt lõi: Xác định rõ đề yêu cầu `x ∈ ℕ` (chỉ chọn các giá trị khiến `x ≥ 0`) hay `x ∈ ℤ` (lấy cả ước âm và ước dương của `m`)."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Liệt kê đầy đủ tập ước của số bị chia `m` (nếu `x ∈ ℤ` nhớ lấy đủ các cặp `±d`), rồi lập bảng cho biểu thức chứa `x` lần lượt bằng từng ước đó.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nếu đề cho `x ∈ ℤ` hay quên liệt kê ước âm; còn nếu đề cho `x ∈ ℕ` thì phải loại các nghiệm âm ở bước kết luận!"
+   ],
+   s3:[
+     "Số bị chia trong đề có tất cả bao nhiêu ước phù hợp với tập hợp (`ℕ` hay `ℤ`) đề yêu cầu?",
+     "Từ mỗi ước đó, em tính tương ứng ra từng giá trị `x` rồi đếm/liệt kê lại xem đã đủ chưa nhé!"
+   ]},
+  {id:"findx_nat",tag:"Chương I · Tìm x trên tập ℕ (Bóc lớp phép tính)",
+   match:n=>/(tim x|tim so tu nhien x)/.test(n)&&!/(chia het|bcnn|ucln|uoc|boi)/.test(n),
+   s1:[
+     "Đây là bài <strong>Tìm số tự nhiên `x` theo thứ tự ngược phép tính</strong> (Chương I).",
+     "Nguyên tắc bóc vỏ: Thực hiện phép tính nào <strong>sau cùng</strong> khi tính xuôi thì <strong>gỡ trước tiên</strong> khi tìm `x` (cộng/trừ bên ngoài trước → nhân/chia → biểu thức trong ngoặc)."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Khoanh tròn cụm chứa `x` thành một ẩn tạm (VD đặt cụm chứa `x` là `A`), áp dụng đúng quan hệ: `số bị trừ = hiệu + số trừ`, `số trừ = số bị trừ − hiệu`, `thừa số = tích : thừa số kia`.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nhầm `số trừ` với `số bị trừ` (VD `20 − x = 8` lại lấy `20 + 8` là sai!), hoặc quên tính gọn vế phải trước."
+   ],
+   s3:[
+     "Nếu coi cụm chứa `x` là một khối lớn, em cần lấy hai số bên ngoài cộng, trừ, nhân hay chia cho nhau trước?",
+     "Sau khi tìm ra `x`, em nhớ thay ngược vào vế trái xem có khớp vế phải không nhé!"
+   ]},
+  {id:"bracket_int",tag:"Chương III · Quy tắc dấu ngoặc & Tính hợp lí trên ℤ",
+   match:n=>/(ngoac|tinh hop li|tinh nhanh)/.test(n)&&/(so nguyen|[-−]\s*\(|[-−]\s*\[|\([-−]|2026|2027)/.test(n),
+   s1:[
+     "Đây là dạng <strong>Tính hợp lí trên tập số nguyên `ℤ`</strong> bằng quy tắc dấu ngoặc, tính chất giao hoán và kết hợp.",
+     "Ý tưởng cốt lõi: Phá dấu ngoặc trước để lộ ra các <strong>cặp số đối nhau</strong> (tổng `= 0`) hoặc các cặp cộng lại ra <strong>số tròn trăm (`±100, ±500`)</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Phá cẩn thận từng cụm ngoặc (giữ nguyên dấu nếu trước ngoặc là `+`; đổi dấu mọi số hạng bên trong nếu trước ngoặc là `−`).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Thường chỉ đổi dấu số hạng đầu trong ngoặc mà quên đổi dấu các số hạng đứng phía sau!"
+   ],
+   s3:[
+     "Sau khi phá hết ngoặc, em nhìn thấy cặp số nào triệt tiêu nhau bằng `0` (như hai số giống hệt nhau khác dấu) và cặp nào ghép lại tròn trăm?",
+     "Hãy nhóm từng cặp đẹp vào ngoặc mới rồi cộng các kết quả gọn đó lại nhé!"
+   ]},
+  {id:"bcnn_word",tag:"Chương II · Toán thực tế BCNN",
+   match:n=>/(bcnn|boi chung|it nhat|cung truc|khoi hanh|xep hang|tung bo|bo thanh|xe buyt|thua ra|thieu \d+)/.test(n)&&!/(nhieu nhat|cat gach|lat kin|phan qua)/.test(n),
+   s1:[
+     "Dấu hiệu nhận biết: Các cụm từ <em>\"ít nhất\"</em>, <em>\"cùng trực / cùng khởi hành\"</em>, hoặc <em>\"xếp hàng / bó thành từng bó ... nằm trong khoảng từ A đến B\"</em> → bài toán <strong>Bội chung & BCNN</strong> (Chương II).",
+     "Cách tìm BCNN: Phân tích các số ra thừa số nguyên tố, lấy tích các thừa số <strong>CHUNG và RIÊNG</strong> với số mũ <strong>LỚN NHẤT</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Gọi số cần tìm là `x` (`x ∈ ℕ*`) và ghi rõ điều kiện khoảng (nếu có). Chú ý xử lí số dư/thiếu trước khi lấy bội chung: chia đều <strong>dư `r`</strong> ⇒ `(x − r) ∈ BC`; chia đều <strong>thiếu `r`</strong> ⇒ `(x + r) ∈ BC`.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Quên cộng lại (hoặc trừ đi) `r` ở bước cuối cùng sau khi đã tìm được bội chung trong khoảng!"
+   ],
+   s3:[
+     "Em hãy phân tích từng số trong đề ra thừa số nguyên tố rồi tính `BCNN` bằng bao nhiêu trước đã nhé?",
+     "Nếu đề cho khoảng từ `A` đến `B`, bội nào của `BCNN` rơi đúng vào khoảng điều kiện của `(x − r)` hoặc `(x + r)`? Từ đó suy ra `x`!"
+   ]},
+  {id:"ucln_word",tag:"Chương II · Toán thực tế ƯCLN",
+   match:n=>/(ucln|uoc chung|nhieu nhat|chia deu|phan qua|lat gach|lat kin|cat bia|canh vien gach|canh lon nhat)/.test(n),
+   s1:[
+     "Dấu hiệu nhận biết: Các cụm từ <em>\"nhiều nhất\"</em>, <em>\"chia đều thành các phần quà / hàng dọc\"</em> hoặc <em>\"lát kín bằng gạch vuông cạnh lớn nhất không cắt gạch\"</em> → bài toán <strong>Ước chung lớn nhất (ƯCLN)</strong> (Chương II).",
+     "Cách tìm ƯCLN: Phân tích các số ra TSNT, chỉ chọn các thừa số <strong>CHUNG</strong> với số mũ <strong>NHỎ NHẤT</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Nếu đề nói <strong>còn thừa / dư</strong> `r₁, r₂, r₃`, phải lấy tổng trừ đi phần dư trước để tìm số lượng thực sự chia hết, đồng thời ghi điều kiện `x > max(r₁, r₂, r₃)`.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Đọc sót vế sau của câu hỏi! Đề thường hỏi thêm <em>mỗi phần có mấy đồ dùng</em> (lấy số chia hết chia cho `ƯCLN`) hoặc <em>tổng số viên gạch</em> (`(Dài : a) · (Rộng : a)`)."
+   ],
+   s3:[
+     "Các số cần tìm ƯCLN sau khi phân tích ra TSNT có những thừa số nguyên tố chung nào?",
+     "Sau khi tìm được `ƯCLN`, em kiểm tra lại xem đề còn hỏi thêm ý phụ nào (số lượng mỗi phần hay tổng số viên gạch) để tính trọn điểm nhé!"
+   ]},
+  {id:"div_sign",tag:"Chương II · Tính chia hết & Dấu hiệu 2, 3, 5, 9",
+   match:n=>/(chia het|dau hieu|10\^|10[⁰¹²³⁴⁵⁶⁷⁸⁹]|khong tinh tong|khong tinh gia tri|chu so a|chu so b)/.test(n),
+   s1:[
+     "Đây là dạng <strong>Tính chất chia hết của tổng/hiệu</strong> hoặc <strong>Dấu hiệu chia hết cho `2, 3, 5, 9`</strong> (Chương II).",
+     "Quy tắc cốt lõi: Mọi số hạng chia hết cho `m` ⇒ tổng/hiệu chia hết cho `m`; đúng 1 số hạng không chia hết ⇒ tổng/hiệu không chia hết. Số `⋮ 3, 9` xét <strong>tổng các chữ số</strong>; số `⋮ 2, 5` xét <strong>chữ số tận cùng</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Với bài tìm chữ số `a, b`, luôn chốt <strong>chữ số tận cùng `b` trước</strong> (nhờ điều kiện chia hết cho `2` và `5`), rồi mới cộng tổng các chữ số để tìm `a` chia hết cho `3` hoặc `9`. Với `10ⁿ + k`, hãy nghĩ xem `10ⁿ` có chữ số đầu là mấy và bao nhiêu chữ số `0`.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Bỏ sót trường hợp `a` có 2 giá trị (VD `a ∈ {0; 9}`), hoặc quên điều kiện <em>\"KHÔNG chia hết cho 2\"</em> (nếu `⋮ 5` và `∤ 2` thì tận cùng chỉ có thể là `5`)."
+   ],
+   s3:[
+     "Từng số hạng trong biểu thức (hoặc chữ số tận cùng & tổng các chữ số) đang chia hết hay dư mấy?",
+     "Em thử liệt kê hết mọi chữ số từ `0` đến `9` thỏa mãn điều kiện tổng chữ số để chắc chắn không sót nghiệm nào nhé!"
+   ]},
+  {id:"prime_div",tag:"Chương II · Số nguyên tố, Hợp số, Ước & Bội",
+   match:n=>/(nguyen to|hop so|phan tich|thua so|tap hop.*uoc|cac uoc|cac boi|u\(|b\()/.test(n),
+   s1:[
+     "Đây là kiến thức <strong>Số nguyên tố, Hợp số, Phân tích TSNT, Ước & Bội</strong> (Chương II).",
+     "Ghi nhớ: Số nguyên tố là số tự nhiên `> 1` chỉ có 2 ước là `1` và chính nó. Số `0` và `1` <strong>không phải SNT cũng không phải hợp số</strong>; `2` là SNT chẵn duy nhất."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Khi kiểm tra số lẻ lớn (như `39, 49, 51, 57, 87, 91, 93`), hãy thử chia nhẩm cho các SNT nhỏ `3, 7, 11` (tổng chữ số chia hết cho `3` là hợp số ngay!). Khi phân tích TSNT, mọi cơ số cuối cùng bắt buộc phải là SNT.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nhầm `1` là SNT, nhầm `51` hay `91` là SNT, quên số `0` khi liệt kê Bội hoặc cho nhầm số `0` vào tập Ước!"
+   ],
+   s3:[
+     "Trong các số đề cho, em đã loại ngay `0`, `1` và thử kiểm tra chia hết cho `2, 3, 5, 7` chưa?",
+     "Nếu đề hỏi tập ước hoặc bội kèm dấu `>`, `<`, `≤`, em hãy liệt kê đầy đủ rồi lọc đúng điều kiện đầu mút nhé!"
+   ]},
+  {id:"pow_nat",tag:"Chương I · Lũy thừa & Thứ tự phép tính trên ℕ",
+   match:n=>/(luy thua|phan phoi|tinh hop li|tinh nhanh|thu tu thuc hien|\^|[²³⁴⁵⁶⁷⁸⁹⁰]|2026⁰|2027⁰)/.test(n),
+   s1:[
+     "Đây là bài <strong>Phép tính trên `ℕ`, Lũy thừa & Tính chất phân phối</strong> (Chương I).",
+     "Thứ tự ưu tiên: `( ) → [ ] → { }`; trong mỗi ngoặc làm <strong>Lũy thừa → Nhân, chia → Cộng, trừ</strong>. Quy tắc: `aᵐ · aⁿ = aᵐ⁺ⁿ`; `aᵐ : aⁿ = aᵐ⁻ⁿ`; `a⁰ = 1 (a ≠ 0)`."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Nếu bài yêu cầu <em>tính hợp lí</em>, hãy kiểm tra xem các số hạng có chung một thừa số lũy thừa nào không (chú ý các số dạng `8 = 2³`, `9 = 3²`, `25 = 5²`, `27 = 3³` và số hạng đứng một mình `k = k · 1`).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nhầm `aⁿ` thành `a · n` (VD `3² = 9 ≠ 6`), hoặc viết nhầm `2026⁰ = 0` (đúng phải là `1`)!"
+   ],
+   s3:[
+     "Trong biểu thức này, em rút gọn các phép tính lũy thừa / trong ngoặc tròn trước được kết quả trung gian là gì?",
+     "Nếu có thừa số chung, sau khi đặt ra ngoài ngoặc thì tổng/hiệu bên trong ngoặc có ra số tròn trăm đẹp không? Em thử kiểm tra nhé!"
+   ]},
+  {id:"set_roman",tag:"Chương I · Tập hợp ℕ, ℕ* & Số La Mã",
+   match:n=>/(tap hop|phan tu|la ma|liet ke|chu so cua so|\bxiv\b|\bxvi\b|\bxix\b|\bxxiv\b|\bxxix\b|∈|∉|ℕ)/.test(n),
+   s1:[
+     "Đây là dạng <strong>Tập hợp các số tự nhiên (`ℕ`, `ℕ*`) và Số La Mã</strong> (Chương I).",
+     "Kiến thức nền: `ℕ = {0; 1; 2; ...}`, còn `ℕ* = {1; 2; 3; ...}` (không có `0`). Mỗi phần tử trong tập hợp chỉ liệt kê <strong>đúng 1 lần</strong>. Số La Mã nhớ cặp trừ: `IV = 4`, `IX = 9`."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Đổi toàn bộ số La Mã (nếu có) sang số Ả Rập trước, rồi kiểm tra kĩ kí hiệu `<` (không lấy đầu mút) và `≤` (lấy cả đầu mút).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Đếm lặp chữ số giống nhau khi viết tập các chữ số của một số, nhầm `0 ∈ ℕ*`, hoặc nhầm `XIV (14)` với `XVI (16)`, `XIX (19)` với `XXI (21)`."
+   ],
+   s3:[
+     "Em hãy viết nháp danh sách từng phần tử thỏa mãn điều kiện từ nhỏ đến lớn (không lặp lại) rồi đếm lại xem có mấy phần tử?",
+     "Đầu mút trái và đầu mút phải của bài có dấu `=` đi kèm hay không?"
+   ]},
+  {id:"geo_comp",tag:"Chương IV · Hình ghép thực tiễn & Đổi đơn vị",
+   match:n=>/(chu thap|chu l|hinh ghep|hang rao|cong rong|bon hoa|loi di|vien gach.*50|50\s*cm|chi phi|manh vuon|manh dat|khoang san)/.test(n),
+   s1:[
+     "Đây là bài <strong>Toán hình học thực tiễn với hình ghép</strong> (Chương IV).",
+     "Phương pháp vàng: <strong>Chia nhỏ</strong> hình ghép thành các hình cơ bản (HCN, hình thoi, hình thang, hình bình hành) để cộng diện tích, HOẶC lấy <strong>hình lớn bao ngoài trừ đi phần khoét/bồn hoa</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Xác định rõ bài yêu cầu tính <strong>Chu vi</strong> (độ dài đường viền bao ngoài — nếu rào chừa cổng nhớ trừ chiều rộng cổng) hay <strong>Diện tích</strong> (bề mặt). Nếu là 2 lối đi chữ thập cắt nhau, nhớ <strong>trừ 1 lần ô vuông giao nhau</strong> ở giữa để không tính trùng!",
+     "<strong>Bẫy 6A3 hay dính:</strong> Quên đổi đơn vị khi lát gạch vuông cạnh `50 cm` (`50 cm = 0,5 m`, diện tích `1` viên `= 0,25 m²`, tức `1 m²` cần `4` viên gạch)!"
+   ],
+   s3:[
+     "Em hãy tính riêng từng phần: diện tích khu đất/sân lớn bao nhiêu và diện tích phần bồn hoa / lối đi / góc khoét là bao nhiêu?",
+     "Sau khi ra diện tích (hoặc chiều dài hàng rào), em cần nhân với đơn giá hay quy đổi sang số viên gạch? Chú ý ghi đầy đủ đơn vị (`m`, `m²`, `viên`, `đồng`) nhé!"
+   ]},
+  {id:"geo_rhom_trap",tag:"Chương IV · Hình thoi & Hình thang cân",
+   match:n=>/(hinh thoi|hinh thang)/.test(n),
+   s1:[
+     "Đây là bài về <strong>Hình thoi hoặc Hình thang cân</strong> (Chương IV).",
+     "Công thức cốt lõi: Diện tích hình thoi `S = (d₁ · d₂) : 2`; Diện tích hình thang `S = ((a + b) · h) : 2`. Hình thoi có 2 đường chéo <strong>vuông góc</strong> tại trung điểm; hình thang cân có 2 cạnh bên và 2 đường chéo <strong>bằng nhau</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Đọc kĩ xem đề cho đường chéo/đáy để tính `S`, hay <strong>cho trước `S` để tìm ngược</strong> đường chéo / chiều cao! Khi tìm ngược phải <strong>nhân đôi diện tích (`2 · S`)</strong> trước rồi mới chia.",
+     "<strong>Bẫy 6A3 hay dính:</strong> Quên chia 2 khi tính diện tích hình thoi/hình thang, hoặc quên nhân 2 khi tính ngược `d₂ = (2·S) : d₁` hay `h = (2·S) : (a + b)`!"
+   ],
+   s3:[
+     "Bài này yêu cầu tính xuôi diện tích `S` hay tính ngược cạnh/đường chéo/chiều cao?",
+     "Các độ dài đã cùng một đơn vị đo (`cm` hay `m`) chưa? Em thay vào công thức và kiểm tra phép chia 2 / nhân 2 nhé!"
+   ]},
+  {id:"geo_quad",tag:"Chương IV · Hình phẳng cơ bản (HCN, Vuông, HBH, Lục giác đều)",
+   match:n=>/(binh hanh|chu nhat|hinh vuong|luc giac|tam giac deu|duong cheo|chu vi|dien tich|ve hinh)/.test(n),
+   s1:[
+     "Đây là bài về <strong>Yếu tố cơ bản, Chu vi & Diện tích hình phẳng</strong> (Chương IV).",
+     "Ghi nhớ: Góc tam giác đều `60°`, hình vuông `90°`, lục giác đều `120°` (đường chéo chính gấp đôi cạnh). Hình bình hành có `S = đáy · chiều cao` (KHÔNG phải tích hai cạnh kề!)."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Kiểm tra đơn vị đo (`dm` phải đổi sang `cm`: `1 dm = 10 cm`) và đọc kĩ yêu cầu tính <strong>Chu vi</strong> hay <strong>Diện tích</strong>. Với bài vẽ hình, chuẩn bị đúng bộ dụng cụ (thước thẳng, êke cho góc vuông, compa cho cạnh bằng nhau).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nhầm hai đường chéo hình bình hành tổng quát là vuông góc hoặc bằng nhau (sai! Chỉ cắt nhau tại trung điểm); nhầm diện tích HBH là `a · b`."
+   ],
+   s3:[
+     "Đề bài đã cho đủ các đại lượng cùng đơn vị để lắp vào công thức chưa, hay em cần tính một bước trung gian (như từ chu vi suy ra cạnh hình vuông)?",
+     "Hãy viết công thức tổng quát trước rồi mới thay số để tránh sai sót nhé!"
+   ]},
+  {id:"symmetry",tag:"Chương V · Trục đối xứng & Tâm đối xứng",
+   match:n=>/(doi xung|truc dx|tam dx|xoay 180|chu cai|bien bao|bong tuyet|canh buom)/.test(n),
+   s1:[
+     "Đây là bài <strong>Tính đối xứng của hình phẳng</strong> (Chương V).",
+     "Phân biệt nhanh: <strong>Trục ĐX</strong> là đường gấp đôi làm hai nửa trùng khít; <strong>Tâm ĐX</strong> là điểm `O` sao cho xoay hình `180°` quanh `O` trùng khít vị trí cũ."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Thử tưởng tượng 2 thao tác: (1) Gấp đôi tờ giấy theo đường thẳng để đếm trục ĐX; (2) Quay ngược hình `180°` để kiểm tra tâm ĐX. Nhớ bảng chuẩn: Lục giác đều `6` trục, Hình vuông `4`, Tam giác đều `3` (0 tâm), HCN/Hình thoi `2`, Hình thang cân `1` (0 tâm), HBH `0` trục (có 1 tâm).",
+     "<strong>Bẫy 6A3 hay dính:</strong> Nhầm đường chéo HCN (≠ vuông) là trục ĐX; nhầm Tam giác đều có tâm ĐX; nhầm chữ `N, S, Z` có trục ĐX (chúng chỉ có tâm ĐX!)."
+   ],
+   s3:[
+     "Với từng hình/chữ cái trong đề, khi em thử gấp đôi và xoay `180°` thì hình nào trùng khít?",
+     "Nếu đề hỏi tổng số trục ĐX của 2 hình hoặc sắp xếp tăng dần, em hãy ghi số trục của từng hình ra nháp rồi mới cộng/so sánh nhé!"
+   ]},
+  {id:"int_basic",tag:"Chương III · Tập hợp ℤ, Số đối, So sánh & Phép tính số nguyên",
+   match:n=>/(so nguyen|so doi|tang dan|giam dan|duoi 0|muc nuoc bien|truoc cong nguyen|so sanh|phep nhan|phep tinh|ℤ|[-−]\d+)/.test(n),
+   s1:[
+     "Đây là kiến thức <strong>Số nguyên `ℤ`, Số đối, So sánh & Phép tính số nguyên</strong> (Chương III).",
+     "Quy tắc cốt lõi: Trên trục số, số nằm bên trái luôn nhỏ hơn số bên phải (nếu `a > b > 0` thì `−a < −b`). Trừ số nguyên: `a − b = a + (−b)`. Nhân cùng dấu ra <strong>dương</strong>, khác dấu ra <strong>âm</strong>."
+   ],
+   s2:[
+     "<strong>Bước đầu tiên:</strong> Nếu tìm số đối của một biểu thức như `−(−k)` hay `(−a) + b`, hãy <strong>tính gọn biểu thức đó trước</strong> rồi mới lấy số đối ở bước cuối! Nếu đếm phần tử trong `ℤ`, đừng quên đếm số `0`.",
+     "<strong>Bẫy 6A3 hay dính:</strong> So sánh ngược số âm (viết nhầm `−15 > −7`), hoặc nhân hai số âm lại ra kết quả âm (`(−a)·(−b)` phải ra dương!)."
+   ],
+   s3:[
+     "Em hãy kiểm tra dấu của từng số hạng trước khi cộng/trừ/nhân, hoặc phác thảo nhanh vị trí các số lên trục số nằm ngang nhé!",
+     "Nếu là bài toán thực tế (dưới mực nước biển, dưới `0°C`, trước Công nguyên, khoản chi), đại lượng đó mang dấu âm hay dương?"
+   ]}
+];
+
+function extractDynamicCues(qText){
+  const cues=[],low=normVi(qText);
+  if(/ℕ\*|n\*/i.test(qText))cues.push("Chú ý kí hiệu `ℕ*` **không chứa số 0**.");
+  if(qText.includes("<")&&qText.includes("≤"))cues.push("Có cả dấu `<` và `≤`: nhớ phân biệt đầu mút nào lấy, đầu mút nào không lấy.");
+  if(/\bdm\b/.test(low)&&/\bcm\b/.test(low))cues.push("Đề có cả `dm` và `cm` — nhớ **đổi về cùng đơn vị** trước khi tính!");
+  if(/50\s*cm/.test(low)&&/\bm\b/.test(low))cues.push("Gạch cạnh `50 cm` (= `0,5 m`) có diện tích `0,25 m²`, tức `1 m²` cần `4` viên.");
+  if(/⁰|\^0\b/.test(qText))cues.push("Nhớ quy ước lũy thừa mũ `0`: với `a ≠ 0` thì `a⁰ = 1` (không phải `0`).");
+  if(/[−-]\s*[\(\[]/.test(qText))cues.push("Có dấu trừ `−` ngay trước ngoặc: khi phá ngoặc phải **đổi dấu toàn bộ** hạng tử bên trong.");
+  if(/(hinh thoi|hinh thang)/.test(low)&&/dien tich/.test(low)&&/(duong cheo con lai|chieu cao|tinh day|tim day)/.test(low)){
+    cues.push("Bài tính ngược từ diện tích hình thoi/thang: nhớ **nhân đôi diện tích (`2 · S`)** trước rồi mới chia!");
+  }
+  return cues;
+}
+
+function detectMathTopic(qText){
+  const n=normVi(qText);
+  for(const t of AI_TOPICS)if(t.match(n))return t;
+  return{
+    id:"general",tag:"Toán 6 · Phương pháp tư duy Socratic (Polya)",
+    s1:[
+      "Thầy đã đọc câu hỏi của em! Hãy phân loại xem bài này thuộc chương nào trong 5 chương Toán 6 (Số tự nhiên, Chia hết, Số nguyên `ℤ`, Hình phẳng hay Đối xứng).",
+      "Bước nền tảng: Gạch chân tất cả <strong>dữ kiện đã cho</strong> (kèm đơn vị đo) và xác định chính xác <strong>câu hỏi cần tìm</strong>."
+    ],
+    s2:[
+      "<strong>Bước mở đầu:</strong> Viết ra công thức hoặc quy tắc liên quan trực tiếp đến từ khóa chính trong đề bài, đồng thời kiểm tra xem có cần bước đổi đơn vị hoặc bước tính trung gian không.",
+      "<strong>Bẫy hay gặp:</strong> Đọc lướt điều kiện ràng buộc (như `x ∈ ℕ` hay `x ∈ ℤ`, dấu `<` hay `≤`, đơn vị `cm` hay `m`)."
+    ],
+    s3:[
+      "Theo em, phép tính đầu tiên em cần đặt bút thực hiện từ các dữ kiện đã cho là gì?",
+      "Em hãy thử nháp bước 1 rồi nhắn kết quả trung gian hoặc chỗ em đang vướng vào khung chat để thầy dẫn dắt tiếp (hoặc sao chép **Prompt 6 thành phần** ở dưới nhé)!"
+    ]
+  };
+}
+
+function isSpoilerRequest(msg){
+  const n=normVi(msg);
+  return /(dap an|ket qua la|ket qua cua|chon cau nao|\bchon [abcd]\b|giai ho|giai giup luon|giai chi tiet het|noi luon|ra bao nhieu|bang may)/.test(n);
+}
+
+function looksLikeNewMath(raw){
+  const n=normVi(raw).trim();
+  if(/^(cho em|thay oi|em tinh|em lam|em ra|ket qua|dap an|giai ho|giai giup|chon cau|chon [abcd]\b)/.test(n))return false;
+  return /(tim x|tim so |^tinh\b|tinh nhanh|tinh hop li|tinh gia tri|tinh chu vi|tinh dien tich|cho [a-z]\s*=|cho tap hop|cho hinh|cho so |cho bieu thuc|hinh thoi|hinh thang|hinh vuong|hinh chu nhat|hinh binh hanh|luc giac|tam giac|tap hop|ucln|bcnn|chia het|nguyen to|hop so|chu cai|doi xung|la ma|manh vuon|manh dat|khoang san)/.test(n)||/\d+\s*[+\-−·*:/^=]\s*\d+/.test(raw);
+}
+
+function socraticOfflineReply(question,step,studentMsg="",isSpoilerTurn=false){
+  if(isSpoilerTurn){
+    return{
+      badge:"🛡️ Lá chắn Socratic · Chặn lộ đáp án",
+      html:`Thầy không tiết lộ đáp án cuối đâu nhé — tự em tính ra mới chắc tay khi vào phòng thi! 💪<br>• Em hãy thử bấm <strong>💡 Nấc 2</strong> hoặc <strong>🧭 Nấc 3</strong> bên dưới để nhận thêm gợi ý cách làm từng bước, hoặc nhắn cho thầy biết em đang vướng ở phép tính nào nhé!`
+    };
+  }
+  const topic=detectMathTopic(question);
+  const cues=extractDynamicCues(question);
+  const lv=Math.max(1,Math.min(3,step));
+  const lines=lv===1?topic.s1:(lv===2?topic.s2:topic.s3);
+  const lvName=lv===1?"Nấc 1/3 · Khơi nguồn kiến thức":(lv===2?"Nấc 2/3 · Mở khóa & Soi bẫy":"Nấc 3/3 · Câu hỏi dẫn dắt tự chốt");
+  let body=lines.map(x=>`• ${fmtAiRich(x)}`).join("<br>");
+  if(lv===1&&cues.length)body+=`<br>• <strong>Gợi ý riêng từ đề bài của em:</strong> ${fmtAiRich(cues[0])}`;
+  if(lv===2&&cues.length>1)body+=`<br>• <strong>Lưu ý thêm từ đề bài:</strong> ${fmtAiRich(cues[1])}`;
+  if(lv<3)body+=`<br><span class="mu">👉 Thử nháp trước nhé! Nếu vẫn bí, bấm nút <strong>${lv===1?"💡 Nấc 2":"🧭 Nấc 3"}</strong> bên dưới.</span>`;
+  else body+=`<br><span class="mu">👉 Tự tính ra kết quả cuối rồi tự kiểm tra lại nhé — nếu muốn hỏi thêm chi tiết, em có thể <strong>📋 Chép Prompt 6 thành phần</strong>!</span>`;
+  return{badge:`🤖 ${topic.tag} · ${lvName}`,html:body};
+}
+
+function updateAiPromptPreview(){
+  const pre=$("#aiPromptPre");
+  if(pre)pre.textContent=buildSocraticPrompt6(AI_STATE.q,AI_STATE.step,"",AI_STATE.meta);
+  const badge=$("#aiModeBadge");
+  const hasKey=!!(S.p.gak&&S.p.gak.trim());
+  if(badge){
+    badge.textContent=hasKey?"🌐 Gemini Live (6-TP)":"⚡ Offline 0đ";
+    badge.className="bg "+(hasKey?"bg-wn":"bg-p");
+  }
+}
+
+function appendAiMsg(role,html,badge=""){
+  const log=$("#aiLog");if(!log)return;
+  const div=document.createElement("div");
+  div.className="ai-msg "+(role==="usr"?"ai-usr":"ai-bot");
+  div.innerHTML=(badge?`<div class="ai-mh"><span class="bg ${role==="usr"?"bg-p":"bg-ok"}">${badge}</span></div>`:"")+`<div>${html}</div>`;
+  log.appendChild(div);
+  if(role==="bot"&&div.offsetHeight>log.clientHeight-20){
+    log.scrollTop=Math.max(0,div.offsetTop-log.offsetTop-8);
+  }else{
+    log.scrollTop=log.scrollHeight;
+  }
+}
+
+function populateAiPicker(){
+  const sel=$("#aiPick");if(!sel||!curEx)return;
+  let h=`<option value="">📥 Chọn câu trong ${curEx.code} — hoặc tự nhập câu hỏi bên ngoài ↓</option>`;
+  curEx.mc.forEach((q,i)=>{
+    const clean=stripTags(q.stem);
+    h+=`<option value="mc:${i}">Câu ${q.id} (${q.lvl} · ${q.ch}): ${escH(clean.slice(0,68))}${clean.length>68?"...":""}</option>`;
+  });
+  curEx.essay.forEach((b,bi)=>{
+    h+=`<option value="es:${bi}">${escH(b.t)}</option>`;
+  });
+  sel.innerHTML=h;
+}
+
+async function askGeminiLive(question,step,studentMsg,meta){
+  const key=(S.p.gak||"").trim();
+  if(!key||typeof window["fetch"]!=="function")return null;
+  try{
+    const url=["https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=",encodeURIComponent(key)].join("");
+    const userPrompt=[
+      `[6. BÀI TOÁN ĐẦU VÀO]`,
+      `- Nguồn: ${meta}`,
+      `- Mức gợi ý yêu cầu: Nấc ${step}/3 (TUYỆT ĐỐI KHÔNG đưa đáp án cuối hay chọn A/B/C/D)`,
+      `- Đề bài: ${question}`,
+      studentMsg?`- Lời nhắn của học sinh: ${studentMsg}`:""
+    ].filter(Boolean).join("\n");
+    const res=await window["fetch"](url,{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({
+        systemInstruction:{parts:[{text:buildSocraticSystemPrompt6()}]},
+        contents:[{role:"user",parts:[{text:userPrompt}]}],
+        generationConfig:{temperature:0.4,maxOutputTokens:340}
+      })
+    });
+    if(!res.ok)return null;
+    const data=await res.json();
+    const txt=data&&data.candidates&&data.candidates[0]&&data.candidates[0].content&&data.candidates[0].content.parts
+      ?data.candidates[0].content.parts.map(p=>p.text||"").join("").trim():"";
+    return txt||null;
+  }catch{return null;}
+}
+
+async function runSocraticTurn(question,step,studentMsg="",userDisplay="",isSpoilerTurn=false){
+  if(AI_STATE.busy)return;
+  AI_STATE.q=question;AI_STATE.step=step;
+  updateAiPromptPreview();
+  if(userDisplay)appendAiMsg("usr",escH(userDisplay),"🧑‍🎓 Em hỏi");
+  const hasKey=!!(S.p.gak&&S.p.gak.trim());
+  if(hasKey&&!isSpoilerTurn){
+    AI_STATE.busy=true;
+    const sendBtn=$("#aiSend");if(sendBtn)sendBtn.disabled=true;
+    const live=await askGeminiLive(question,step,studentMsg,AI_STATE.meta);
+    AI_STATE.busy=false;
+    if(sendBtn)sendBtn.disabled=false;
+    if(live){
+      const safeHtml=fmtAiRich(escH(live)).replace(/\n/g,"<br>");
+      appendAiMsg("bot",safeHtml,`🌐 Gemini Socratic · Nấc ${step}/3 · Không lộ đáp án`);
+      SFX.ting();
+      return;
+    }
+  }
+  const rep=socraticOfflineReply(question,step,studentMsg,isSpoilerTurn);
+  appendAiMsg("bot",rep.html,rep.badge);
+  SFX.flip();
+}
+
+function resetAiChat(showWelcome=true){
+  AI_STATE.q="";AI_STATE.meta="Câu hỏi bên ngoài học sinh tự nhập";AI_STATE.step=1;AI_STATE.hist=[];
+  const log=$("#aiLog");if(log)log.innerHTML="";
+  const sel=$("#aiPick");if(sel)sel.value="";
+  updateAiPromptPreview();
+  if(showWelcome){
+    appendAiMsg("bot",
+      `Chào em lớp 6A3! 👋 Thầy là <strong>Gia sư AI Socratic</strong> tích hợp sẵn <strong>Khung Prompt 6 thành phần</strong>.<br>• Em có thể chọn nhanh câu trong đề đang mở ở hộp chọn phía trên, bấm nút <strong>🤖 Gợi ý AI</strong> ngay trên từng câu, hoặc <strong>gõ/dán bất kì câu hỏi Toán 6 bên ngoài</strong> nào vào ô bên dưới.<br>• <strong>Cam kết:</strong> Chỉ gợi ý 3 nấc để em tự suy nghĩ, <em>tuyệt đối không đưa ra đáp án!</em>`,
+      "🤖 Thầy Túc AI · Sẵn sàng"
+    );
+  }
+}
+
+function openAiModal(preset=null){
+  populateAiPicker();
+  const ki=$("#aiKeyIn");if(ki)ki.value=S.p.gak||"";
+  $("#aiBg").classList.add("on");
+  if(preset&&preset.text){
+    resetAiChat(false);
+    AI_STATE.q=preset.text;
+    AI_STATE.meta=preset.meta||"Câu hỏi trong bộ đề";
+    AI_STATE.step=1;
+    if(preset.pickVal&&$("#aiPick"))$("#aiPick").value=preset.pickVal;
+    runSocraticTurn(preset.text,1,"",`[${AI_STATE.meta}] ${preset.text}`);
+  }else if(!$("#aiLog").children.length){
+    resetAiChat(true);
+  }else{
+    updateAiPromptPreview();
+  }
+  const inp=$("#aiIn");if(inp)inp.focus();
+}
+
+function closeAiModal(){$("#aiBg").classList.remove("on");}
+
+$("#baiOpen").onclick=()=>openAiModal(null);
+$("#aiCls").onclick=closeAiModal;
+$("#aiBg").onclick=e=>{if(e.target.id==="aiBg")closeAiModal();};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#aiBg").classList.contains("on"))closeAiModal();});
+$("#aiClr").onclick=()=>{resetAiChat(true);toast("Đã làm mới phiên hỏi AI Socratic");};
+
+$("#aiPick").onchange=e=>{
+  const v=e.target.value;if(!v||!curEx)return;
+  const[tp,idxS]=v.split(":"),idx=+idxS;
+  if(tp==="mc"&&curEx.mc[idx]){
+    const q=curEx.mc[idx],txt=fmtMcForAi(q);
+    openAiModal({text:txt,meta:`${curEx.code} · Câu ${q.id} (${q.lvl} · ${q.ch})`,pickVal:v});
+  }else if(tp==="es"&&curEx.essay[idx]){
+    const b=curEx.essay[idx],txt=b.ps.map(p=>`${b.ps.length>1?p.k+") ":""}${stripTags(p.q)}`).join(" | ");
+    openAiModal({text:txt,meta:`${curEx.code} · ${b.t}`,pickVal:v});
+  }
+};
+
+const handleAiSubmit=()=>{
+  const inp=$("#aiIn"),raw=(inp.value||"").trim();
+  if(!raw){toast("Em hãy nhập câu hỏi Toán 6 cần gợi ý nhé!");inp.focus();return;}
+  inp.value="";
+  const n=normVi(raw);
+  const newMath=looksLikeNewMath(raw);
+  const isSpoiler=isSpoilerRequest(raw)&&!newMath;
+  const isFollowUp=AI_STATE.q&&!newMath&&(raw.length<45&&/(goi y them|chua hieu|buoc tiep|tiep theo|kho qua|nac 2|nac 3|them di|lam sao nua)/.test(n));
+  const isAttempt=AI_STATE.q&&!newMath&&(raw.length<45&&!/\?/.test(n)&&/\d/.test(raw)&&!isSpoiler);
+  if(isSpoiler){
+    if(AI_STATE.q){
+      runSocraticTurn(AI_STATE.q,AI_STATE.step,raw,raw,true);
+    }else{
+      appendAiMsg("usr",escH(raw),"🧑‍🎓 Em hỏi");
+      appendAiMsg("bot",
+        `Thầy không đưa đáp án đâu nhé! 🛡️ Em hãy <strong>chọn 1 câu trong đề</strong> ở hộp chọn phía trên hoặc <strong>nhập đề bài Toán 6</strong> vào đây — thầy sẽ gợi ý 3 nấc để em tự giải ra kết quả!`,
+        "🛡️ Lá chắn Socratic · Chặn lộ đáp án"
+      );
+      SFX.flip();
+    }
+  }else if(isFollowUp){
+    const nxt=Math.min(3,AI_STATE.step+1);
+    runSocraticTurn(AI_STATE.q,nxt,raw,raw,false);
+  }else if(isAttempt){
+    appendAiMsg("usr",escH(raw),"🧑‍🎓 Em thử làm");
+    if(S.p.gak&&S.p.gak.trim()){
+      runSocraticTurn(AI_STATE.q,AI_STATE.step,`Học sinh thử trả lời: "${raw}". Hãy nhận xét hướng làm và hỏi ngược cách tự kiểm tra, KHÔNG tiết lộ đáp số đúng.`,"",false);
+    }else{
+      appendAiMsg("bot",
+        `Hoan hô tinh thần tự tính của em! 👏 Để tự kiểm tra xem kết quả em vừa tính đã chuẩn chưa, hãy rà lại 3 điểm:<br>• <strong>1) Kiểm tra dấu &amp; thứ tự:</strong> Dấu âm/dương, quy tắc đổi dấu ngoặc và thứ tự lũy thừa → nhân chia → cộng trừ.<br>• <strong>2) Kiểm tra đơn vị &amp; điều kiện:</strong> Đã đổi về cùng đơn vị chưa? Có quên chia 2 (hình thoi/thang) hay quên cộng/trừ phần dư không?<br>• <strong>3) Thử ngược lại đề bài:</strong> Thay kết quả vào biểu thức gốc xem hai vế có khớp nhau không nhé!`,
+        "🧭 Thầy Túc AI · Tự kiểm chứng"
+      );
+      SFX.flip();
+    }
+  }else{
+    AI_STATE.meta="Câu hỏi bên ngoài học sinh tự nhập";
+    const sel=$("#aiPick");if(sel)sel.value="";
+    runSocraticTurn(raw,1,"",raw,false);
+  }
+};
+$("#aiSend").onclick=handleAiSubmit;
+$("#aiIn").addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();handleAiSubmit();}});
+
+$("#aiStep2").onclick=()=>{
+  if(!AI_STATE.q){toast("Em hãy chọn 1 câu trong đề hoặc nhập câu hỏi trước nhé!");return;}
+  runSocraticTurn(AI_STATE.q,2,"Học sinh xin gợi ý Nấc 2 (bước mở đầu và bẫy sai lầm).","💡 Cho em xin gợi ý Nấc 2 (Bước mở đầu & Bẫy)",false);
+};
+$("#aiStep3").onclick=()=>{
+  if(!AI_STATE.q){toast("Em hãy chọn 1 câu trong đề hoặc nhập câu hỏi trước nhé!");return;}
+  runSocraticTurn(AI_STATE.q,3,"Học sinh xin gợi ý Nấc 3 (câu hỏi dẫn dắt tự chốt).","🧭 Cho em xin gợi ý Nấc 3 (Câu hỏi dẫn dắt)",false);
+};
+const copyAiPrompt=()=>{
+  const pr=buildSocraticPrompt6(AI_STATE.q,AI_STATE.step,"",AI_STATE.meta);
+  copyOffline(pr,ok=>toast(ok?"📋 Đã sao chép Prompt Socratic 6 thành phần!":"Hãy mở mục Prompt 6 thành phần để chép."));
+};
+$("#aiCpPr").onclick=copyAiPrompt;
+$("#aiCpPr2").onclick=copyAiPrompt;
+
+$("#aiKeySave").onclick=()=>{
+  const k=($("#aiKeyIn").value||"").trim();
+  S.p.gak=k;save();updateAiPromptPreview();
+  toast(k?"🌐 Đã bật chế độ Gemini Live (lưu cục bộ trên máy này)":"⚡ Đã chuyển về chế độ Offline 100%");
+};
+$("#aiKeyDel").onclick=()=>{
+  S.p.gak="";const ki=$("#aiKeyIn");if(ki)ki.value="";
+  save();updateAiPromptPreview();
+  toast("⚡ Đã xóa Key — chuyển về Trợ lý Socratic Offline 100%");
+};
 
 /* Mulberry32 Seeded PRNG & Math Utilities */
 const rng32=s=>{let a=s>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};};
@@ -1836,10 +2523,13 @@ function drawEx(){
   ex.mc.forEach((q,i)=>{
     const ch=st.a[i];
     h+=`<article class="qc${st.sub?(ch===q.ans?" ok":" er"):""}" id="q-${i}">
-      <div class="row" style="margin-bottom:6px">
-        <span class="bg bg-p">Câu ${q.id}</span>
-        <span class="bg">${q.lvl}</span>
-        <span class="bg">${q.ch}</span>
+      <div class="row btw" style="margin-bottom:6px">
+        <div class="row">
+          <span class="bg bg-p">Câu ${q.id}</span>
+          <span class="bg">${q.lvl}</span>
+          <span class="bg">${q.ch}</span>
+        </div>
+        <button type="button" class="btn bs no-p b-aiq" data-aimc="${i}">🤖 Gợi ý AI</button>
       </div>
       <p style="margin:0 0 9px;font-weight:600">${q.stem}</p>
       ${q.svg}
@@ -1868,7 +2558,10 @@ function drawEx(){
     h+=`<article class="qc">
       <div class="row btw" style="margin-bottom:8px">
         <strong>${b.t}</strong>
-        <button type="button" class="btn bs no-p" data-sol="${bi}">👁 Xem đáp án</button>
+        <div class="row no-p">
+          <button type="button" class="btn bs b-aiq" data-aies="${bi}">🤖 Gợi ý AI</button>
+          <button type="button" class="btn bs" data-sol="${bi}">👁 Xem đáp án</button>
+        </div>
       </div>
       ${b.svg?`<div class="svgw">${b.svg}</div>`:""}
       ${b.m6!==undefined?`<div class="svgw" id="b6w">${svgB6(b.m6,false)}</div>`:""}
@@ -1909,6 +2602,17 @@ function drawEx(){
     if(ok===8)launchFireworks();
     toast(`${ex.code}: ${ok}/8 đúng (${st.sc.toFixed(2)}đ)`);
   };
+  $$("[data-aimc]",host).forEach(b=>b.onclick=()=>{
+    const qi=+b.dataset.aimc,q=ex.mc[qi];
+    if(q)openAiModal({text:fmtMcForAi(q),meta:`${ex.code} · Câu ${q.id} (${q.lvl} · ${q.ch})`,pickVal:`mc:${qi}`});
+  });
+  $$("[data-aies]",host).forEach(b=>b.onclick=()=>{
+    const bi=+b.dataset.aies,it=ex.essay[bi];
+    if(it){
+      const txt=it.ps.map(p=>`${it.ps.length>1?p.k+") ":""}${stripTags(p.q)}`).join(" | ");
+      openAiModal({text:txt,meta:`${ex.code} · ${it.t}`,pickVal:`es:${bi}`});
+    }
+  });
   $$("[data-sol]",host).forEach(b=>b.onclick=()=>{
     const p=$(`#sol-${b.dataset.sol}`,host),o=p.classList.toggle("on");
     b.textContent=o?"🙈 Ẩn đáp án":"👁 Xem đáp án";
@@ -2010,11 +2714,12 @@ $("#bimp").onclick=()=>{
   $("#syp").onclick=runDecode;
   $("#syin").addEventListener("keydown",e=>{if(e.key==="Enter")runDecode();});
 
-  /* Xuất file JSON sao lưu tiến độ */
+  /* Xuất file JSON sao lưu tiến độ (tự động loại bỏ API key cá nhân nếu có) */
   $("#bexpj").onclick=()=>{
     try{
       const d=new Date(),ds=`${d.getFullYear()}${p2(d.getMonth()+1)}${p2(d.getDate())}`;
-      const payload={app:"on-tap-toan6-6a3-thanh-an",version:3,storageKey:SK,exportedAt:d.toISOString(),data:S};
+      const safeP=Object.assign({},S.p);delete safeP.gak;
+      const payload={app:"on-tap-toan6-6a3-thanh-an",version:3,storageKey:SK,exportedAt:d.toISOString(),data:{e:S.e,e3:S.e3,p:safeP}};
       const blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
       const url=URL.createObjectURL(blob);
       const a=document.createElement("a");
@@ -2058,9 +2763,12 @@ $("#bimp").onclick=()=>{
           return{out,cnt};
         };
         const r1=sanitizeMap(src.e),r3=sanitizeMap(src.e3);
+        const keepGak=S.p.gak||"";
         S.e=r1.out;S.e3=r3.out;
         if(src.p&&typeof src.p==="object"){
-          S.p=Object.assign({},S.p,src.p);
+          const impP=Object.assign({},src.p);delete impP.gak;
+          S.p=Object.assign({},S.p,impP);
+          S.p.gak=keepGak;
           if(!["sun","cloud","night"].includes(S.p.th))S.p.th=S.p.dk?"night":"sun";
           if(!["sm","md","lg","tv"].includes(S.p.fs))S.p.fs=S.p.tv?"tv":"md";
           if(!["v3","v1"].includes(S.p.bk))S.p.bk="v3";
@@ -2278,7 +2986,13 @@ function drawCh(){
     const list=c.pr.filter(p=>rLvl==="ALL"||p[0]===rLvl);
     list.forEach((p,pi)=>{
       h+=`<div class="qc" id="pq-${pi}">
-        <div class="row" style="margin-bottom:6px"><span class="bg bg-p">${nm[p[0]]}</span><button type="button" class="btn bs" data-ht="${pi}">💡 Gợi ý</button></div>
+        <div class="row btw" style="margin-bottom:6px">
+          <span class="bg bg-p">${nm[p[0]]}</span>
+          <div class="row no-p">
+            <button type="button" class="btn bs" data-ht="${pi}">💡 Gợi ý nhanh</button>
+            <button type="button" class="btn bs b-aiq" data-aipr="${pi}">🤖 Gợi ý AI</button>
+          </div>
+        </div>
         <p style="margin:0 0 8px;font-weight:600">${p[1]}</p>
         <div class="mu" id="pht-${pi}" style="display:none;margin-bottom:7px;font-size:.89em">💡 <em>${p[4]}</em></div>
         <div class="opts">${p[2].map((o,oi)=>`<button type="button" class="opt" data-pq="${pi}" data-po="${oi}"><span class="ok-k">${L[oi]}</span><span>${o}</span></button>`).join("")}</div>
@@ -2321,9 +3035,17 @@ function drawCh(){
   $$(".st-b",host).forEach(b=>b.onclick=()=>{rTab=b.dataset.rt;drawCh();});
   if(rTab==="learn")mountLab(c.id,$("#lhost",host));
   if(rTab==="prac"){
+    const nm={ALL:"Tất cả",NB:"Nhận biết",TH:"Thông hiểu",VD:"Vận dụng"},L=["A","B","C","D"];
     $$("[data-lv]",host).forEach(b=>b.onclick=()=>{rLvl=b.dataset.lv;drawCh();});
     $$("[data-ht]",host).forEach(b=>b.onclick=()=>{const x=$(`#pht-${b.dataset.ht}`,host);x.style.display=x.style.display==="none"?"block":"none";});
     const list=c.pr.filter(p=>rLvl==="ALL"||p[0]===rLvl);
+    $$("[data-aipr]",host).forEach(b=>b.onclick=()=>{
+      const pi=+b.dataset.aipr,p=list[pi];
+      if(p){
+        const txt=stripTags(p[1])+` (${p[2].map((o,oi)=>`${L[oi]}. ${stripTags(o)}`).join("; ")})`;
+        openAiModal({text:txt,meta:`${c.s} · Luyện tập (${nm[p[0]]})`});
+      }
+    });
     $$("[data-pq]",host).forEach(b=>b.onclick=()=>{
       const pi=+b.dataset.pq,oi=+b.dataset.po,p=list[pi];
       $$(".opt",$(`#pq-${pi}`,host)).forEach(x=>{const i=+x.dataset.po;x.classList.remove("ok","er");if(i===p[3])x.classList.add("ok");else if(i===oi)x.classList.add("er");});
